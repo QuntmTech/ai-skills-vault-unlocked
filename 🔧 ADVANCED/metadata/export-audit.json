@@ -3,7 +3,7 @@
   "scope": "ZIP integrity, layout, asset preservation and source preservation; not live imports",
   "counts": {
     "blocked": 52,
-    "passed": 1676
+    "passed": 1682
   },
   "entries": [
     {
@@ -8695,6 +8695,36 @@
     },
     {
       "id": 950,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 951,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 951,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 952,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 952,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 953,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 953,
       "target": "portable",
       "status": "passed"
     }

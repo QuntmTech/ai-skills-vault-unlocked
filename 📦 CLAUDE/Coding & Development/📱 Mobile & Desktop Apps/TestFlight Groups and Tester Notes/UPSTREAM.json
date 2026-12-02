@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/rorkai/app-store-connect-cli-skills",
+  "commit": "13194595ab6e438f3d2695101d654510c527731d",
+  "source_path": "skills/asc-testflight-orchestration",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "e6390dcb3ff246d4c9443dcbf20366a681e6f000b2236ebb5c53ed06c5ff8b8f"
+  },
+  "adaptations": []
+}

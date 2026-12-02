@@ -33,7 +33,14 @@ def audit():
                         roots = {n.split("/")[0] for n in names}
                         assert len(roots) == 1, "Expected exactly one top-level skill folder"
                         prefix = next(iter(roots)) + "/"
-                        assert {n[len(prefix):] for n in names} == set(before), "Missing or added asset"
+                        expected = set(before)
+                        if target == "claude":
+                            # Claude packages have a single entrypoint and exclude nested archives and plugin manifests.
+                            expected = {rel for rel in before if rel == "SKILL.md" or (
+                                Path(rel).name != "SKILL.md" and ".claude-plugin" not in Path(rel).parts
+                                and Path(rel).suffix.casefold() != ".zip"
+                            )}
+                        assert {n[len(prefix):] for n in names} == expected, f"Asset mismatch in {entry['path']} ({target})"
                         for name in names:
                             rel = name[len(prefix):]
                             data = archive.read(name)

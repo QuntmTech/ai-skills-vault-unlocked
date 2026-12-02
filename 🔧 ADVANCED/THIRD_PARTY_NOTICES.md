@@ -27,3 +27,11 @@ underlying plugin remains unchanged. Xcode entrypoints contain documented link
 adaptations with the originals preserved as UPSTREAM-SKILL.md. Every new package
 includes UPSTREAM.json (pinned source revision, original hashes, adaptations) and
 SOURCE.md. These additions do not change the licensing of the rest of the vault.
+
+## Mobile release additions — 2026-12-02
+
+- Expo EAS Store Delivery. MIT license included. [Pinned source](https://github.com/expo/skills/tree/a857fb5364531d58c6e702b3398acfbf40bbaf4b/plugins/expo/skills/eas-app-stores)
+- TestFlight Groups and Tester Notes. MIT license included. [Pinned source](https://github.com/rorkai/app-store-connect-cli-skills/tree/13194595ab6e438f3d2695101d654510c527731d/skills/asc-testflight-orchestration)
+- RevenueCat Sandbox Purchase Testing. MIT license included. [Pinned source](https://github.com/RevenueCat/ai-toolkit/tree/ae47c8cde37b43c4e721ef68d29bd4ba2cf34c91/revenuecat/skills/revenuecat-testing-setup)
+
+[Download and use the three release skills](docs/MOBILE-RELEASE-PICKS.md).

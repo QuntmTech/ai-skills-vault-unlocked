@@ -35,7 +35,8 @@ class UXImportsTests(unittest.TestCase):
                     for n in members:
                         if n.endswith('.py'): ast.parse(z.read(n).decode(),filename=n)
     def test_upload_batch_copies_unchanged(self):
-        for p,data in batches.outputs().items():
+        generated, _ = batches.outputs()
+        for p,data in generated.items():
             self.assertEqual(p.read_bytes(),data)
 
 if __name__=='__main__': unittest.main()

@@ -22700,5 +22700,98 @@
       "description": "Create quick low-fidelity wireframes and page structure sketches. Use this skill when the user wants a rough layout, wireframe, skeleton, mockup outline, or structural sketch of a page or screen before diving into visual design. This is for early-stage ideation where content hierarchy and layout matter more than colors and polish. Also trigger this when the user says 'sketch this out', 'rough layout', 'quick mockup', or 'show me the structure'."
     },
     "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 951,
+    "path": "skills/community/expo/eas-app-stores/SKILL.md",
+    "type": "skill",
+    "label": "eas-app-stores",
+    "issues": [],
+    "signals": [
+      "Claude upload description will be shortened; full text retained",
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "frontmatter": "MIT"
+      },
+      {
+        "file": "skills/community/expo/eas-app-stores/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "f14c9400f276b3568fe4ae7cf38594fb590e3c447294daceb4b9e1de33a9179d",
+    "file_count": 12,
+    "bytes": 77728,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [
+      "Shortened discovery description to 200 characters; full description retained in body"
+    ],
+    "original_metadata": {
+      "name": "eas-app-stores",
+      "description": "Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. Supports Expo and other React Native projects, plus existing native apps. Use for eas.json setup, release pipelines, signing, app versions and build numbers, store submissions, and listing metadata. For Expo websites and API routes, use eas-hosting; for adding React Native screens to a native app, use expo-brownfield.",
+      "license": "MIT"
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 952,
+    "path": "skills/community/revenuecat/revenuecat-testing-setup/SKILL.md",
+    "type": "skill",
+    "label": "revenuecat-testing-setup",
+    "issues": [],
+    "signals": [
+      "Claude upload description will be shortened; full text retained",
+      "Agent tools mentioned",
+      "Credentials/service setup mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/revenuecat/revenuecat-testing-setup/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "137f5f34ff24ab776f396d80ffe1841fa10414cbab0ea1da99e867cf9681026f",
+    "file_count": 9,
+    "bytes": 42860,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [
+      "Shortened discovery description to 200 characters; full description retained in body"
+    ],
+    "original_metadata": {
+      "name": "revenuecat-testing-setup",
+      "description": "Set up a testing environment for RevenueCat purchases without charging real money. Use when the user says test RevenueCat purchases, sandbox setup, StoreKit configuration file, license tester, how do I test purchases without real money, set up sandbox account, internal testing track, or test paywall on iOS, Android, Kotlin Multiplatform, Flutter, or React Native."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 953,
+    "path": "skills/community/rorkai/asc-testflight-orchestration/SKILL.md",
+    "type": "skill",
+    "label": "asc-testflight-orchestration",
+    "issues": [],
+    "signals": [],
+    "license_evidence": [
+      {
+        "file": "skills/community/rorkai/asc-testflight-orchestration/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "78fd6976bd7e0360a59a5662120ff0632420d81567d74c797b55978b5b6e062f",
+    "file_count": 4,
+    "bytes": 4353,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "asc-testflight-orchestration",
+      "description": "Orchestrate TestFlight distribution, groups, testers, and What to Test notes using asc. Use when rolling out betas."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
   }
 ]

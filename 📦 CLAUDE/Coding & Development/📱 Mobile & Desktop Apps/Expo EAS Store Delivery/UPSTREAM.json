@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/expo/skills",
+  "commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "source_path": "plugins/expo/skills/eas-app-stores",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "d313c7799b893378f490e5e0092baa98851772f723c5136d11c5e1e76ce213ea",
+    "agents/openai.yaml": "8dbb55d5571607b73dbe33710d5881c6fde148de3d743451cd22dcf4ab79507a",
+    "references/app-store-metadata.md": "49f2c37146e0283c5180920800983dda465a641aa66db64c1ab937d6623876a7",
+    "references/ios-app-store.md": "3776986212cc2ed469a4bf8324fd127ed098e1f7ce7aadf64688de74a682756a",
+    "references/native-ios.md": "539a4f986bf03d903b56e829d55e1a020a27ee8a2572d71e1685d91d88e75afa",
+    "references/play-store.md": "2fe95e6753c0568d57ab637c2eaca9ee5aaf3a38cf5d950559e6a2fe28bc0373",
+    "references/testflight.md": "bc0b64bedfd81dcee014ca9372125a075569b66e0da0a38783ddb1ef5b5f19be",
+    "references/workflows.md": "d6a3138c5bed222311224298a19bde115383d2904e54f958d5315a2497f4f71b",
+    "scripts/status-summary.cjs": "e904f37d86958e257a2117d0d9b88facfaf8f906c37419160c32190a4bc3239d"
+  },
+  "adaptations": []
+}

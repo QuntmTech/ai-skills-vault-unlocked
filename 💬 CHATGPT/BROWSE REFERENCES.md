@@ -114,10 +114,13 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 
 - [Android Clean Architecture](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Android%20Clean%20Architecture%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 - [Dart Flutter Patterns](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Dart%20Flutter%20Patterns%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Expo EAS Store Delivery](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Expo%20EAS%20Store%20Delivery%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Kotlin Coroutines Flows](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Kotlin%20Coroutines%20Flows%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [RevenueCat Sandbox Purchase Testing](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/RevenueCat%20Sandbox%20Purchase%20Testing%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Swift Actor Persistence](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Swift%20Actor%20Persistence%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Swift Concurrency 6 2](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Swift%20Concurrency%206%202%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [SwiftUI Expert](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/SwiftUI%20Expert%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [TestFlight Groups and Tester Notes](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/TestFlight%20Groups%20and%20Tester%20Notes%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 ### 🔀 GitHub & Code Review
 
 - [Brooks Review](Skill%20References/Coding%20%26%20Development/%F0%9F%94%80%20GitHub%20%26%20Code%20Review/Brooks%20Review%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged

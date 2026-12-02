@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scope": "Every catalog entry, including nested skill variants; static checks only",
-  "entry_count": 950,
-  "unique_package_contents": 596,
+  "entry_count": 953,
+  "unique_package_contents": 599,
   "exact_duplicate_groups": [
     [
       1,
@@ -1223,7 +1223,7 @@
   "format_counts": {
     "command-only": 86,
     "needs-review": 33,
-    "structurally-valid": 831
+    "structurally-valid": 834
   },
   "publication_status": "blocked-pending-provenance-and-license-review",
   "entries": [
@@ -18926,6 +18926,73 @@
       "package_sha256": "c05ff2e587a88a30fe3ca367a51a7b30fc901aca388ec20b457ad699e7062c6a",
       "file_count": 5,
       "bytes": 14193,
+      "missing_local_links": [],
+      "format": "structurally-valid"
+    },
+    {
+      "id": 951,
+      "path": "skills/community/expo/eas-app-stores/SKILL.md",
+      "type": "skill",
+      "label": "eas-app-stores",
+      "issues": [],
+      "signals": [
+        "Claude upload description will be shortened; full text retained",
+        "Agent tools mentioned"
+      ],
+      "license_evidence": [
+        {
+          "frontmatter": "MIT"
+        },
+        {
+          "file": "skills/community/expo/eas-app-stores/LICENSE"
+        }
+      ],
+      "publication": "review-required",
+      "package_sha256": "f14c9400f276b3568fe4ae7cf38594fb590e3c447294daceb4b9e1de33a9179d",
+      "file_count": 12,
+      "bytes": 77728,
+      "missing_local_links": [],
+      "format": "structurally-valid"
+    },
+    {
+      "id": 952,
+      "path": "skills/community/revenuecat/revenuecat-testing-setup/SKILL.md",
+      "type": "skill",
+      "label": "revenuecat-testing-setup",
+      "issues": [],
+      "signals": [
+        "Claude upload description will be shortened; full text retained",
+        "Agent tools mentioned",
+        "Credentials/service setup mentioned"
+      ],
+      "license_evidence": [
+        {
+          "file": "skills/community/revenuecat/revenuecat-testing-setup/LICENSE"
+        }
+      ],
+      "publication": "review-required",
+      "package_sha256": "137f5f34ff24ab776f396d80ffe1841fa10414cbab0ea1da99e867cf9681026f",
+      "file_count": 9,
+      "bytes": 42860,
+      "missing_local_links": [],
+      "format": "structurally-valid"
+    },
+    {
+      "id": 953,
+      "path": "skills/community/rorkai/asc-testflight-orchestration/SKILL.md",
+      "type": "skill",
+      "label": "asc-testflight-orchestration",
+      "issues": [],
+      "signals": [],
+      "license_evidence": [
+        {
+          "file": "skills/community/rorkai/asc-testflight-orchestration/LICENSE"
+        }
+      ],
+      "publication": "review-required",
+      "package_sha256": "78fd6976bd7e0360a59a5662120ff0632420d81567d74c797b55978b5b6e062f",
+      "file_count": 4,
+      "bytes": 4353,
       "missing_local_links": [],
       "format": "structurally-valid"
     }

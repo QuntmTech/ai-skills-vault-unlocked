@@ -230,10 +230,13 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 
 - [android-clean-architecture](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Android%20Clean%20Architecture/VAULT%20GUIDE.md) — Packaging checked; 2 identical source copies
 - [dart-flutter-patterns](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Dart%20Flutter%20Patterns/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
+- [eas-app-stores](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Expo%20EAS%20Store%20Delivery/VAULT%20GUIDE.md) — Needs tool/setup review
 - [kotlin-coroutines-flows](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Kotlin%20Coroutines%20Flows/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
+- [revenuecat-testing-setup](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/RevenueCat%20Sandbox%20Purchase%20Testing/VAULT%20GUIDE.md) — Needs tool/setup review
 - [swift-actor-persistence](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Swift%20Actor%20Persistence/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [swift-concurrency-6-2](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Swift%20Concurrency%206%202/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [swiftui-expert-skill](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/SwiftUI%20Expert/VAULT%20GUIDE.md) — Needs tool/setup review
+- [asc-testflight-orchestration](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/TestFlight%20Groups%20and%20Tester%20Notes/VAULT%20GUIDE.md) — Packaging checked
 ### 🔀 GitHub & Code Review
 
 - [brooks-review](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%80%20GitHub%20%26%20Code%20Review/Brooks%20Review/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies

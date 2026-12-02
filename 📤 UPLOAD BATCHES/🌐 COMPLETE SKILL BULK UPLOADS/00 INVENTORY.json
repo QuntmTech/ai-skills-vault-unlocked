@@ -1,14 +1,14 @@
 {
   "summary": {
-    "source_zip_packages": 497,
-    "distinct_primary_internal_names": 428,
+    "source_zip_packages": 500,
+    "distinct_primary_internal_names": 431,
     "same_name_alternate_packages": 69,
-    "claude_new_primary": 409,
+    "claude_new_primary": 412,
     "claude_previously_prepared_primary": 19,
-    "chatgpt_primary": 428,
+    "chatgpt_primary": 431,
     "maximum_zips_per_numbered_batch": 20,
     "category_counts": {
-      "Coding & Development": 145,
+      "Coding & Development": 148,
       "Design & Media": 32,
       "Writing & Documents": 16,
       "Marketing & Business": 38,
@@ -924,6 +924,20 @@
     {
       "platform": "Claude",
       "section": "new-primary",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0951 — Expo EAS Store Delivery.zip",
+      "file": "0951 — Expo EAS Store Delivery.zip",
+      "id": 951,
+      "internal_name": "eas-app-stores",
+      "display_name": "Expo EAS Store Delivery",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/Expo EAS Store Delivery/0951-eas-app-stores-claude.zip",
+      "sha256": "8175579653362b47660bbae67af975c4ecb41140b4313a0f39882b40943010ed"
+    },
+    {
+      "platform": "Claude",
+      "section": "new-primary",
       "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0112 — Kotlin Coroutines Flows.zip",
       "file": "0112 — Kotlin Coroutines Flows.zip",
       "id": 112,
@@ -934,6 +948,20 @@
       "status": "Needs tool/setup review",
       "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/Kotlin Coroutines Flows/0112-kotlin-coroutines-flows-claude.zip",
       "sha256": "9315b4c0e83916d1d5245830ed4e13e53b6b80d10f38a1a2c90b678cda464184"
+    },
+    {
+      "platform": "Claude",
+      "section": "new-primary",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0952 — RevenueCat Sandbox Purchase Testing.zip",
+      "file": "0952 — RevenueCat Sandbox Purchase Testing.zip",
+      "id": 952,
+      "internal_name": "revenuecat-testing-setup",
+      "display_name": "RevenueCat Sandbox Purchase Testing",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/RevenueCat Sandbox Purchase Testing/0952-revenuecat-testing-setup-claude.zip",
+      "sha256": "69571023b3f15a050cc2c396178877b9127d38f6cc526f90204b05dfb52242b3"
     },
     {
       "platform": "Claude",
@@ -976,6 +1004,20 @@
       "status": "Needs tool/setup review",
       "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/SwiftUI Expert/0936-swiftui-expert-skill-claude.zip",
       "sha256": "52821c704a3f0c8c2755f01b50fc6d6b056ea679906633f7e13c469de6e43916"
+    },
+    {
+      "platform": "Claude",
+      "section": "new-primary",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0953 — TestFlight Groups and Tester Notes.zip",
+      "file": "0953 — TestFlight Groups and Tester Notes.zip",
+      "id": 953,
+      "internal_name": "asc-testflight-orchestration",
+      "display_name": "TestFlight Groups and Tester Notes",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "status": "Packaging checked",
+      "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/TestFlight Groups and Tester Notes/0953-asc-testflight-orchestration-claude.zip",
+      "sha256": "f856623e7bd1b9586afb6fc40e3effc2c2304e5a3d4e92ff09c6f762312d9f0f"
     },
     {
       "platform": "Claude",
@@ -1106,7 +1148,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0119 — Laravel Security.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0119 — Laravel Security.zip",
       "file": "0119 — Laravel Security.zip",
       "id": 119,
       "internal_name": "laravel-security",
@@ -1120,7 +1162,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0142 — Perl Security.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0142 — Perl Security.zip",
       "file": "0142 — Perl Security.zip",
       "id": 142,
       "internal_name": "perl-security",
@@ -1134,7 +1176,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0164 — Security Bounty Hunter.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0164 — Security Bounty Hunter.zip",
       "file": "0164 — Security Bounty Hunter.zip",
       "id": 164,
       "internal_name": "security-bounty-hunter",
@@ -1386,7 +1428,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0596 — AI Gateway.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0596 — AI Gateway.zip",
       "file": "0596 — AI Gateway.zip",
       "id": 596,
       "internal_name": "ai-gateway",
@@ -1400,7 +1442,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0676 — AI Generation Persistence.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0676 — AI Generation Persistence.zip",
       "file": "0676 — AI Generation Persistence.zip",
       "id": 676,
       "internal_name": "ai-generation-persistence",
@@ -1414,7 +1456,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0598 — AI SDK.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0598 — AI SDK.zip",
       "file": "0598 — AI SDK.zip",
       "id": 598,
       "internal_name": "ai-sdk",
@@ -1666,7 +1708,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0121 — Laravel Verification.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0121 — Laravel Verification.zip",
       "file": "0121 — Laravel Verification.zip",
       "id": 121,
       "internal_name": "laravel-verification",
@@ -1680,7 +1722,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0143 — Perl Testing.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0143 — Perl Testing.zip",
       "file": "0143 — Perl Testing.zip",
       "id": 143,
       "internal_name": "perl-testing",
@@ -1694,7 +1736,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0152 — Python Testing.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0152 — Python Testing.zip",
       "file": "0152 — Python Testing.zip",
       "id": 152,
       "internal_name": "python-testing",
@@ -1708,7 +1750,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0161 — Rust Testing.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0161 — Rust Testing.zip",
       "file": "0161 — Rust Testing.zip",
       "id": 161,
       "internal_name": "rust-testing",
@@ -1722,7 +1764,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0177 — Springboot TDD.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0177 — Springboot TDD.zip",
       "file": "0177 — Springboot TDD.zip",
       "id": 177,
       "internal_name": "springboot-tdd",
@@ -1736,7 +1778,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0178 — Springboot Verification.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0178 — Springboot Verification.zip",
       "file": "0178 — Springboot Verification.zip",
       "id": 178,
       "internal_name": "springboot-verification",
@@ -1750,7 +1792,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0182 — Swift Protocol Di Testing.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0182 — Swift Protocol Di Testing.zip",
       "file": "0182 — Swift Protocol Di Testing.zip",
       "id": 182,
       "internal_name": "swift-protocol-di-testing",
@@ -1764,7 +1806,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0761 — Systematic Debugging.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0761 — Systematic Debugging.zip",
       "file": "0761 — Systematic Debugging.zip",
       "id": 761,
       "internal_name": "systematic-debugging",
@@ -1778,7 +1820,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0184 — TDD Workflow.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0184 — TDD Workflow.zip",
       "file": "0184 — TDD Workflow.zip",
       "id": 184,
       "internal_name": "tdd-workflow",
@@ -1792,7 +1834,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0762 — Test Driven Development.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0762 — Test Driven Development.zip",
       "file": "0762 — Test Driven Development.zip",
       "id": 762,
       "internal_name": "test-driven-development",
@@ -1806,7 +1848,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0511 — Vercel Plugin Eval.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0511 — Vercel Plugin Eval.zip",
       "file": "0511 — Vercel Plugin Eval.zip",
       "id": 511,
       "internal_name": "vercel-plugin-eval",
@@ -1820,7 +1862,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0199 — Webapp Testing.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0199 — Webapp Testing.zip",
       "file": "0199 — Webapp Testing.zip",
       "id": 199,
       "internal_name": "webapp-testing",
@@ -1834,7 +1876,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0569 — Artifact Template Operating Review.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0569 — Artifact Template Operating Review.zip",
       "file": "0569 — Artifact Template Operating Review.zip",
       "id": 569,
       "internal_name": "artifact-template-operating-review",
@@ -1848,7 +1890,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0038 — Code Tour.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0038 — Code Tour.zip",
       "file": "0038 — Code Tour.zip",
       "id": 38,
       "internal_name": "code-tour",
@@ -1862,7 +1904,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0039 — Codebase Recon.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0039 — Codebase Recon.zip",
       "file": "0039 — Codebase Recon.zip",
       "id": 39,
       "internal_name": "codebase-recon",
@@ -1876,7 +1918,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0103 — Improve Codebase Architecture.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0103 — Improve Codebase Architecture.zip",
       "file": "0103 — Improve Codebase Architecture.zip",
       "id": 103,
       "internal_name": "improve-codebase-architecture",
@@ -1890,7 +1932,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0734 — Learn Codebase.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0734 — Learn Codebase.zip",
       "file": "0734 — Learn Codebase.zip",
       "id": 734,
       "internal_name": "learn-codebase",
@@ -1904,7 +1946,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0133 — Nodejs Keccak256.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0133 — Nodejs Keccak256.zip",
       "file": "0133 — Nodejs Keccak256.zip",
       "id": 133,
       "internal_name": "nodejs-keccak256",
@@ -1918,7 +1960,7 @@
     {
       "platform": "Claude",
       "section": "new-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 16 skills/0144 — Plankton Code Quality.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/📦 CLAUDE — BULK UPLOADS/01 UPLOAD THESE NEXT — NEW PRIMARY SKILLS/Coding & Development/Batch 07 — 19 skills/0144 — Plankton Code Quality.zip",
       "file": "0144 — Plankton Code Quality.zip",
       "id": 144,
       "internal_name": "plankton-code-quality",
@@ -7882,6 +7924,20 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0951 — Expo EAS Store Delivery.zip",
+      "file": "0951 — Expo EAS Store Delivery.zip",
+      "id": 951,
+      "internal_name": "eas-app-stores",
+      "display_name": "Expo EAS Store Delivery",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/Expo EAS Store Delivery/0951-eas-app-stores-claude.zip",
+      "sha256": "8175579653362b47660bbae67af975c4ecb41140b4313a0f39882b40943010ed"
+    },
+    {
+      "platform": "ChatGPT",
+      "section": "all-primary",
       "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0112 — Kotlin Coroutines Flows.zip",
       "file": "0112 — Kotlin Coroutines Flows.zip",
       "id": 112,
@@ -7892,6 +7948,20 @@
       "status": "Needs tool/setup review",
       "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/Kotlin Coroutines Flows/0112-kotlin-coroutines-flows-claude.zip",
       "sha256": "9315b4c0e83916d1d5245830ed4e13e53b6b80d10f38a1a2c90b678cda464184"
+    },
+    {
+      "platform": "ChatGPT",
+      "section": "all-primary",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0952 — RevenueCat Sandbox Purchase Testing.zip",
+      "file": "0952 — RevenueCat Sandbox Purchase Testing.zip",
+      "id": 952,
+      "internal_name": "revenuecat-testing-setup",
+      "display_name": "RevenueCat Sandbox Purchase Testing",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/RevenueCat Sandbox Purchase Testing/0952-revenuecat-testing-setup-claude.zip",
+      "sha256": "69571023b3f15a050cc2c396178877b9127d38f6cc526f90204b05dfb52242b3"
     },
     {
       "platform": "ChatGPT",
@@ -7934,6 +8004,20 @@
       "status": "Needs tool/setup review",
       "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/SwiftUI Expert/0936-swiftui-expert-skill-claude.zip",
       "sha256": "52821c704a3f0c8c2755f01b50fc6d6b056ea679906633f7e13c469de6e43916"
+    },
+    {
+      "platform": "ChatGPT",
+      "section": "all-primary",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0953 — TestFlight Groups and Tester Notes.zip",
+      "file": "0953 — TestFlight Groups and Tester Notes.zip",
+      "id": 953,
+      "internal_name": "asc-testflight-orchestration",
+      "display_name": "TestFlight Groups and Tester Notes",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "status": "Packaging checked",
+      "source": "📦 CLAUDE/Coding & Development/📱 Mobile & Desktop Apps/TestFlight Groups and Tester Notes/0953-asc-testflight-orchestration-claude.zip",
+      "sha256": "f856623e7bd1b9586afb6fc40e3effc2c2304e5a3d4e92ff09c6f762312d9f0f"
     },
     {
       "platform": "ChatGPT",
@@ -8064,7 +8148,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0011 — API Connector Builder.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0011 — API Connector Builder.zip",
       "file": "0011 — API Connector Builder.zip",
       "id": 11,
       "internal_name": "api-connector-builder",
@@ -8078,7 +8162,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0014 — Apify Automation.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0014 — Apify Automation.zip",
       "file": "0014 — Apify Automation.zip",
       "id": 14,
       "internal_name": "apify-automation",
@@ -8092,7 +8176,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 04 — 20 skills/0034 — Claude API.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0034 — Claude API.zip",
       "file": "0034 — Claude API.zip",
       "id": 34,
       "internal_name": "anthropic-api",
@@ -8344,7 +8428,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0594 — Supabase Postgres Best Practices.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0594 — Supabase Postgres Best Practices.zip",
       "file": "0594 — Supabase Postgres Best Practices.zip",
       "id": 594,
       "internal_name": "supabase-postgres-best-practices",
@@ -8358,7 +8442,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0037 — Cloudflare Deploy.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0037 — Cloudflare Deploy.zip",
       "file": "0037 — Cloudflare Deploy.zip",
       "id": 37,
       "internal_name": "cloudflare-deploy",
@@ -8372,7 +8456,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 05 — 20 skills/0066 — Deploy Pipeline.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0066 — Deploy Pipeline.zip",
       "file": "0066 — Deploy Pipeline.zip",
       "id": 66,
       "internal_name": "deploy-pipeline",
@@ -8624,7 +8708,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0027 — Brooks Test.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 07 — 20 skills/0027 — Brooks Test.zip",
       "file": "0027 — Brooks Test.zip",
       "id": 27,
       "internal_name": "brooks-test",
@@ -8638,7 +8722,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0054 — C++ Testing.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 07 — 20 skills/0054 — C++ Testing.zip",
       "file": "0054 — C++ Testing.zip",
       "id": 54,
       "internal_name": "cpp-testing",
@@ -8652,7 +8736,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 06 — 20 skills/0056 — Csharp Testing.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 07 — 20 skills/0056 — Csharp Testing.zip",
       "file": "0056 — Csharp Testing.zip",
       "id": 56,
       "internal_name": "csharp-testing",
@@ -8904,7 +8988,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 07 — 20 skills/0199 — Webapp Testing.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 8 skills/0199 — Webapp Testing.zip",
       "file": "0199 — Webapp Testing.zip",
       "id": 199,
       "internal_name": "webapp-testing",
@@ -8918,7 +9002,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 07 — 20 skills/0569 — Artifact Template Operating Review.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 8 skills/0569 — Artifact Template Operating Review.zip",
       "file": "0569 — Artifact Template Operating Review.zip",
       "id": 569,
       "internal_name": "artifact-template-operating-review",
@@ -8932,7 +9016,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 07 — 20 skills/0038 — Code Tour.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 8 skills/0038 — Code Tour.zip",
       "file": "0038 — Code Tour.zip",
       "id": 38,
       "internal_name": "code-tour",
@@ -8946,7 +9030,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 5 skills/0039 — Codebase Recon.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 8 skills/0039 — Codebase Recon.zip",
       "file": "0039 — Codebase Recon.zip",
       "id": 39,
       "internal_name": "codebase-recon",
@@ -8960,7 +9044,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 5 skills/0103 — Improve Codebase Architecture.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 8 skills/0103 — Improve Codebase Architecture.zip",
       "file": "0103 — Improve Codebase Architecture.zip",
       "id": 103,
       "internal_name": "improve-codebase-architecture",
@@ -8974,7 +9058,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 5 skills/0734 — Learn Codebase.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 8 skills/0734 — Learn Codebase.zip",
       "file": "0734 — Learn Codebase.zip",
       "id": 734,
       "internal_name": "learn-codebase",
@@ -8988,7 +9072,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 5 skills/0133 — Nodejs Keccak256.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 8 skills/0133 — Nodejs Keccak256.zip",
       "file": "0133 — Nodejs Keccak256.zip",
       "id": 133,
       "internal_name": "nodejs-keccak256",
@@ -9002,7 +9086,7 @@
     {
       "platform": "ChatGPT",
       "section": "all-primary",
-      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 5 skills/0144 — Plankton Code Quality.zip",
+      "batch": "🌐 COMPLETE SKILL BULK UPLOADS/💬 CHATGPT — BULK UPLOADS/01 ALL PRIMARY SKILLS/Coding & Development/Batch 08 — 8 skills/0144 — Plankton Code Quality.zip",
       "file": "0144 — Plankton Code Quality.zip",
       "id": 144,
       "internal_name": "plankton-code-quality",

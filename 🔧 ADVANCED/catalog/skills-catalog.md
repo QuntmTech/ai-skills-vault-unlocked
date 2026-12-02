@@ -1,6 +1,6 @@
 # Skills and commands catalog
 
-**950 source entries:** 864 skills and 86 commands.
+**953 source entries:** 867 skills and 86 commands.
 
 Every link is repository-relative and can be opened directly on GitHub.
 Review a skill before installing or executing any included script.
@@ -982,6 +982,12 @@ Review a skill before installing or executing any included script.
 - [`xcode-build-orchestrator`](../skills/community/xcode/xcode-build-orchestrator/SKILL.md) — Orchestrate Xcode build optimization by benchmarking first, running the specialist analysis skills, prioritizing findings, requesting explicit approval, delegating approved fixes to xcode-build-fixer, and re-benchmarking after changes. Use when a developer wants an end-to-end build optimization workflow, asks to speed up Xcode builds, wants a full build audit, or needs a recommend-first optimization pass covering compilation, project settings, and packages.
 - [`xcode-compilation-analyzer`](../skills/community/xcode/xcode-compilation-analyzer/SKILL.md) — Analyze Swift and mixed-language compile hotspots using build timing summaries and Swift frontend diagnostics, then produce a recommend-first source-level optimization plan. Use when a developer reports slow compilation, type-checking warnings, expensive clean-build compile phases, long CompileSwiftSources tasks, warn-long-function-bodies output, or wants to speed up Swift type checking.
 - [`xcode-project-analyzer`](../skills/community/xcode/xcode-project-analyzer/SKILL.md) — Audit Xcode project configuration, build settings, scheme behavior, and script phases to find build-time improvements with explicit approval gates. Use when a developer wants project-level build analysis, slow incremental builds, guidance on target dependencies, build settings review, run script phase analysis, parallelization improvements, or module-map and DEFINES_MODULE configuration.
+
+## Mobile release additions — 2026-12-02 (3)
+
+- [`asc-testflight-orchestration`](../skills/community/rorkai/asc-testflight-orchestration/SKILL.md) — Orchestrate TestFlight distribution, groups, testers, and What to Test notes using asc. Use when rolling out betas.
+- [`eas-app-stores`](../skills/community/expo/eas-app-stores/SKILL.md) — Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. Supports Expo and other React Native projects, plus existing native apps. Use for eas.json setup, release pipelines, signing, app versions and build numbers, store submissions, and listing metadata. For Expo websites and API routes, use eas-hosting; for adding React Native screens to a native app, use expo-brownfield.
+- [`revenuecat-testing-setup`](../skills/community/revenuecat/revenuecat-testing-setup/SKILL.md) — Set up a testing environment for RevenueCat purchases without charging real money. Use when the user says test RevenueCat purchases, sandbox setup, StoreKit configuration file, license tester, how do I test purchases without real money, set up sandbox account, internal testing track, or test paywall on iOS, Android, Kotlin Multiplatform, Flutter, or React Native.
 
 ## UX design additions — 2026-09-25 (8)
 

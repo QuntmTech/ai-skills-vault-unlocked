@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "entry_count": 950,
+  "entry_count": 953,
   "entries": [
     {
       "id": 1,
@@ -7601,6 +7601,30 @@
       "collection": "UX design additions — 2026-09-25",
       "description": "Create quick low-fidelity wireframes and page structure sketches. Use this skill when the user wants a rough layout, wireframe, skeleton, mockup outline, or structural sketch of a page or screen before diving into visual design. This is for early-stage ideation where content hierarchy and layout matter more than colors and polish. Also trigger this when the user says 'sketch this out', 'rough layout', 'quick mockup', or 'show me the structure'.",
       "path": "skills/community/ux-design/wireframe-agent/SKILL.md"
+    },
+    {
+      "id": 951,
+      "label": "eas-app-stores",
+      "type": "skill",
+      "collection": "Mobile release additions — 2026-12-02",
+      "description": "Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. Supports Expo and other React Native projects, plus existing native apps. Use for eas.json setup, release pipelines, signing, app versions and build numbers, store submissions, and listing metadata. For Expo websites and API routes, use eas-hosting; for adding React Native screens to a native app, use expo-brownfield.",
+      "path": "skills/community/expo/eas-app-stores/SKILL.md"
+    },
+    {
+      "id": 952,
+      "label": "revenuecat-testing-setup",
+      "type": "skill",
+      "collection": "Mobile release additions — 2026-12-02",
+      "description": "Set up a testing environment for RevenueCat purchases without charging real money. Use when the user says test RevenueCat purchases, sandbox setup, StoreKit configuration file, license tester, how do I test purchases without real money, set up sandbox account, internal testing track, or test paywall on iOS, Android, Kotlin Multiplatform, Flutter, or React Native.",
+      "path": "skills/community/revenuecat/revenuecat-testing-setup/SKILL.md"
+    },
+    {
+      "id": 953,
+      "label": "asc-testflight-orchestration",
+      "type": "skill",
+      "collection": "Mobile release additions — 2026-12-02",
+      "description": "Orchestrate TestFlight distribution, groups, testers, and What to Test notes using asc. Use when rolling out betas.",
+      "path": "skills/community/rorkai/asc-testflight-orchestration/SKILL.md"
     }
   ]
 }

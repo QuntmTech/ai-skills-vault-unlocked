@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/RevenueCat/ai-toolkit",
+  "commit": "ae47c8cde37b43c4e721ef68d29bd4ba2cf34c91",
+  "source_path": "revenuecat/skills/revenuecat-testing-setup",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "187f61e69901fbd434590b8592e1737ba19a7a2626f93e7c52e37f4f435d0b39",
+    "platforms/android.md": "71f8d52dde7b5089fb128afad21082394ac4be04229449fbdfee4e2df4f9d0db",
+    "platforms/flutter.md": "b3a8708bfd607a3bcfee54bf15ca7745781726795f39ffb4280c1aa06d6b3fa0",
+    "platforms/ios.md": "645cd330a8e2d52b6a1440b2fea4c8abe146838c61ee5c86a5d030aa07ced083",
+    "platforms/kmp.md": "917f41a988e127e9081126a655d4049f72756783359e2de906d82a5c00ffebaa",
+    "platforms/react-native.md": "0b8ba6f629ae6f0ea1d032f9b28702bfa50c9e74802f0384483f5ce9a9ab600f"
+  },
+  "adaptations": []
+}

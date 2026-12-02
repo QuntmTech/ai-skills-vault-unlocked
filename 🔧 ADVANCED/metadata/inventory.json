@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "entry_count": 950,
-  "skill_file_count": 864,
+  "entry_count": 953,
+  "skill_file_count": 867,
   "command_file_count": 86,
   "entries": [
     {
@@ -6726,6 +6726,14 @@
     },
     {
       "type": "skill",
+      "path": "skills/community/expo/eas-app-stores/SKILL.md",
+      "bytes": 13430,
+      "sha256": "d313c7799b893378f490e5e0092baa98851772f723c5136d11c5e1e76ce213ea",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/expo/eas-app-stores/LICENSE"
+    },
+    {
+      "type": "skill",
       "path": "skills/community/impeccable/impeccable/SKILL.md",
       "bytes": 12146,
       "sha256": "b71863a370c38c6afdf2ec401118b4c68ebdac4b1527d6920e8d849d8cb15c24",
@@ -6771,6 +6779,22 @@
       "sha256": "6dfd6bd485f62448385844cb9eceefcee0977c843d7a1c9e6077590d4e19d1ec",
       "license_status": "adjacent-license-found",
       "license_path": "skills/community/marketing/product-marketing/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/revenuecat/revenuecat-testing-setup/SKILL.md",
+      "bytes": 7998,
+      "sha256": "187f61e69901fbd434590b8592e1737ba19a7a2626f93e7c52e37f4f435d0b39",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/revenuecat/revenuecat-testing-setup/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/rorkai/asc-testflight-orchestration/SKILL.md",
+      "bytes": 2475,
+      "sha256": "e6390dcb3ff246d4c9443dcbf20366a681e6f000b2236ebb5c53ed06c5ff8b8f",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/rorkai/asc-testflight-orchestration/LICENSE"
     },
     {
       "type": "skill",

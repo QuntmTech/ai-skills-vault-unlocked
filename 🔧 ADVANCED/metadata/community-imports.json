@@ -345,6 +345,45 @@
       "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "commit": "dcc40ff5133ef78276117db0cc34e7b83cc8aeba",
       "license": "MIT"
+    },
+    "skills/community/expo/eas-app-stores/SKILL.md": {
+      "collection": "Mobile release additions — 2026-12-02",
+      "display_name": "Expo EAS Store Delivery",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "setup_notes": [
+        "Check the Expo owner, app, Apple team and destination before starting a build. EAS can use paid resources. A TestFlight request ends with the intended beta group.",
+        "Requires appropriate host tools and account access for live operations."
+      ],
+      "repository": "https://github.com/expo/skills",
+      "commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+      "license": "MIT"
+    },
+    "skills/community/rorkai/asc-testflight-orchestration/SKILL.md": {
+      "collection": "Mobile release additions — 2026-12-02",
+      "display_name": "TestFlight Groups and Tester Notes",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "setup_notes": [
+        "The upstream examples use the asc CLI. Select the account and app explicitly. Tester exports can contain personal data. Keep existing memberships unless the owner requests a change.",
+        "Requires appropriate host tools and account access for live operations."
+      ],
+      "repository": "https://github.com/rorkai/app-store-connect-cli-skills",
+      "commit": "13194595ab6e438f3d2695101d654510c527731d",
+      "license": "MIT"
+    },
+    "skills/community/revenuecat/revenuecat-testing-setup/SKILL.md": {
+      "collection": "Mobile release additions — 2026-12-02",
+      "display_name": "RevenueCat Sandbox Purchase Testing",
+      "category": "Coding & Development",
+      "subcategory": "📱 Mobile & Desktop Apps",
+      "setup_notes": [
+        "Match the store, SDK key type and test environment to the installed build. Verify purchases and restores with a sandbox tester. Record device and dashboard observations separately.",
+        "Requires appropriate host tools and account access for live operations."
+      ],
+      "repository": "https://github.com/RevenueCat/ai-toolkit",
+      "commit": "ae47c8cde37b43c4e721ef68d29bd4ba2cf34c91",
+      "license": "MIT"
     }
   }
 }
