@@ -1,0 +1,53 @@
+{
+  "repository": "https://github.com/EveryInc/compound-engineering-plugin",
+  "commit": "6ac8fc35e542f97f803031191513d17d99ba4999",
+  "source_path": "skills/ce-compound",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "5a72240a38fd884da77f2b4e8a5904915bd9f4a110fe1c0cba4b50b99d26a0db",
+    "assets/resolution-template.md": "7c05dae946af399474b5a08bb06bff499932288bfc44f9c928698d14266954a8",
+    "references/agents/best-practices-researcher.md": "b229bd061837efcf0fc8a213d55cffcb6c180490ed102b2e8c8a88610508873d",
+    "references/agents/data-integrity-guardian.md": "db9cd2ee40e30bdf8b84bb6abaff03f61b44a04218875637a651a66cbf0d7900",
+    "references/agents/framework-docs-researcher.md": "ed69994ce16ca470c8a50b521dd9719bd2b3eb8c364958c42348274177bd76b7",
+    "references/agents/pattern-recognition-specialist.md": "0d73822ccea06dd3e9a25e9e21e1908377cb9c5364b678b940fefef7f84c9580",
+    "references/agents/performance-oracle.md": "79abcaee9a66355d996937cc6562a507b4b8d2de52060be3153ecb2088941491",
+    "references/agents/security-sentinel.md": "66e7c91aacc31bc733fce2ddb748aa45575e35b088c37e41ee39be1c6112a2ce",
+    "references/agents/session-historian.md": "3bafb55f4a62ea98250a5d08a415fd16a1c9664792b77ff60dff692007c856f1",
+    "references/assembly.md": "279400de92aa5c8d4f108ecb9b91f89ca21a7f6c42f0ab36f9e6967fe80a127d",
+    "references/concepts-vocabulary.md": "c48d15fc6777ed9f7841ce6fc51f77e652c6e639849df440a8f37f78ed21d644",
+    "references/enhancement.md": "bb33b6aac6bec47c843d024d0bfc021ab64017c254a4c9e746b05db7a1ed628a",
+    "references/form.md": "5c36c70c59d9e7411426593f01eb96f1974d3be49bff705478b83d70ae590abf",
+    "references/grounding-validation.md": "efc0bd9b01c65ff432b1bed95e049ab8f20208b3ecf511afead47c93de0b97b7",
+    "references/lightweight.md": "52a4275e3ad5db89408a19565fd95ecd59707593152f8522fbbdd187e9e0051c",
+    "references/modes.md": "7087454ff8862f9e75146b6a131565967a67bfead8a917ffabc793a8f78bd4f7",
+    "references/refresh/classify.md": "9c9e84376c40d98bb31dc6b91f9eee3a44de46149e0707249cb03e144fd910c9",
+    "references/refresh/commit.md": "f1bd550af4477c308fc5d997ad60e32189397b83b73b4f5aa1b80fb03cad701b",
+    "references/refresh/discoverability.md": "fd8f771c9be9d207ed42b16dc76f45d8c1b976e682b5cdaac6b5de4f447769be",
+    "references/refresh/investigate.md": "c92f22071f03f07f783c13a923c82f6dd6d9a84a841399958d46a1a4dcb5f5d5",
+    "references/refresh/modes.md": "8391bdcf614fad70f08fd05fc9b7fb63a2e11892d035d7b54910bf3c093bf316",
+    "references/refresh/overview.md": "531479bcd6b1532bc3830899075011f3d693b76e50dc2ee3d3e91b8b216f210b",
+    "references/refresh/per-action-flows.md": "7e185cdcab95760f95c4cd4ceb46ffa1fc740000ed915d5b76d9d14948a60cbc",
+    "references/refresh/report.md": "2833987882b53dae43c0eae031ed07b974a008c19755195670129d49517fca6d",
+    "references/refresh/scope.md": "4946f9e78af90839530ec61cdf92ab4d808742111a7c9290b30a18e59f4441f5",
+    "references/refresh/worth-audit.md": "c33826458c928644bdfbddd3b88c933eb6a6c4db43bd22efc13c4f3688d5240c",
+    "references/refresh-and-discoverability.md": "4830d3e4c1271be341328376176edd421a1c186c4a2416dc2ad95aaaa1f6f07d",
+    "references/report.md": "278089110dbfcc7b986a5a873328921efa2735ee68abb83b2cfbe02282d588ed",
+    "references/research.md": "e3c913e9b5c5e99d741306997850c7e0658ae66036abbdcf289e8df21f7127e4",
+    "references/schema.yaml": "0a30073f59c10c9b701a95f938ebe362f7b04fdcbd36d685e70c9245b323ebf1",
+    "references/session-history.md": "c65fbb9ca4cc0ba2a77eca9d41bec65e352ab6e0f1ae251f3e9b9463baf6f662",
+    "references/yaml-schema.md": "b9c7027253398bfeaee503bde228f0b9279a047d01369cca01719b43210efd9a",
+    "scripts/packs-resolve.py": "133f8ec10aa7bd08870e1e3dfeb22e11f2f47c5833e296d2861f48946874e554",
+    "scripts/session-history/discover-sessions.sh": "de6d4f15b3f2b115b7b694ad7a4509ab06022da82cae366dc29fb43ea980855e",
+    "scripts/session-history/extract-errors.py": "3d1a4dace76519867b6a523d5d4fbf29c224dae800d2f8bf589346924227a1d8",
+    "scripts/session-history/extract-metadata.py": "f1981573eba268aafd23689b045e2023f902ae633fc0095b97010274ef79123a",
+    "scripts/session-history/extract-skeleton.py": "509c9c436589677a24755f305013a800d2e699b0f9e6aa3501fa5f8835a702b1",
+    "scripts/validate-doc-claims.py": "a8f4ac7d46d8af7946e978d39a508814da42756e4f8aa65582ca89dcef07337c",
+    "scripts/validate-frontmatter.py": "8aca81a3a16ce10b9b6ce4eb75abc2b8db4e37c953f63e01661c4e4b0ea8b12c"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

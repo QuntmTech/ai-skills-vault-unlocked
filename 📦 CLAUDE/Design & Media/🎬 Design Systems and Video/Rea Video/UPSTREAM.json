@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/JuneYaooo/rea-video",
+  "commit": "c0270c4ab1601bf00659d55d184e5086bb0fe62f",
+  "source_path": "skills/rea-video",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "SKILL.md": "2a2b6058aa65e339141f6acc860d2c12a9857cba8b3a7ce12a7d0cfdaad2a718",
+    "references/audio.md": "72dd43197844689ca83ed70ab4afb15748d7d89df6488cb1ad5312e6f3c407a6",
+    "references/review.md": "663d4ff81c444604502cb96811469d594c0203c7be52aee7a0ca8bbad4d299c9",
+    "references/taxonomy.md": "3953e3be2e9276244a928e7c49f37e603fc9f5317f417f97d8faa301319a661d"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "English analysis workflow only. Excludes third-party installation and promotional instructions. Original main document is kept solely for attribution and comparison.",
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

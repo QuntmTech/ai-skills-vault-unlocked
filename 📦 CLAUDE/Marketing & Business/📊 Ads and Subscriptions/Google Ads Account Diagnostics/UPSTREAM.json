@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/google/skills",
+  "commit": "a971ccc41adbc0dba995820afeaf496b32fb3087",
+  "source_path": "skills/ads/google-ads-api-account-diagnostics",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "SKILL.md": "09b2f3337211e784c499a4797d8b34e6d3f721803b26d6eeb935ef13a4538468"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

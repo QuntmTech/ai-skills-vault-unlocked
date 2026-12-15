@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/better-interface",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "a2a33cad3cd3d9192fcf959a83af09d933f468e166825d8b9ea99f05e6e27120",
+    "agents/openai.yaml": "541c5d823f474543d4f3a314a9292215f8c90c152249e72411ff3e3632cf55bc",
+    "review-format.md": "21655c85833395f0a617a54ae4517e365e663aada17d8995f0b4a65cf31d2697"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

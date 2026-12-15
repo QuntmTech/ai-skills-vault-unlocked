@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/ccusage/ccusage",
+  "commit": "61271ec678b31137d112d03581962e820a2017fb",
+  "source_path": null,
+  "license": "Original vault guide",
+  "upstream_files_sha256": {},
+  "preserved_as": {},
+  "adaptations": [
+    "Independent companion workflow written for this vault. No upstream content copied."
+  ]
+}

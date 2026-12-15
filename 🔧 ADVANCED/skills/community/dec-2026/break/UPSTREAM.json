@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/break",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "ea286368b3458b2b13080f41cfc215d90d42813038740ab9bec1d8addce38ec4",
+    "agents/openai.yaml": "e3e6b1a83f90763fa8cb166b4ec483ebc78fc84311fb0594d29f03d8ef76eddc",
+    "scenarios.md": "08416dd130474b6b9a5f347c831b1d029c7d0083d9787d9b25448544ef1b9112"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

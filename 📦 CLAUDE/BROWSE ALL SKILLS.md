@@ -237,6 +237,19 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 - [swift-concurrency-6-2](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Swift%20Concurrency%206%202/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [swiftui-expert-skill](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/SwiftUI%20Expert/VAULT%20GUIDE.md) — Needs tool/setup review
 - [asc-testflight-orchestration](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/TestFlight%20Groups%20and%20Tester%20Notes/VAULT%20GUIDE.md) — Packaging checked
+### 📲 Mobile Testing and Releases
+
+- [agent-device](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Agent%20Device/VAULT%20GUIDE.md) — Needs tool/setup review
+- [android-emulator](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Android%20Emulator/VAULT%20GUIDE.md) — Needs tool/setup review
+- [asc-submission-health](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/App%20Store%20Submission%20Health/VAULT%20GUIDE.md) — Needs tool/setup review
+- [dogfood](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Dogfood/VAULT%20GUIDE.md) — Needs tool/setup review
+- [eas-update-insights](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/EAS%20Update%20Insights/VAULT%20GUIDE.md) — Needs tool/setup review
+- [greenlight](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Greenlight/VAULT%20GUIDE.md) — Needs tool/setup review
+- [ios-simulator](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Ios%20Simulator/VAULT%20GUIDE.md) — Needs tool/setup review
+- [mobilebuildmcp-cli](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/MobileBuildMCP%20CLI/VAULT%20GUIDE.md) — Needs tool/setup review
+- [swift-testing-expert](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Swift%20Testing%20Expert/VAULT%20GUIDE.md) — Needs tool/setup review
+- [asc-crash-triage](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/TestFlight%20Crash%20Triage/VAULT%20GUIDE.md) — Needs tool/setup review
+- [ios-app-growth-developer](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/iOS%20App%20Growth/VAULT%20GUIDE.md) — Needs tool/setup review
 ### 🔀 GitHub & Code Review
 
 - [brooks-review](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%80%20GitHub%20%26%20Code%20Review/Brooks%20Review/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
@@ -273,6 +286,15 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 - [security-scan](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%90%20Security%20%26%20Authentication/Security%20Scan/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [security-threat-model](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%90%20Security%20%26%20Authentication/Security%20Threat%20Model/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [springboot-security](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%90%20Security%20%26%20Authentication/Springboot%20Security/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
+### 🔬 Code Review and Testing
+
+- [build-mcp-app](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Build%20MCP%20App/VAULT%20GUIDE.md) — Needs tool/setup review
+- [a11y-debugging](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Chrome%20Accessibility%20Debugging/VAULT%20GUIDE.md) — Needs tool/setup review
+- [web-perf](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Cloudflare%20Web%20Performance/VAULT%20GUIDE.md) — Needs tool/setup review
+- [code-review-graph](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Code%20Review%20Graph/VAULT%20GUIDE.md) — Needs tool/setup review
+- [ce-compound](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Compound%20Engineering/VAULT%20GUIDE.md) — Needs tool/setup review
+- [find-docs](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Context7%20Find%20Docs/VAULT%20GUIDE.md) — Needs tool/setup review
+- [promptfoo-evals](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Promptfoo%20Evals/VAULT%20GUIDE.md) — Needs tool/setup review
 ### 🗄️ Databases & Storage
 
 - [kotlin-exposed-patterns](../%F0%9F%93%A6%20CLAUDE/Coding%20%26%20Development/%F0%9F%97%84%EF%B8%8F%20Databases%20%26%20Storage/Kotlin%20Exposed%20Patterns/VAULT%20GUIDE.md) — Packaging checked; 2 identical source copies
@@ -363,6 +385,30 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 - [openai-templates:artifact-template-design-report](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Design%20Systems%20%26%20Reports/Artifact%20Template%20Design%20Report/VAULT%20GUIDE.md) — Needs tool/setup review
 - [openai-templates:artifact-template-system-design](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Design%20Systems%20%26%20Reports/Artifact%20Template%20System%20Design/VAULT%20GUIDE.md) — Needs tool/setup review
 - [theme-factory](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Design%20Systems%20%26%20Reports/Theme%20Factory/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
+### 🎨 Jakub Krehel Interface Design
+
+- [afk](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/AFK/VAULT%20GUIDE.md) — Needs tool/setup review
+- [better-accessibility](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Accessibility/VAULT%20GUIDE.md) — Needs tool/setup review
+- [better-colors](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Colors/VAULT%20GUIDE.md) — Needs tool/setup review
+- [better-interface](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Interface/VAULT%20GUIDE.md) — Needs tool/setup review
+- [better-layout](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Layout/VAULT%20GUIDE.md) — Needs tool/setup review
+- [better-motion](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Motion/VAULT%20GUIDE.md) — Needs tool/setup review
+- [better-typography](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Typography/VAULT%20GUIDE.md) — Needs tool/setup review
+- [better-ui](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20UI/VAULT%20GUIDE.md) — Needs tool/setup review
+- [better-writing](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Writing/VAULT%20GUIDE.md) — Needs tool/setup review
+- [break](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Break/VAULT%20GUIDE.md) — Needs tool/setup review
+- [build-design](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Build%20Design/VAULT%20GUIDE.md) — Needs tool/setup review
+- [explain-interface](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Explain%20Interface/VAULT%20GUIDE.md) — Needs tool/setup review
+- [interface-review](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Interface%20Review/VAULT%20GUIDE.md) — Needs tool/setup review
+- [state-machine](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/State%20Machine/VAULT%20GUIDE.md) — Needs tool/setup review
+- [upskill](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Upskill/VAULT%20GUIDE.md) — Needs tool/setup review
+- [variant](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Variant/VAULT%20GUIDE.md) — Needs tool/setup review
+- [viewport-audit](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Viewport%20Audit/VAULT%20GUIDE.md) — Needs tool/setup review
+### 🎬 Design Systems and Video
+
+- [antialgorithm](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%AC%20Design%20Systems%20and%20Video/Antialgorithm/VAULT%20GUIDE.md) — Needs tool/setup review
+- [extract-design-md](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%AC%20Design%20Systems%20and%20Video/Extract%20DESIGN.md/VAULT%20GUIDE.md) — Needs tool/setup review
+- [rea-video](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%AC%20Design%20Systems%20and%20Video/Rea%20Video/VAULT%20GUIDE.md) — Needs tool/setup review
 ### 🎬 Video, Motion & Demos
 
 - [manim-video](../%F0%9F%93%A6%20CLAUDE/Design%20%26%20Media/%F0%9F%8E%AC%20Video%2C%20Motion%20%26%20Demos/Manim%20Video/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
@@ -441,6 +487,13 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 
 - [openai-templates:artifact-template-business-review](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%BC%20Fundraising%20%26%20Business%20Materials/Artifact%20Template%20Business%20Review/VAULT%20GUIDE.md) — Needs tool/setup review
 - [investor-materials](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%BC%20Fundraising%20%26%20Business%20Materials/Investor%20Materials/VAULT%20GUIDE.md) — Packaging checked; 2 identical source copies
+### 📊 Ads and Subscriptions
+
+- [churn-prevention](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Churn%20Prevention/VAULT%20GUIDE.md) — Needs tool/setup review
+- [conversion-tracking](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Conversion%20Tracking/VAULT%20GUIDE.md) — Needs tool/setup review
+- [google-ads-api-account-diagnostics](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Google%20Ads%20Account%20Diagnostics/VAULT%20GUIDE.md) — Needs tool/setup review
+- [google-business-profile](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Google%20Business%20Profile/VAULT%20GUIDE.md) — Needs tool/setup review
+- [paywalls](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Paywalls/VAULT%20GUIDE.md) — Needs tool/setup review
 ### 📊 Paid Ads Strategy & Audits
 
 - [ads](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%93%8A%20Paid%20Ads%20Strategy%20%26%20Audits/Ads/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
@@ -477,6 +530,12 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 
 - [finance-billing-ops](../%F0%9F%93%A6%20CLAUDE/Research%20%26%20Data/%F0%9F%92%B0%20Finance%20%26%20Trading%20Research/Finance%20Billing%20Ops/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [llm-trading-agent-security](../%F0%9F%93%A6%20CLAUDE/Research%20%26%20Data/%F0%9F%92%B0%20Finance%20%26%20Trading%20Research/LLM%20Trading%20Agent%20Security/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
+### 📈 Reporting and Experiments
+
+- [brainstorm-experiments-new](../%F0%9F%93%A6%20CLAUDE/Research%20%26%20Data/%F0%9F%93%88%20Reporting%20and%20Experiments/New%20Product%20Experiments/VAULT%20GUIDE.md) — Needs tool/setup review
+- [performance-report](../%F0%9F%93%A6%20CLAUDE/Research%20%26%20Data/%F0%9F%93%88%20Reporting%20and%20Experiments/Performance%20Report/VAULT%20GUIDE.md) — Needs tool/setup review
+- [experiment-analysis](../%F0%9F%93%A6%20CLAUDE/Research%20%26%20Data/%F0%9F%93%88%20Reporting%20and%20Experiments/RevenueCat%20Experiment%20Analysis/VAULT%20GUIDE.md) — Needs tool/setup review
+- [validate-data](../%F0%9F%93%A6%20CLAUDE/Research%20%26%20Data/%F0%9F%93%88%20Reporting%20and%20Experiments/Validate%20Data/VAULT%20GUIDE.md) — Needs tool/setup review
 ### 📊 Spreadsheets & Data Analysis
 
 - [openai-templates:artifact-template-experiment-analysis](../%F0%9F%93%A6%20CLAUDE/Research%20%26%20Data/%F0%9F%93%8A%20Spreadsheets%20%26%20Data%20Analysis/Artifact%20Template%20Experiment%20Analysis/VAULT%20GUIDE.md) — Needs tool/setup review
@@ -631,6 +690,17 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 - [triage-issue](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%8B%20Planning%20%26%20Project%20Workflows/Triage%20Issue/VAULT%20GUIDE.md) — Needs tool/setup review; 3 identical source copies
 - [ubiquitous-language](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%8B%20Planning%20%26%20Project%20Workflows/Ubiquitous%20Language/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [ubiquitous-language](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%8B%20Planning%20%26%20Project%20Workflows/Ubiquitous%20Language%20%5Bvariant%200481%5D/VAULT%20GUIDE.md) — Needs tool/setup review
+### 📚 Notes and Retrieval
+
+- [defuddle](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Defuddle/VAULT%20GUIDE.md) — Needs tool/setup review
+- [json-canvas](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Json%20Canvas/VAULT%20GUIDE.md) — Needs tool/setup review
+- [knap](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Knap/VAULT%20GUIDE.md) — Needs tool/setup review
+- [obsidian-bases](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Obsidian%20Bases/VAULT%20GUIDE.md) — Needs tool/setup review
+- [obsidian-cli](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Obsidian%20Cli/VAULT%20GUIDE.md) — Needs tool/setup review
+- [obsidian-headless](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Obsidian%20Headless/VAULT%20GUIDE.md) — Needs tool/setup review
+- [obsidian-markdown](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Obsidian%20Markdown/VAULT%20GUIDE.md) — Needs tool/setup review
+- [qmd](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/QMD/VAULT%20GUIDE.md) — Needs tool/setup review
+- [session-recall](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Session%20Recall/VAULT%20GUIDE.md) — Packaging checked
 ### 🔌 Apps & Connected Services
 
 - [amazon-automation](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%94%8C%20Apps%20%26%20Connected%20Services/Amazon%20Automation/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
@@ -735,6 +805,16 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 - [skill-installer](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Skills%2C%20Plugins%20%26%20Configuration/Skill%20Installer/VAULT%20GUIDE.md) — Needs tool/setup review
 - [skill-stocktake](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Skills%2C%20Plugins%20%26%20Configuration/Skill%20Stocktake/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [superpowers:using-superpowers](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Skills%2C%20Plugins%20%26%20Configuration/Using%20Superpowers/VAULT%20GUIDE.md) — Needs tool/setup review
+### 🧰 Usage and Skill Maintenance
+
+- [ccusage](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/AI%20Usage%20with%20ccusage/VAULT%20GUIDE.md) — Needs tool/setup review
+- [agnix](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Agnix/VAULT%20GUIDE.md) — Needs tool/setup review
+- [skill-scan](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Cisco%20Skill%20Scanner%20Review/VAULT%20GUIDE.md) — Needs tool/setup review
+- [context-mode](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Context%20Mode/VAULT%20GUIDE.md) — Needs tool/setup review
+- [skillevaluator](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/NVIDIA%20SkillEvaluator/VAULT%20GUIDE.md) — Needs tool/setup review
+- [rtk-output](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/RTK%20Output%20Review/VAULT%20GUIDE.md) — Needs tool/setup review
+- [skill-distill](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Skill%20Distill/VAULT%20GUIDE.md) — Needs tool/setup review
+- [skillshare](../%F0%9F%93%A6%20CLAUDE/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Skillshare/VAULT%20GUIDE.md) — Needs tool/setup review
 
 ## Writing & Documents
 

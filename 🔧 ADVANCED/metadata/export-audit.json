@@ -3,7 +3,7 @@
   "scope": "ZIP integrity, layout, asset preservation and source preservation; not live imports",
   "counts": {
     "blocked": 52,
-    "passed": 1682
+    "passed": 1810
   },
   "entries": [
     {
@@ -8725,6 +8725,646 @@
     },
     {
       "id": 953,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 954,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 954,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 955,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 955,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 956,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 956,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 957,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 957,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 958,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 958,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 959,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 959,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 960,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 960,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 961,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 961,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 962,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 962,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 963,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 963,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 964,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 964,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 965,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 965,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 966,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 966,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 967,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 967,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 968,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 968,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 969,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 969,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 970,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 970,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 971,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 971,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 972,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 972,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 973,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 973,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 974,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 974,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 975,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 975,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 976,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 976,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 977,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 977,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 978,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 978,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 979,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 979,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 980,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 980,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 981,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 981,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 982,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 982,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 983,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 983,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 984,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 984,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 985,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 985,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 986,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 986,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 987,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 987,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 988,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 988,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 989,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 989,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 990,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 990,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 991,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 991,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 992,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 992,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 993,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 993,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 994,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 994,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 995,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 995,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 996,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 996,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 997,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 997,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 998,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 998,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 999,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 999,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1000,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1000,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1001,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1001,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1002,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1002,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1003,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1003,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1004,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1004,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1005,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1005,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1006,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1006,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1007,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1007,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1008,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1008,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1009,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1009,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1010,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1010,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1011,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1011,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1012,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1012,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1013,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1013,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1014,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1014,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1015,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1015,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1016,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1016,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1017,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1017,
       "target": "portable",
       "status": "passed"
     }

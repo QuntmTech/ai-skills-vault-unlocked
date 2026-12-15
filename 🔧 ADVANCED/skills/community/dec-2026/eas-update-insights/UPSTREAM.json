@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/expo/skills",
+  "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+  "source_path": "plugins/expo/skills/eas-update-insights",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "c4d703b2e966cffacc4071c04eb94b628d56be2ecd087d64feb31bca682af933",
+    "agents/openai.yaml": "79c7386592851ec16194ff9a540230ea712f7f1ce145a4b87c99d2d02fafc604",
+    "references/channel-insights-schema.md": "0ae32cf7c9e06c49eb4eeed5b933b31b2ae3af6b24ff970f282ba17880ed08bd",
+    "references/update-insights-schema.md": "435954f00640326c96b99c6cdd1b50c2462ba8286bd9bdef6c886c02a51faa16"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

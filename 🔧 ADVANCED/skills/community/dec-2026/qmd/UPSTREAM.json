@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/tobi/qmd",
+  "commit": "335195b753096a232a6a0171ec9c1e11f0d51719",
+  "source_path": "skills/qmd",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "32e5c92c9eb2001850e38f0669157aa34ab991134ce83e9867d8789bda0ddd32",
+    "references/mcp-setup.md": "457814981a35f713021dffe3c4950b960e31b0a54327229a0293f9d979a5c430"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/getsentry/MobileBuildMCP",
+  "commit": "2998ac77ebbca59544e88a27f34bfb830db9d924",
+  "source_path": "skills/mobilebuildmcp-cli",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "754ec68f840f9d10a7530f54ed572b35e66f961f125fa2060dd2631e2ad176b0"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

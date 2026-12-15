@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/tirth8205/code-review-graph",
+  "commit": "6298c4e714e767dc737e116f5915678e8e752c71",
+  "source_path": "code_review_graph/assets/code-review-graph",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "a3734b1b4990784bce803b3a37bd37fca5f2e8b3312ced34ff42de00b89abaae",
+    "agents/openai.yaml": "dd1ae3b88cb76e1c45dc77336aab6d4d24015c93b8e15730cf619adc320afafd",
+    "scripts/crg_readonly.py": "c9462f6d3deae8df28d156dccb316cd74ab99741043976e498f4a6b68ef13427"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/explain-interface",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "30d06b8e984be57675376bfc6a59288a88449f6372e1959d7935adb04ffd66a1",
+    "agents/openai.yaml": "3858853344ece1dd145523bd9d61c8905c4b2cb6c7307f023cc8666b8f4dc0bc",
+    "find-the-effect.md": "7bdc909d8ec064f0a7a295a4632f3790e8bf0226a3b98c76cb2fbf5fac46580a",
+    "from-an-image.md": "8b2287edc9d0c519251389257973fd237a1b44441cb265974ca66df842056e98",
+    "no-browser.md": "8d48861e81ff1c1634a9d0f0ffa5108aef78087b32e3f60a16edd46d864e2b17",
+    "read-the-system.md": "d21bcb5a9a1176a31a19b32f223a719326b9ad813db6f004f9a3e170bede7787"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

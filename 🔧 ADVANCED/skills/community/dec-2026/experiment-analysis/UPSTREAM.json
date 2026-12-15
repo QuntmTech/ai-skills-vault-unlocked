@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/RevenueCat/ai-toolkit",
+  "commit": "1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3",
+  "source_path": "revenuecat/skills/experiment-analysis",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "3bf9bee3216dae4bed017b2166c9f207db7b967c3d91506c97be2162bc5409c1"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

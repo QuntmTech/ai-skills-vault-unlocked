@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/rorkai/app-store-connect-cli-skills",
+  "commit": "c4dde4ddd467f5d7361c7d712089905f4b27fac8",
+  "source_path": "skills/asc-submission-health",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "da25395583d17497cdabf06e5f6f884823db448a6090a18c6b0755e3bb0bbf8f",
+    "references/app-privacy.md": "671a31e9c1c236e23ad6b8d52874a7a86c5f9d939ffb87eb4a5e7e8341abc425",
+    "references/digital-goods.md": "5beacf88fcfdcc661700666074a838813ac378fb91531230768b055b5f0cc802",
+    "references/readiness-repairs.md": "1115402d017b434579273dee371c61c3c6f7dc877fb406d3545640a5020969b4"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

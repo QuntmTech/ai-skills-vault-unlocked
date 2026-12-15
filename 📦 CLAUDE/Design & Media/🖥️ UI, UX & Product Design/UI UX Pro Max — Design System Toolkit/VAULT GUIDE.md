@@ -12,12 +12,9 @@ Do not unzip the individual skill ZIP for Claude upload. The ZIP may normalize m
 
 ## Requirements and limitations
 
-- Claude upload description will be shortened; full text retained
 - Agent tools mentioned
 - Executable code included; not executed or behavior-tested
-- Individual Claude upload package; archive checks are not live-import or behavior verification.
-- Internal name is vault-ui-ux-pro-max to reduce collisions; original entrypoint and MIT license are preserved.
-- Python/code execution is needed for the bundled search tool. Without it, use the included reference-only fallback; no plugin installation required.
+- Use Python 3 for local search. With no runtime use references/quick-reference.md and references/pro-rules.md. This replaces the earlier vault edition.
 - External tools or services mentioned — review availability
 
 Packaging checks do not prove runtime behavior, security, or redistribution rights.

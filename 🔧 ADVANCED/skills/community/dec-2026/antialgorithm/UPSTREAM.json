@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/mankidev/antialgorithm",
+  "commit": "8e00a8ef02820454e02553e4af3f2ab597122455",
+  "source_path": ".",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "32551777372feaea199b6de484dbab9fc72755f8abb8aac33b372f148a2c35b1",
+    "visuals.md": "5b6658079b9b3c28acd4e60db93c16cfce8a27bfa58032af7f1bf73f5b3d3981"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

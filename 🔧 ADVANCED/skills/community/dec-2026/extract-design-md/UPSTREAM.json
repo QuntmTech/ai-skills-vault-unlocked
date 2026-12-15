@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/google-labs-code/stitch-skills",
+  "commit": "c2faa51f051dcb233ab1d94a4360db716563b6f3",
+  "source_path": "plugins/stitch-design/skills/extract-design-md",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "SKILL.md": "479b62716bcd90e239a0e6766d490050b2281e12f6cd2cd58f86b29fe6a323ba",
+    "examples/DESIGN.md": "9a14478effd073d9fefc1f0e1084aab299078603d248406f1381462cd5a01c26",
+    "references/angular.md": "d43ea54ae1fb25d72f4d2ae28df73bf3c16b92d9da35a6638f5aa572ceeff8b3",
+    "references/plain-css.md": "a4e7a8efa8d8d7b33a214a4b146263bb029ba4ead478305436e7bb7ebeace80a",
+    "references/react-tailwind.md": "9b48abffd0240e7721edaa1526674699fbaaab5838efb5fac0276b7e5efc8e15",
+    "references/svelte.md": "f17530d1f2274ef5a8764355c979c992fe5c64a88a03270b69f43099fc117b9b",
+    "references/vue.md": "df8f4d1e166e4cca4d01a60f28a1ecf35ce45787669a79008ea0cad1ec709f9f",
+    "scripts/extract-live-url.mjs": "6b84892bf7799d22609d0a02e4aae4b5faac45556dd1ad2822c0536c47565576",
+    "tests/extract-live-url.test.mjs": "5965befd8b917255bd13baf6486c6a86239b9b739a6c2976d4f90f720f33a292"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

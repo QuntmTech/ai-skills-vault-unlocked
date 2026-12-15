@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/promptfoo/promptfoo",
+  "commit": "fe106340735f72245690793f6125a087002f72d2",
+  "source_path": "plugins/promptfoo/skills/promptfoo-evals",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "b2f3605f7b9bf67ef7d985ebd7d2b1f22d3ffb6b59b5a4558c8c31680775ff3b",
+    "agents/openai.yaml": "9632b009a937b9ed6d4c9319e6b0c2a2cc20f3b4d0dac78cc90cbeef1f6f7b83",
+    "references/eval-patterns.md": "6a546f974d815ad4420ab40884284bf7853b5cdfcdad7c398280be61db7e0f26",
+    "references/local-prerequisites.md": "6c40753c3497c9c47d1d32480ebc4c3918dfa605c279da14e4f8ef264db91acd"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Bundled ../promptfoo-provider-setup/references/local-prerequisites.md as references/local-prerequisites.md",
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

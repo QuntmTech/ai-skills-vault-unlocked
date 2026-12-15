@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/interface-review",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "51d38e6a44a6580db709d76c15ffe496539a6456c53318167f4198e43d42ed15",
+    "agents/openai.yaml": "c8bb068bbd40629f03d7d4c0284924f8df1dfdf7f1a7b0fabb88b265202fa23f",
+    "removed-signals.md": "85179b4e434cd2d2dbe68c0253e66d7f433a878147bfcdad8b904024c9e583cb",
+    "scope-resolution.md": "bbe09aeb8800ca741994aff3db47aed6fef9f55727e27c5959278fb2c66cd852"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

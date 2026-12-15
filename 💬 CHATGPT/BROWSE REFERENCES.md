@@ -121,6 +121,19 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 - [Swift Concurrency 6 2](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/Swift%20Concurrency%206%202%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [SwiftUI Expert](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/SwiftUI%20Expert%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [TestFlight Groups and Tester Notes](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B1%20Mobile%20%26%20Desktop%20Apps/TestFlight%20Groups%20and%20Tester%20Notes%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+### 📲 Mobile Testing and Releases
+
+- [Agent Device](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Agent%20Device%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Android Emulator](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Android%20Emulator%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [App Store Submission Health](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/App%20Store%20Submission%20Health%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Dogfood](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Dogfood%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [EAS Update Insights](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/EAS%20Update%20Insights%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Greenlight](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Greenlight%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Ios Simulator](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Ios%20Simulator%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [MobileBuildMCP CLI](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/MobileBuildMCP%20CLI%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Swift Testing Expert](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/Swift%20Testing%20Expert%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [TestFlight Crash Triage](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/TestFlight%20Crash%20Triage%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [iOS App Growth](Skill%20References/Coding%20%26%20Development/%F0%9F%93%B2%20Mobile%20Testing%20and%20Releases/iOS%20App%20Growth%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 ### 🔀 GitHub & Code Review
 
 - [Brooks Review](Skill%20References/Coding%20%26%20Development/%F0%9F%94%80%20GitHub%20%26%20Code%20Review/Brooks%20Review%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
@@ -156,6 +169,15 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 - [Security Scan](Skill%20References/Coding%20%26%20Development/%F0%9F%94%90%20Security%20%26%20Authentication/Security%20Scan%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Security Threat Model](Skill%20References/Coding%20%26%20Development/%F0%9F%94%90%20Security%20%26%20Authentication/Security%20Threat%20Model%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Springboot Security](Skill%20References/Coding%20%26%20Development/%F0%9F%94%90%20Security%20%26%20Authentication/Springboot%20Security%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+### 🔬 Code Review and Testing
+
+- [Build MCP App](Skill%20References/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Build%20MCP%20App%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Chrome Accessibility Debugging](Skill%20References/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Chrome%20Accessibility%20Debugging%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Cloudflare Web Performance](Skill%20References/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Cloudflare%20Web%20Performance%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Code Review Graph](Skill%20References/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Code%20Review%20Graph%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Compound Engineering](Skill%20References/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Compound%20Engineering%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Context7 Find Docs](Skill%20References/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Context7%20Find%20Docs%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Promptfoo Evals](Skill%20References/Coding%20%26%20Development/%F0%9F%94%AC%20Code%20Review%20and%20Testing/Promptfoo%20Evals%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 ### 🗄️ Databases & Storage
 
 - [Kotlin Exposed Patterns](Skill%20References/Coding%20%26%20Development/%F0%9F%97%84%EF%B8%8F%20Databases%20%26%20Storage/Kotlin%20Exposed%20Patterns%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
@@ -245,6 +267,30 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 - [Artifact Template Design Report](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Design%20Systems%20%26%20Reports/Artifact%20Template%20Design%20Report%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Artifact Template System Design](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Design%20Systems%20%26%20Reports/Artifact%20Template%20System%20Design%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Theme Factory](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Design%20Systems%20%26%20Reports/Theme%20Factory%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+### 🎨 Jakub Krehel Interface Design
+
+- [AFK](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/AFK%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Better Accessibility](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Accessibility%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Better Colors](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Colors%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Better Interface](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Interface%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Better Layout](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Layout%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Better Motion](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Motion%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Better Typography](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Typography%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Better UI](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20UI%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Better Writing](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Better%20Writing%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Break](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Break%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Build Design](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Build%20Design%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Explain Interface](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Explain%20Interface%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Interface Review](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Interface%20Review%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [State Machine](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/State%20Machine%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Upskill](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Upskill%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Variant](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Variant%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Viewport Audit](Skill%20References/Design%20%26%20Media/%F0%9F%8E%A8%20Jakub%20Krehel%20Interface%20Design/Viewport%20Audit%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+### 🎬 Design Systems and Video
+
+- [Antialgorithm](Skill%20References/Design%20%26%20Media/%F0%9F%8E%AC%20Design%20Systems%20and%20Video/Antialgorithm%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Extract DESIGN.md](Skill%20References/Design%20%26%20Media/%F0%9F%8E%AC%20Design%20Systems%20and%20Video/Extract%20DESIGN.md%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Rea Video](Skill%20References/Design%20%26%20Media/%F0%9F%8E%AC%20Design%20Systems%20and%20Video/Rea%20Video%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 ### 🎬 Video, Motion & Demos
 
 - [Manim Video](Skill%20References/Design%20%26%20Media/%F0%9F%8E%AC%20Video%2C%20Motion%20%26%20Demos/Manim%20Video%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
@@ -321,6 +367,13 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 
 - [Artifact Template Business Review](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%BC%20Fundraising%20%26%20Business%20Materials/Artifact%20Template%20Business%20Review%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Investor Materials](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%BC%20Fundraising%20%26%20Business%20Materials/Investor%20Materials%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+### 📊 Ads and Subscriptions
+
+- [Churn Prevention](Skill%20References/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Churn%20Prevention%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Conversion Tracking](Skill%20References/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Conversion%20Tracking%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Google Ads Account Diagnostics](Skill%20References/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Google%20Ads%20Account%20Diagnostics%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Google Business Profile](Skill%20References/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Google%20Business%20Profile%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Paywalls](Skill%20References/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Paywalls%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 ### 📊 Paid Ads Strategy & Audits
 
 - [Ads](Skill%20References/Marketing%20%26%20Business/%F0%9F%93%8A%20Paid%20Ads%20Strategy%20%26%20Audits/Ads%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
@@ -356,6 +409,12 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 
 - [Finance Billing Ops](Skill%20References/Research%20%26%20Data/%F0%9F%92%B0%20Finance%20%26%20Trading%20Research/Finance%20Billing%20Ops%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [LLM Trading Agent Security](Skill%20References/Research%20%26%20Data/%F0%9F%92%B0%20Finance%20%26%20Trading%20Research/LLM%20Trading%20Agent%20Security%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+### 📈 Reporting and Experiments
+
+- [New Product Experiments](Skill%20References/Research%20%26%20Data/%F0%9F%93%88%20Reporting%20and%20Experiments/New%20Product%20Experiments%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Performance Report](Skill%20References/Research%20%26%20Data/%F0%9F%93%88%20Reporting%20and%20Experiments/Performance%20Report%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [RevenueCat Experiment Analysis](Skill%20References/Research%20%26%20Data/%F0%9F%93%88%20Reporting%20and%20Experiments/RevenueCat%20Experiment%20Analysis%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Validate Data](Skill%20References/Research%20%26%20Data/%F0%9F%93%88%20Reporting%20and%20Experiments/Validate%20Data%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 ### 📊 Spreadsheets & Data Analysis
 
 - [Artifact Template Experiment Analysis](Skill%20References/Research%20%26%20Data/%F0%9F%93%8A%20Spreadsheets%20%26%20Data%20Analysis/Artifact%20Template%20Experiment%20Analysis%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
@@ -508,6 +567,17 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 - [Triage Issue](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%8B%20Planning%20%26%20Project%20Workflows/Triage%20Issue%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Ubiquitous Language](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%8B%20Planning%20%26%20Project%20Workflows/Ubiquitous%20Language%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Ubiquitous Language](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%8B%20Planning%20%26%20Project%20Workflows/Ubiquitous%20Language%20%5Bvariant%200481%5D%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+### 📚 Notes and Retrieval
+
+- [Defuddle](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Defuddle%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Json Canvas](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Json%20Canvas%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Knap](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Knap%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Obsidian Bases](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Obsidian%20Bases%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Obsidian Cli](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Obsidian%20Cli%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Obsidian Headless](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Obsidian%20Headless%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Obsidian Markdown](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Obsidian%20Markdown%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [QMD](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/QMD%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Session Recall](Skill%20References/Tools%20%26%20Workflows/%F0%9F%93%9A%20Notes%20and%20Retrieval/Session%20Recall%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 ### 🔌 Apps & Connected Services
 
 - [Amazon Automation](Skill%20References/Tools%20%26%20Workflows/%F0%9F%94%8C%20Apps%20%26%20Connected%20Services/Amazon%20Automation%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
@@ -609,6 +679,16 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 - [Skill Installer](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Skills%2C%20Plugins%20%26%20Configuration/Skill%20Installer%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Skill Stocktake](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Skills%2C%20Plugins%20%26%20Configuration/Skill%20Stocktake%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Using Superpowers](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Skills%2C%20Plugins%20%26%20Configuration/Using%20Superpowers%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+### 🧰 Usage and Skill Maintenance
+
+- [AI Usage with ccusage](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/AI%20Usage%20with%20ccusage%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Agnix](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Agnix%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Cisco Skill Scanner Review](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Cisco%20Skill%20Scanner%20Review%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Context Mode](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Context%20Mode%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [NVIDIA SkillEvaluator](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/NVIDIA%20SkillEvaluator%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [RTK Output Review](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/RTK%20Output%20Review%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Skill Distill](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Skill%20Distill%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Skillshare](Skill%20References/Tools%20%26%20Workflows/%F0%9F%A7%B0%20Usage%20and%20Skill%20Maintenance/Skillshare%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 
 ## Writing & Documents
 

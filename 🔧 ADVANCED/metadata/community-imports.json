@@ -338,13 +338,13 @@
       "category": "Design & Media",
       "subcategory": "🖥️ UI, UX & Product Design",
       "setup_notes": [
-        "Individual Claude upload package; archive checks are not live-import or behavior verification.",
-        "Internal name is vault-ui-ux-pro-max to reduce collisions; original entrypoint and MIT license are preserved.",
-        "Python/code execution is needed for the bundled search tool. Without it, use the included reference-only fallback; no plugin installation required."
+        "Use Python 3 for local search. With no runtime use references/quick-reference.md and references/pro-rules.md. This replaces the earlier vault edition."
       ],
       "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "commit": "dcc40ff5133ef78276117db0cc34e7b83cc8aeba",
-      "license": "MIT"
+      "commit": "425e9b04ff3f37abb03b75401cb1861e521681fa",
+      "license": "MIT",
+      "upload_group": "02 Design and Video",
+      "manual_only": false
     },
     "skills/community/expo/eas-app-stores/SKILL.md": {
       "collection": "Mobile release additions — 2026-12-02",
@@ -384,6 +384,902 @@
       "repository": "https://github.com/RevenueCat/ai-toolkit",
       "commit": "ae47c8cde37b43c4e721ef68d29bd4ba2cf34c91",
       "license": "MIT"
+    },
+    "skills/community/dec-2026/extract-design-md/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Extract DESIGN.md",
+      "category": "Design & Media",
+      "subcategory": "🎬 Design Systems and Video",
+      "repository": "https://github.com/google-labs-code/stitch-skills",
+      "commit": "c2faa51f051dcb233ab1d94a4360db716563b6f3",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "Provide website source or CSS. Live extraction requires a suitable browser and Node."
+      ],
+      "upload_group": "02 Design and Video",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/asc-crash-triage/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "TestFlight Crash Triage",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/rorkai/app-store-connect-cli-skills",
+      "commit": "c4dde4ddd467f5d7361c7d712089905f4b27fac8",
+      "license": "MIT",
+      "setup_notes": [
+        "asc CLI and Apple access or redacted crash reports."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/asc-submission-health/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "App Store Submission Health",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/rorkai/app-store-connect-cli-skills",
+      "commit": "c4dde4ddd467f5d7361c7d712089905f4b27fac8",
+      "license": "MIT",
+      "setup_notes": [
+        "asc CLI and Apple access. Start with status checks only."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/conversion-tracking/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Conversion Tracking",
+      "category": "Marketing & Business",
+      "subcategory": "📊 Ads and Subscriptions",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+      "license": "MIT",
+      "setup_notes": [
+        "Use redacted sample events. Platform checks need authorized access."
+      ],
+      "upload_group": "08 Marketing and Subscriptions",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/churn-prevention/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Churn Prevention",
+      "category": "Marketing & Business",
+      "subcategory": "📊 Ads and Subscriptions",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+      "license": "MIT",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "08 Marketing and Subscriptions",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/paywalls/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Paywalls",
+      "category": "Marketing & Business",
+      "subcategory": "📊 Ads and Subscriptions",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+      "license": "MIT",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "08 Marketing and Subscriptions",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/validate-data/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Validate Data",
+      "category": "Research & Data",
+      "subcategory": "📈 Reporting and Experiments",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "commit": "f25a35d97b8f776bae5361a19172c4d23b7694d6",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "07 Reports and Experiments",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/performance-report/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Performance Report",
+      "category": "Research & Data",
+      "subcategory": "📈 Reporting and Experiments",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "commit": "f25a35d97b8f776bae5361a19172c4d23b7694d6",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "07 Reports and Experiments",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/google-ads-api-account-diagnostics/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Google Ads Account Diagnostics",
+      "category": "Marketing & Business",
+      "subcategory": "📊 Ads and Subscriptions",
+      "repository": "https://github.com/google/skills",
+      "commit": "a971ccc41adbc0dba995820afeaf496b32fb3087",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "Google Ads MCP and a connected account or exported metrics."
+      ],
+      "upload_group": "08 Marketing and Subscriptions",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/ios-app-growth-developer/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "iOS App Growth",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/google/skills",
+      "commit": "a971ccc41adbc0dba995820afeaf496b32fb3087",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "Native iOS project, Xcode and Firebase for live checks."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/experiment-analysis/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "RevenueCat Experiment Analysis",
+      "category": "Research & Data",
+      "subcategory": "📈 Reporting and Experiments",
+      "repository": "https://github.com/RevenueCat/ai-toolkit",
+      "commit": "1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3",
+      "license": "MIT",
+      "setup_notes": [
+        "RevenueCat MCP and an existing experiment or supplied test results."
+      ],
+      "upload_group": "07 Reports and Experiments",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/a11y-debugging/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Chrome Accessibility Debugging",
+      "category": "Coding & Development",
+      "subcategory": "🔬 Code Review and Testing",
+      "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "license": "BSD-3-Clause",
+      "setup_notes": [
+        "Chrome DevTools MCP and an approved browser session for live checks."
+      ],
+      "upload_group": "05 Coding and Testing",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/eas-update-insights/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "EAS Update Insights",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/expo/skills",
+      "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+      "license": "MIT",
+      "setup_notes": [
+        "Expo EAS access and an EAS Update project. Check usage limits."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/promptfoo-evals/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Promptfoo Evals",
+      "category": "Coding & Development",
+      "subcategory": "🔬 Code Review and Testing",
+      "repository": "https://github.com/promptfoo/promptfoo",
+      "commit": "fe106340735f72245690793f6125a087002f72d2",
+      "license": "MIT",
+      "setup_notes": [
+        "Promptfoo CLI and test inputs. Live model calls may cost money."
+      ],
+      "upload_group": "05 Coding and Testing",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/build-mcp-app/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Build MCP App",
+      "category": "Coding & Development",
+      "subcategory": "🔬 Code Review and Testing",
+      "repository": "https://github.com/anthropics/claude-plugins-official",
+      "commit": "2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "MCP Apps SDK and a compatible host for live testing."
+      ],
+      "upload_group": "05 Coding and Testing",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/ce-compound/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Compound Engineering",
+      "category": "Coding & Development",
+      "subcategory": "🔬 Code Review and Testing",
+      "repository": "https://github.com/EveryInc/compound-engineering-plugin",
+      "commit": "6ac8fc35e542f97f803031191513d17d99ba4999",
+      "license": "MIT",
+      "setup_notes": [
+        "Repository access for saved lessons. Preview changes before writing."
+      ],
+      "upload_group": "05 Coding and Testing",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/find-docs/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Context7 Find Docs",
+      "category": "Coding & Development",
+      "subcategory": "🔬 Code Review and Testing",
+      "repository": "https://github.com/upstash/context7",
+      "commit": "703318e2fdcfb5329c0478df587f077a78353841",
+      "license": "MIT",
+      "setup_notes": [
+        "Context7 connection or CLI to retrieve current docs."
+      ],
+      "upload_group": "05 Coding and Testing",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/brainstorm-experiments-new/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "New Product Experiments",
+      "category": "Research & Data",
+      "subcategory": "📈 Reporting and Experiments",
+      "repository": "https://github.com/phuryn/pm-skills",
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "license": "MIT",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "07 Reports and Experiments",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/web-perf/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Cloudflare Web Performance",
+      "category": "Coding & Development",
+      "subcategory": "🔬 Code Review and Testing",
+      "repository": "https://github.com/cloudflare/skills",
+      "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "Chrome DevTools MCP for live timings. Use supplied traces otherwise."
+      ],
+      "upload_group": "05 Coding and Testing",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/google-business-profile/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Google Business Profile",
+      "category": "Marketing & Business",
+      "subcategory": "📊 Ads and Subscriptions",
+      "repository": "https://github.com/boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "license": "MIT",
+      "setup_notes": [
+        "Provide profile details and competitor evidence. No posting rights are granted."
+      ],
+      "upload_group": "08 Marketing and Subscriptions",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/agnix/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Agnix",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "repository": "https://github.com/agent-sh/agnix",
+      "commit": "8baba70573797342196167020692fd512d3533aa",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "agnix CLI for live checks. Start with a report only."
+      ],
+      "upload_group": "04 Tokens and Skill Tools",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/qmd/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "QMD",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/tobi/qmd",
+      "commit": "335195b753096a232a6a0171ec9c1e11f0d51719",
+      "license": "MIT",
+      "setup_notes": [
+        "QMD CLI or MCP with a user-approved collection. Keep personal notes private."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/greenlight/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Greenlight",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/RevylAI/greenlight",
+      "commit": "fcb36e395bd4ae20448f2535382baecba9396fd9",
+      "license": "MIT",
+      "setup_notes": [
+        "Greenlight CLI and a local project or built app for scans."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/mobilebuildmcp-cli/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "MobileBuildMCP CLI",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/getsentry/MobileBuildMCP",
+      "commit": "2998ac77ebbca59544e88a27f34bfb830db9d924",
+      "license": "MIT",
+      "setup_notes": [
+        "Mac, Xcode and MobileBuildMCP CLI. No app or simulator launch without approval."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/swift-testing-expert/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Swift Testing Expert",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/AvdLee/Swift-Testing-Agent-Skill",
+      "commit": "798e9b1a2bcac164d4f0c781908199e754f0bab6",
+      "license": "MIT",
+      "setup_notes": [
+        "Swift project and toolchain for running tests."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/skillshare/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Skillshare",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "repository": "https://github.com/runkids/skillshare",
+      "commit": "fb8c1095b6191d3d5219347cce8d6ec1ed7856a4",
+      "license": "MIT",
+      "setup_notes": [
+        "Skillshare CLI. Preview the plan and avoid managing folders owned by another installer."
+      ],
+      "upload_group": "04 Tokens and Skill Tools",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/skillevaluator/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "NVIDIA SkillEvaluator",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "repository": "https://github.com/NVIDIA/SkillEvaluator",
+      "commit": "8d6fb5b1b3c996d200384c24c36f3d0945589f8e",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "NVIDIA SkillEvaluator CLI. Advanced evaluations can incur API charges. Adapted packaging is not upstream signed."
+      ],
+      "upload_group": "04 Tokens and Skill Tools",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/skill-distill/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Skill Distill",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "repository": "https://github.com/sybil-solutions/skill-distill",
+      "commit": "4c3b307096aea36ecd6cffddf52d1b415cf63d68",
+      "license": "MIT",
+      "setup_notes": [
+        "Requires Python, tmux, a student agent and an isolated workspace. Agree on a trial limit and budget first."
+      ],
+      "upload_group": "04 Tokens and Skill Tools",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/code-review-graph/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Code Review Graph",
+      "category": "Coding & Development",
+      "subcategory": "🔬 Code Review and Testing",
+      "repository": "https://github.com/tirth8205/code-review-graph",
+      "commit": "6298c4e714e767dc737e116f5915678e8e752c71",
+      "license": "MIT",
+      "setup_notes": [
+        "Code Review Graph CLI or MCP for a local project index."
+      ],
+      "upload_group": "05 Coding and Testing",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/antialgorithm/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Antialgorithm",
+      "category": "Design & Media",
+      "subcategory": "🎬 Design Systems and Video",
+      "repository": "https://github.com/mankidev/antialgorithm",
+      "commit": "8e00a8ef02820454e02553e4af3f2ab597122455",
+      "license": "MIT",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "02 Design and Video",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/rea-video/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Rea Video",
+      "category": "Design & Media",
+      "subcategory": "🎬 Design Systems and Video",
+      "repository": "https://github.com/JuneYaooo/rea-video",
+      "commit": "c0270c4ab1601bf00659d55d184e5086bb0fe62f",
+      "license": "Apache-2.0",
+      "setup_notes": [
+        "For live analysis use rea-video, Python 3.10+ and ffmpeg. The source guide is Chinese. Respond in the user’s language. Do not install suggested third-party services."
+      ],
+      "upload_group": "02 Design and Video",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/session-recall/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Session Recall",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+      "commit": "c2535201a5ab3a46b4857ad842513dd264c3b66b",
+      "license": "Original vault guide",
+      "setup_notes": [
+        "Use approved chat excerpts. Independent alternative for the CASS recommendation, with no CASS files."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/defuddle/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Defuddle",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/obsidianmd/obsidian-skills",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "setup_notes": [
+        "Defuddle CLI for fetching pages or use supplied Markdown."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/json-canvas/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Json Canvas",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/obsidianmd/obsidian-skills",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/knap/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Knap",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/obsidianmd/obsidian-skills",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "setup_notes": [
+        "Knap CLI for rendering templates."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/obsidian-bases/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Obsidian Bases",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/obsidianmd/obsidian-skills",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/obsidian-cli/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Obsidian Cli",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/obsidianmd/obsidian-skills",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "setup_notes": [
+        "Live work needs Obsidian CLI and the desktop app."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/obsidian-headless/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Obsidian Headless",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/obsidianmd/obsidian-skills",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "setup_notes": [
+        "Needs the Obsidian Headless CLI. Sync and publishing require separate authorization."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/obsidian-markdown/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Obsidian Markdown",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "repository": "https://github.com/obsidianmd/obsidian-skills",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "license": "MIT",
+      "setup_notes": [
+        "Works from supplied material. Account or file access is separate."
+      ],
+      "upload_group": "03 Memory and Notes",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/agent-device/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Agent Device",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/callstack/agent-device",
+      "commit": "3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+      "license": "MIT",
+      "setup_notes": [
+        "Requires agent-device and an approved test device or simulator for live testing."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/android-emulator/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Android Emulator",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/callstack/agent-device",
+      "commit": "3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+      "license": "MIT",
+      "setup_notes": [
+        "Requires agent-device and an approved test device or simulator for live testing."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/dogfood/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Dogfood",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/callstack/agent-device",
+      "commit": "3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+      "license": "MIT",
+      "setup_notes": [
+        "Requires agent-device and an approved test device or simulator for live testing."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/ios-simulator/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Ios Simulator",
+      "category": "Coding & Development",
+      "subcategory": "📲 Mobile Testing and Releases",
+      "repository": "https://github.com/callstack/agent-device",
+      "commit": "3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+      "license": "MIT",
+      "setup_notes": [
+        "Requires agent-device and an approved test device or simulator for live testing."
+      ],
+      "upload_group": "06 Mobile Apps",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/afk/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "AFK",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Explicit request only. Agree on a time and cost limit and isolated branch first."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/better-accessibility/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Better Accessibility",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/better-colors/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Better Colors",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/better-interface/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Better Interface",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "For the full review add the seven specialist better-* skills from the same collection. Use the fallback checklist when they are absent."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/better-layout/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Better Layout",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/better-motion/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Better Motion",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/better-typography/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Better Typography",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/better-ui/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Better UI",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/better-writing/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Better Writing",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/break/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Break",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/build-design/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Build Design",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/explain-interface/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Explain Interface",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/interface-review/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Interface Review",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Requires the change to review and better-interface for a full review."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/state-machine/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "State Machine",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/upskill/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Upskill",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/variant/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Variant",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/viewport-audit/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Viewport Audit",
+      "category": "Design & Media",
+      "subcategory": "🎨 Jakub Krehel Interface Design",
+      "repository": "https://github.com/jakubkrehel/skills",
+      "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+      "license": "MIT",
+      "setup_notes": [
+        "Use supplied designs, screenshots or code. Live browser checks need authorization."
+      ],
+      "upload_group": "01 Jakub Krehel - Interface Design",
+      "manual_only": true
+    },
+    "skills/community/dec-2026/ccusage/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "AI Usage with ccusage",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "repository": "https://github.com/ccusage/ccusage",
+      "commit": "61271ec678b31137d112d03581962e820a2017fb",
+      "license": "Original vault guide",
+      "setup_notes": [
+        "ccusage CLI or a usage export. Use offline mode for local analysis."
+      ],
+      "upload_group": "04 Tokens and Skill Tools",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/skill-scan/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Cisco Skill Scanner Review",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "repository": "https://github.com/cisco-ai-defense/skill-scanner",
+      "commit": "86d13d3c8d77e8fbf7f1d9890dbc31528ecdb5b7",
+      "license": "Original vault guide",
+      "setup_notes": [
+        "Cisco skill-scanner CLI for static scans. No scanner engine is bundled."
+      ],
+      "upload_group": "04 Tokens and Skill Tools",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/rtk-output/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "RTK Output Review",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "repository": "https://github.com/rtk-ai/rtk",
+      "commit": "2219b26bff37f728baf724666fd93a9fce0692d8",
+      "license": "Original vault guide",
+      "setup_notes": [
+        "RTK CLI or before and after logs. Leave hooks unchanged."
+      ],
+      "upload_group": "04 Tokens and Skill Tools",
+      "manual_only": false
+    },
+    "skills/community/dec-2026/context-mode/SKILL.md": {
+      "collection": "December 2026 additions",
+      "display_name": "Context Mode",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "repository": "https://github.com/mksglu/context-mode",
+      "commit": "62da56b3ffe76cf555e295e2c1f50d8774699c25",
+      "license": "Original vault guide",
+      "setup_notes": [
+        "Context Mode MCP for indexing and stats. A ZIP does not install its server."
+      ],
+      "upload_group": "04 Tokens and Skill Tools",
+      "manual_only": false
     }
   }
 }

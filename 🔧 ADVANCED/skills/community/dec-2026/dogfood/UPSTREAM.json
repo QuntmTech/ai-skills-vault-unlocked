@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/callstack/agent-device",
+  "commit": "3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+  "source_path": "skills/dogfood",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "596c0756239c1ec795a1645ab302b4d8ad55658e52496a68ddf84af44628483e"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

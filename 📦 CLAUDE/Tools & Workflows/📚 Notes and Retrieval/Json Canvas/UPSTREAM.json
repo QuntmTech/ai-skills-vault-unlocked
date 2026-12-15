@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/obsidianmd/obsidian-skills",
+  "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+  "source_path": "plugins/obsidian/skills/json-canvas",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "4db4e69eea910b598c249e41bcdda85a70856348adaf11c35371198e258d50a6",
+    "references/EXAMPLES.md": "f5ce15a4b74643122396265e8c37c828874a4005794de2aee7030662968768eb"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

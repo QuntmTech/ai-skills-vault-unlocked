@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/afk",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "6b63cd7d5ca695a5edbbce9b829e6bef77fc0c71b0d6c855b92a53763cdc6c53",
+    "agents/openai.yaml": "1f0f34f1022c4b9a0218f46ff4bd1cda0e5b4beb3dc87bb3a37b70a2d6f7867b"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

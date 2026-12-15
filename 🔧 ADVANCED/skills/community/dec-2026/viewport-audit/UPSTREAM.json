@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/viewport-audit",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "b31ec987ca4869bad79f28c530e0b8666b52af213d235f2f6f8229d3fcbedb9e",
+    "agents/openai.yaml": "edc3db6a37ec333f68c1147b0c3956bcaf54d448adbfeddf185878323106af29",
+    "browsers.md": "6d2291cd5c4c038af476c2e98b81b73e3fcea358367130768b84f0f89a85a85f",
+    "checks.md": "d750e5cd916e0baba5bbd789588f01374803fe364f9e05c1b33356ffcd367c97",
+    "measure.js": "54f993de446ecc761424b8cab14699ad9f9b51f42e52a45ba778ad21cb157618",
+    "no-browser.md": "b21f2969e0fb4c4aec19c03d702087429330f4543b87ec847e9048d271b777c9",
+    "regression-test.md": "20daf599c574ef02f43e23c86b51faf3f0d268f8ace715993994a63815b5575b",
+    "reporting.md": "0255d6272507a6335cdce6d078a75b35e478bcca36f842932337cc14a64c141c",
+    "sweep.mjs": "3208c7ae4a0deb9281d8d56fe1cd46caff442b139fa73d9d42049bdf6ea63c42"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

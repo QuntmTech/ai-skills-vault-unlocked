@@ -25,7 +25,7 @@ class CommunityImportsTests(unittest.TestCase):
             self.assertEqual(origin['commit'], info['commit'])
             self.assertTrue((folder / 'LICENSE').exists())
             for rel, expected in origin['upstream_files_sha256'].items():
-                original = folder / rel
+                original = folder / origin.get('preserved_as', {}).get(rel, rel)
                 if ('/xcode/' in path or '/ux-design/' in path) and rel == 'SKILL.md':
                     original = folder / 'UPSTREAM-SKILL.md'
                 self.assertEqual(hashlib.sha256(original.read_bytes()).hexdigest(), expected, str(original))

@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/better-layout",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "1678ef28c62e5d915fc216f318d629ca48cc213be24e3adad0a56ce25625506e",
+    "agents/openai.yaml": "d51a2ca663c9331f8f23b7a550e5f848f83e81361e21f2280cc384e99cc0ae15",
+    "grouping-and-alignment.md": "1e336424914cafb1e3afbcc599cacf1eb3211c24b09f4298b060a3ea84886ca2",
+    "reporting.md": "57a9bb08903f5005254bf09fe771f72f383934272812c21160041a704121ee3c",
+    "spacing-and-adaptivity.md": "72323eed8434d18e78ab8d216246caae09465d7f253d1f0dd62fa273e5d30e8e"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

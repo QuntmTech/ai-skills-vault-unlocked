@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/obsidianmd/obsidian-skills",
+  "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+  "source_path": "plugins/obsidian/skills/obsidian-bases",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "8146863c4b5cfee9174f6cb81f97347a356ab1a4c4c3f33475493c709457521c",
+    "references/FUNCTIONS_REFERENCE.md": "511f0fbf268ca44315659f64b313b3409bfe405f3cc9913d7d41e8f9262ee299"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

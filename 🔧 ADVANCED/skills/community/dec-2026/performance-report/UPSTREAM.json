@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/anthropics/knowledge-work-plugins",
+  "commit": "f25a35d97b8f776bae5361a19172c4d23b7694d6",
+  "source_path": "marketing/skills/performance-report",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "SKILL.md": "997397e23ba5124cdcbbf17e4be9f5cb36f2a2145b5648e02b2852c91c3cc140",
+    "references/CONNECTORS.md": "e85d04dde99b220ba438cf1345212e7414da536fb7d781d83a4ad57270586630"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Bundled ../../CONNECTORS.md as references/CONNECTORS.md",
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

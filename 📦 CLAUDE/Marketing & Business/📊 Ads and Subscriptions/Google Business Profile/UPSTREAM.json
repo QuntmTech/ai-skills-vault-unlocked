@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/boringmarketer/boring-marketing-skills",
+  "commit": "bd5aaedab44368d76326d98d488697158b886679",
+  "source_path": "skills/google-business-profile",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "694b9b1303567c00ad445e26c57fc159e76b4e5d3f8e2969f4052b50e81c4f5e",
+    "references/audit-fields.md": "3d1d202d1393563d1b23dad4a0470a504dc1047ec16edae7d6f87e60144ee18d",
+    "references/gbp-facts.md": "d98d4e27fae5d8f5a0255c2fa72dd857fcfd4dc31e04c8dd9fc29db562a31f1e",
+    "references/post-craft.md": "1a12932b92d825eb4cb580d2dd23d4e588e7ecc7463000c0085376e3d5d564c5"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

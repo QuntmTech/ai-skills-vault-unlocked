@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+  "source_path": "skills/a11y-debugging",
+  "license": "BSD-3-Clause",
+  "upstream_files_sha256": {
+    "SKILL.md": "e6e1620e4c1d54bef04c3de1bdabb327602b62b7b3db703557865eac84b871b1",
+    "references/a11y-snippets.md": "c793baf7309dbc18a8b74974cab3ca8eea8ccd496345453e29c34b5ffd58c552"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

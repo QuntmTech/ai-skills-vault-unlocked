@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/sybil-solutions/skill-distill",
+  "commit": "4c3b307096aea36ecd6cffddf52d1b415cf63d68",
+  "source_path": "skills/skill-distill",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "c143b5dabcf9afea6d4e47bd099eb42b31ca17f2c63fd9fc4913cb1566c96d10",
+    "adapters/README.md": "16d65af47bb02b97ee2387f32e7d49bfb616f41ea3b91dce97d1cd75320390a6",
+    "adapters/claude.sh": "d736265183a2cbc614446cd240aaa72083b8092af361979206d249a7522dbd1c",
+    "adapters/codex.sh": "0478657b9abbf403bd1101a043cbeaece0daf425d3d07606b256f899cd694b94",
+    "adapters/omp.sh": "77cb52a623b86b4f48911ee4c5da6470d0d69d553f9cbaa8769a8248b3fffbce",
+    "adapters/opencode.sh": "1ec62f4e5062aa946f061238b30972e6b20837033f88e1f8417a27a12a2334c4",
+    "adapters/pi.sh": "0efc61cfa502d4df788bd6b4f80ed237605a43a5d2c4906a9aea82342d84f148",
+    "scripts/capture_web.py": "1c05c4732b5f9aa0646e4184e29615f0b53dd5d247fb75a9072d3f82aa4af934",
+    "scripts/distill.py": "0acbf4a8080392b7ecdec2b8456cbf188da2089a560656287e8d562a82ab1c97",
+    "scripts/extract_session.py": "6e7579d4fd70a07de7d1394bb638458d4fc1f170d1371eccfaf74ae1bd93131c",
+    "templates/student-skill/SKILL.md": "2097ba04dd6ffa96262472d29af6d607b53997c2a25706e4aa94a5e0e09e62a0"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md",
+    "scripts/distill.py": "original/distill.py.txt",
+    "templates/student-skill/SKILL.md": "templates/student-skill/SKILL.md.template"
+  },
+  "adaptations": [
+    "Renamed the nested student template and adjusted its path in scripts/distill.py. Original script retained as text.",
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

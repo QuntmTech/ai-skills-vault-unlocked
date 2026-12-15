@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/upstash/context7",
+  "commit": "703318e2fdcfb5329c0478df587f077a78353841",
+  "source_path": "skills/find-docs",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "1688dcf1e2a16ed362a430415236085786a650b342f985d17caadadb6d2487d3"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

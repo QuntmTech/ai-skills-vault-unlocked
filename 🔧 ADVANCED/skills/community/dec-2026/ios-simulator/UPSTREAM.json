@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/callstack/agent-device",
+  "commit": "3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+  "source_path": "skills/ios-simulator",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "3e7dc6efd7dd54eb5f885d07fe8013e17ccbaae17359ef0f2077eb57cbb22d61"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/google/skills",
+  "commit": "a971ccc41adbc0dba995820afeaf496b32fb3087",
+  "source_path": "skills/ads/ios-app-growth-developer",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "SKILL.md": "04c0e5a8162fb1979ff739b34fa70808da23cea2069dcb3863859477d3b63e94",
+    "references/knowledge_ios_ecommerce.md": "d5c5f8b091b3cce60496ab9f72a1d9d630f70d32bf369106f2f1cf553d91852e",
+    "references/knowledge_ios_screen_views.md": "2f7ead037f41fee2250e088ee231d8d1affc7f4cead7248d4900404070e4a4fd",
+    "references/knowledge_ios_sdk_update.md": "efce0b52ea6d5581f1f272ecf38ebf2be257110c76739aa9e37bc1b596a72b14",
+    "references/knowledge_ios_setup.md": "852174fb4c1281fe5f610762f40a4dc1645b1898e59593a24fe95d4f3e2660e6",
+    "references/task_conversion_tracking.md": "3dd9318d990d218723adc0e4e37318edd1dc4c3e8d6d5da8d3beaa817568de0f",
+    "references/task_deeplink_integration.md": "eef822af1a1b411db5f26376529d3a55d606c2697903b9e9f866b90e440170ab",
+    "scripts/aasa_path_matcher.py": "c5240b205877590a888a28183639b2facc07025b38aaeea9337ca8219e106e42",
+    "scripts/discover_and_validate.sh": "207309a2ccbeae9b1ed813369ed01d2ebfa464fa827b8fd19997c11beb527849",
+    "scripts/verify_on_simulator.sh": "d76774b52c20847dea80cfdd38114bad40dfff572f528e3618ca19c8e6571008"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

@@ -5,8 +5,11 @@ import hashlib
 import json
 import re
 import zipfile
+from urllib.parse import quote
 from collections import defaultdict
 from pathlib import Path
+
+from quick_pack import quick_outputs
 
 ROOT = Path(__file__).resolve().parents[2]
 MAX_BATCH = 20
@@ -187,19 +190,28 @@ def outputs():
                         new_for_claude, 'Claude', inventory, 'new-primary')
     add_grouped_batches(generated, claude_root / '02 ALREADY PREPARED — SKIP IF INSTALLED',
                         prepared_for_claude, 'Claude', inventory, 'previously-prepared')
-    add_grouped_batches(generated, claude_root / '⚠️ ALTERNATE SAME-NAME VERSIONS — DO NOT BULK UPLOAD',
-                        alternates, 'Claude', inventory, 'alternate-conflict')
     add_grouped_batches(generated, chatgpt_root / '01 ALL PRIMARY SKILLS',
                         primary, 'ChatGPT', inventory, 'all-primary')
-    add_grouped_batches(generated, chatgpt_root / '⚠️ ALTERNATE SAME-NAME VERSIONS — DO NOT BULK UPLOAD',
-                        alternates, 'ChatGPT', inventory, 'alternate-conflict')
+
+    # Distinct variants retain their canonical downloads, outside both upload queues.
+    preferred = {item['_internal_name']: item for item in primary}
+    variants = ['# Alternate packages', '',
+                'These packages share a skill name. Use one version per app. The primary ZIP is already in the upload queue. Compare the originals here if you need another version.', '']
+    for alternate in alternates:
+        name = alternate['_internal_name']
+        links = []
+        for label, entry in [('Primary', preferred[name]), ('Alternate', alternate)]:
+            href = '../../' + quote(entry['zip'])
+            links.append(f"[{label} {entry['id']}]({href})")
+        variants.append(f"- **{name}** · " + ' · '.join(links))
+    generated[complete_root / 'ALTERNATES.md'] = ('\n'.join(variants) + '\n').encode()
 
     shared_note = (
         f'Each numbered batch contains at most {MAX_BATCH} individual ZIP files. Open one Batch folder, select all '
         'ZIPs in that folder, and upload them together only if your interface supports multi-selection. Do not upload '
         'the Batch folder itself. Packages passed structural checks, but no live account imports or runtime behavior '
         'are claimed. Skills that require external tools, credentials, local paths, or code execution still need that '
-        'setup after installation.\n\nThe alternate section is preserved for completeness but is not a bulk-upload '
+        'setup after installation.\n\nSee [ALTERNATES.md](../ALTERNATES.md) to compare versions outside the upload '
         'queue: those packages share internal names with primary choices and can trigger Replace/Already exists prompts.\n'
     )
     generated[claude_root / '00 START HERE.md'] = (
@@ -241,7 +253,7 @@ def outputs():
     generated[complete_root / 'README.md'] = (
         '# Complete skill bulk uploads\n\n'
         f'{len(primary)} primary skills are organized for both Claude and ChatGPT. The {len(alternates)} alternate '
-        'same-name packages are preserved separately and must not be uploaded as part of the primary queue.\n\n'
+        'same-name packages are linked in [ALTERNATES.md](ALTERNATES.md) for comparison only.\n\n'
         'Start with the platform folder’s **00 START HERE.md** file.\n'
     ).encode()
 
@@ -254,8 +266,8 @@ def outputs():
         category: sum(entry['category'] == category for entry in flat_entries)
         for category in sorted(flat_categories)
     }
-    assert flat_counts == {'Tools & Workflows': 173, 'Writing & Documents': 16}
-    assert len(flat_entries) == len({entry['_internal_name'] for entry in flat_entries}) == 189
+    assert flat_counts == {'Tools & Workflows': 190, 'Writing & Documents': 16}
+    assert len(flat_entries) == len({entry['_internal_name'] for entry in flat_entries}) == 206
     generated[flat_root / '00 INVENTORY.json'] = (
         json.dumps({
             'summary': {
@@ -278,6 +290,7 @@ def outputs():
         'same-name packages. Packages passed structural checks; live account import and runtime behavior were not tested.\n'
     ).encode()
     summary['claude_flat_tools_and_writing'] = len(flat_entries)
+    generated.update(quick_outputs(ROOT, primary))
     return generated, summary
 
 

@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/runkids/skillshare",
+  "commit": "fb8c1095b6191d3d5219347cce8d6ec1ed7856a4",
+  "source_path": "skills/skillshare",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "958a1b044f36ae7838c79e4d85f3cc1744cd4fc83719ecf86585b7fc8b346e72",
+    "references/TROUBLESHOOTING.md": "b77e0e5df65150659c09f440f5690269fa9167ee64c0176f7cc971e3ba1cb2b9",
+    "references/audit-review.md": "8ce54d8440a56078da8d7a1849000ae985346c950de3c49164eab21049ff2924",
+    "references/audit.md": "43dce1647198db901343554a28eb938693d39e1c65872b1e48bea127a3992af2",
+    "references/backup.md": "38147eb71afb6563f05122aa84d123fe6c4cb751e825ab4d4e92e378b6cfb85b",
+    "references/extras.md": "6956854a58e667338edb4e471417b9251734745c08640f5b960f3a93960dec15",
+    "references/hooks.md": "bf9cd07084de91dfb418b5c65f95d2171df95363eacc755ed803b606eee6854b",
+    "references/init.md": "bd5206d3f614c6c32b1c930cc07dd93fe893bb041838af12b612f17f55af78e3",
+    "references/install.md": "dab737a19d14bdf46b5c706ae117a1e0a91855ef3b1173f1708e9280cbd2f912",
+    "references/log.md": "f726e59328ac1cb367cd7d5eaa257149d7f56ef5c650d9e0f9c7a091c0f9c442",
+    "references/mcp.md": "1ebd55fd4050c8ed6e44b38341d1640c9e41f004b639f091ef1e31a4c31da6b3",
+    "references/memory-review.md": "e9fabed005f282c6702788bfe1a01aeca986184d48eadccf3ef0e9f4e465f5e3",
+    "references/native-agents.md": "31b8b5255344310cf259dac99eff19e609ca3d6b99558e66a7cbe5033e2f02d4",
+    "references/plugins.md": "d4c72d368bce8c0f5735374ccfddc116fa088e99265920da464732ed00fe5ac0",
+    "references/status.md": "e0bfb6459e72100af793d220a2672ebeaeca766b31c798f5ae0447e3666216d3",
+    "references/sync.md": "6feaeab8731bdf7dc0a68eef9b08b4c66c42d61dd7623c47ec0fd9afec417bd5",
+    "references/targets.md": "d5c443eb7dedbe60c641fdbe37731af5b52aa8617822708af73f5f46c8815c2b",
+    "references/trash.md": "2c708df8e50b415b51713bddfbdb8ea95620e35ed49110946fcfcd0047c66945",
+    "scripts/run.sh": "e434ebdb7d3ae0b37c00ddc36687bc975da9e766b8cb863f9aed9a624ebbdfa9"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

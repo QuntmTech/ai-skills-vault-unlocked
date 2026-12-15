@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+  "commit": "c2535201a5ab3a46b4857ad842513dd264c3b66b",
+  "source_path": null,
+  "license": "Original vault guide",
+  "upstream_files_sha256": {},
+  "preserved_as": {},
+  "adaptations": [
+    "Independent companion workflow written for this vault. No upstream content copied."
+  ]
+}

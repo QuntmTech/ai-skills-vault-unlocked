@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/coreyhaines31/marketingskills",
+  "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+  "source_path": "skills/paywalls",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "46edbabdf67b663e59d8fa283b4aeb0f3cbff99b0216ae52aa6fd607477faadf",
+    "evals/evals.json": "6c3a8745af66398075f66e3c18d14438ed7ee01f84497875193f1a6c2d34e3cd",
+    "references/experiments.md": "76ebb35ba55ce0785d8bf5d99edb7d36a289b35a22bb92f0247c1311f8b00a14",
+    "references/mobile-subscription-paywalls.md": "cd18bc26bba4defc3e66360b330553f81e764443790b2b74ebba152a8b717a13"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

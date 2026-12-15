@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/better-colors",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "2cf6ea56e3dd6acae58f4d87c738ef1c636d37cc49e74544da5995f15c9f2889",
+    "agents/openai.yaml": "9568572146c8d7d1dc2e12536c2b8ea63480f83f2f2ebfcf2f9a500a56830d4a",
+    "color-formats.md": "9f0afd3f963efb97609d1827c63ec13496dd7aea959cb8b20270052ed4c86c0f",
+    "color-usage.md": "1260c1658a2f5108bca0bf41b0a7b8521b588b7b2c94c722188fdf9d06bc5327",
+    "contrast.md": "25cbbe55c61530d6170ae11f45353c5ab8798e2781a73aea8caaf122151d1919",
+    "palette-generation.md": "5aa3e75737fc16cd3b99aa6f74ce8716361527c2033c08f6ad8982860df92d06",
+    "palette-structure.md": "03b27e19943912455029ae71f890ac954a5d18ef917fa9e9f78561ad5c5453a5",
+    "reporting.md": "a1bc3a334d51ae7d48da0fb5807cecd36f4446913240edb3365793527ef16bec",
+    "token-naming.md": "993d8adb1843fb9d2d32bf717dd33427a923c7831325d9fe6a7b2052adf47395"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

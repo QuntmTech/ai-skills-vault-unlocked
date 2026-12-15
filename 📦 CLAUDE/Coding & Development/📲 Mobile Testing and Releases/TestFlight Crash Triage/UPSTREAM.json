@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/rorkai/app-store-connect-cli-skills",
+  "commit": "c4dde4ddd467f5d7361c7d712089905f4b27fac8",
+  "source_path": "skills/asc-crash-triage",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "2ea1460789134cc1c9ba329a91fa8637b4146db72ca2bf5d76e6254d8be04585"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

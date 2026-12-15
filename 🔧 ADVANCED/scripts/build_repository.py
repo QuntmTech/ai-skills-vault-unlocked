@@ -91,7 +91,11 @@ def load_catalog() -> dict:
             imports = json.loads(imports_path.read_text())["entries"] if imports_path.exists() else {}
             for entry in data["entries"]:
                 if entry["path"] in imports:
-                    entry["collection"] = imports[entry["path"]]["collection"]
+                    info = imports[entry["path"]]
+                    entry["collection"] = info["collection"]
+                    if info.get("upload_group"):
+                        meta, _ = frontmatter((ROOT / entry["path"]).read_text())
+                        entry.update(label=meta["name"], description=meta["description"])
             data["entry_count"] = len(data["entries"])
             return data
 

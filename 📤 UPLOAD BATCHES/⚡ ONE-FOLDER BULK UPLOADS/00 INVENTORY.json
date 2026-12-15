@@ -1,9 +1,9 @@
 {
   "summary": {
     "platform": "Claude",
-    "distinct_primary_skills": 189,
+    "distinct_primary_skills": 206,
     "category_counts": {
-      "Tools & Workflows": 173,
+      "Tools & Workflows": 190,
       "Writing & Documents": 16
     },
     "zip_only_upload_folder": "📦 CLAUDE — TOOLS WORKFLOWS + WRITING DOCUMENTS — UPLOAD ALL",
@@ -1199,6 +1199,105 @@
       "sha256": "7b31b3e7116de0f2182fb5c1453d578ebf56f49e43b8081e12aa312382a9e92a"
     },
     {
+      "file": "0980 — Defuddle.zip",
+      "id": 980,
+      "internal_name": "defuddle",
+      "display_name": "Defuddle",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/Defuddle/0980-defuddle-claude.zip",
+      "sha256": "6116000141208d4fbcee13357ffbbd5207077afd32713c2908aaa81925c24acd"
+    },
+    {
+      "file": "0993 — Json Canvas.zip",
+      "id": 993,
+      "internal_name": "json-canvas",
+      "display_name": "Json Canvas",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/Json Canvas/0993-json-canvas-claude.zip",
+      "sha256": "1c83b624f414a09920a44d24338b0d42d4f8d37fc1831aa783094ad17c0e7071"
+    },
+    {
+      "file": "0994 — Knap.zip",
+      "id": 994,
+      "internal_name": "knap",
+      "display_name": "Knap",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/Knap/0994-knap-claude.zip",
+      "sha256": "2596d4485ce76e20de897221fd0fbcadbe7958d03021370ac2c0f0cfbe23934d"
+    },
+    {
+      "file": "0996 — Obsidian Bases.zip",
+      "id": 996,
+      "internal_name": "obsidian-bases",
+      "display_name": "Obsidian Bases",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/Obsidian Bases/0996-obsidian-bases-claude.zip",
+      "sha256": "d7334c390b1efc51d5f01efe93cfe49b6a6dddd2101ea635cbec412b0125be2e"
+    },
+    {
+      "file": "0997 — Obsidian Cli.zip",
+      "id": 997,
+      "internal_name": "obsidian-cli",
+      "display_name": "Obsidian Cli",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/Obsidian Cli/0997-obsidian-cli-claude.zip",
+      "sha256": "ca190f5f645394f67133e9c86e37c827699340cd683109edc68c76ce74a3435f"
+    },
+    {
+      "file": "0998 — Obsidian Headless.zip",
+      "id": 998,
+      "internal_name": "obsidian-headless",
+      "display_name": "Obsidian Headless",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/Obsidian Headless/0998-obsidian-headless-claude.zip",
+      "sha256": "21f5bfdfef190edf65db87889ca16aa12bff4f3008f400fee894fb2d114d7bcf"
+    },
+    {
+      "file": "0999 — Obsidian Markdown.zip",
+      "id": 999,
+      "internal_name": "obsidian-markdown",
+      "display_name": "Obsidian Markdown",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/Obsidian Markdown/0999-obsidian-markdown-claude.zip",
+      "sha256": "b450383ed7f2557a6ed147f27e0f43edc9d3df6d3eba591f9f95b4a60d175dbd"
+    },
+    {
+      "file": "1003 — QMD.zip",
+      "id": 1003,
+      "internal_name": "qmd",
+      "display_name": "QMD",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/QMD/1003-qmd-claude.zip",
+      "sha256": "a18c0d0a74a404b7ad4c0b39d895f0f619f88c107f819fb3c66595f0ec2ed41e"
+    },
+    {
+      "file": "1006 — Session Recall.zip",
+      "id": 1006,
+      "internal_name": "session-recall",
+      "display_name": "Session Recall",
+      "category": "Tools & Workflows",
+      "subcategory": "📚 Notes and Retrieval",
+      "status": "Packaging checked",
+      "source": "📦 CLAUDE/Tools & Workflows/📚 Notes and Retrieval/Session Recall/1006-session-recall-claude.zip",
+      "sha256": "dda34af2843a850d9f9a4bfce45e95daaf738e2c31e6d7f53b9a5862de4f203b"
+    },
+    {
       "file": "0009 — Amazon Automation.zip",
       "id": 9,
       "internal_name": "amazon-automation",
@@ -2088,6 +2187,94 @@
       "status": "Needs tool/setup review",
       "source": "📦 CLAUDE/Tools & Workflows/🧰 Skills, Plugins & Configuration/Using Superpowers/0764-using-superpowers-claude.zip",
       "sha256": "5f4536265898ec04053714a836584aa91364fd7df790fc6aea345ccf93b4f97f"
+    },
+    {
+      "file": "0957 — Agnix.zip",
+      "id": 957,
+      "internal_name": "agnix",
+      "display_name": "Agnix",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/🧰 Usage and Skill Maintenance/Agnix/0957-agnix-claude.zip",
+      "sha256": "63db83702745c4e0f61f9ebfa21a0e9986bb33f16c40890307cc3cba0b806071"
+    },
+    {
+      "file": "0974 — AI Usage with ccusage.zip",
+      "id": 974,
+      "internal_name": "ccusage",
+      "display_name": "AI Usage with ccusage",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/🧰 Usage and Skill Maintenance/AI Usage with ccusage/0974-ccusage-claude.zip",
+      "sha256": "e87d557aba05ac6293be38706e9c2950d5a65b9e874d0488432eec60b2d7d267"
+    },
+    {
+      "file": "1008 — Cisco Skill Scanner Review.zip",
+      "id": 1008,
+      "internal_name": "skill-scan",
+      "display_name": "Cisco Skill Scanner Review",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/🧰 Usage and Skill Maintenance/Cisco Skill Scanner Review/1008-skill-scan-claude.zip",
+      "sha256": "1e43d79a6476af42f87423d65854d6957379e9dd846b1ac354c864df70dbe260"
+    },
+    {
+      "file": "0978 — Context Mode.zip",
+      "id": 978,
+      "internal_name": "context-mode",
+      "display_name": "Context Mode",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/🧰 Usage and Skill Maintenance/Context Mode/0978-context-mode-claude.zip",
+      "sha256": "935b79ef2aa3b70504227fc79d52a45fa19fe60556e5b2d530e01e374c845b5d"
+    },
+    {
+      "file": "1009 — NVIDIA SkillEvaluator.zip",
+      "id": 1009,
+      "internal_name": "skillevaluator",
+      "display_name": "NVIDIA SkillEvaluator",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/🧰 Usage and Skill Maintenance/NVIDIA SkillEvaluator/1009-skillevaluator-claude.zip",
+      "sha256": "eb27892d3c0750c30d1ae470fb38850c67f6d4cf2f38246d69ff55b401eb7330"
+    },
+    {
+      "file": "1005 — RTK Output Review.zip",
+      "id": 1005,
+      "internal_name": "rtk-output",
+      "display_name": "RTK Output Review",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/🧰 Usage and Skill Maintenance/RTK Output Review/1005-rtk-output-claude.zip",
+      "sha256": "19cf281461e131fb02c17d706f583f0a7c4b9e69c2b5531853d8ed7204b7be8c"
+    },
+    {
+      "file": "1007 — Skill Distill.zip",
+      "id": 1007,
+      "internal_name": "skill-distill",
+      "display_name": "Skill Distill",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/🧰 Usage and Skill Maintenance/Skill Distill/1007-skill-distill-claude.zip",
+      "sha256": "a3ef1b02cbaeef21a9bc070111f01343c4629cb0210e4e650a47b623cd222e74"
+    },
+    {
+      "file": "1010 — Skillshare.zip",
+      "id": 1010,
+      "internal_name": "skillshare",
+      "display_name": "Skillshare",
+      "category": "Tools & Workflows",
+      "subcategory": "🧰 Usage and Skill Maintenance",
+      "status": "Needs tool/setup review",
+      "source": "📦 CLAUDE/Tools & Workflows/🧰 Usage and Skill Maintenance/Skillshare/1010-skillshare-claude.zip",
+      "sha256": "7ff0abf74460521a07eb1dd7db5edd8930f1c88f80e98060bfa65c475c823730"
     }
   ]
 }

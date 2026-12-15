@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/obsidianmd/obsidian-skills",
+  "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+  "source_path": "plugins/obsidian/skills/defuddle",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "03f6b519e691cc79290369f05305c1608c0d9f2cfd82e1a8ca430d339b9f862f"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

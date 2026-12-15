@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/obsidianmd/obsidian-skills",
+  "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+  "source_path": "plugins/obsidian/skills/obsidian-headless",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "4d940d53788b7665d786486bc7119cb7e86e6d8ccaeec49afa72fa73885dab21"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

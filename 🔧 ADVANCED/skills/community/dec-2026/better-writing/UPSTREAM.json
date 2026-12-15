@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/better-writing",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "1dee72c6b813789811fd17b635b0e9ee398babf33d5a1768c5a3964e86455af1",
+    "agents/openai.yaml": "a5aec7e0cbc87930962f139eff4341dcf87e83fd19b9447e3f614db2bc71de67",
+    "patterns.md": "7ecc6a7d34f11cb501d31d8d3aff6e59ec211c096d0c8774daa9086a2224b2cf",
+    "reporting.md": "fc0fd488c6c0ce2e1a9987ed56f4e1eba08d203546884d55d320c127453c7bcf"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

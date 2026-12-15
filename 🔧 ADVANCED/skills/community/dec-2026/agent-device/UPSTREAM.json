@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/callstack/agent-device",
+  "commit": "3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+  "source_path": "skills/agent-device",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "4a3b326eb2be683a2a694761b9d8f4877d63b73261eca0884eaf1cd91a92184e"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

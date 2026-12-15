@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/cloudflare/skills",
+  "commit": "8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96",
+  "source_path": "skills/web-perf",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "SKILL.md": "0160c9e7f1b73eb80347efd899a6082219d43bb9de30424667c8017628a48469",
+    "references/skill-feedback.md": "d9a25e839f2af5f0b92c4af0fb0d5e075befffc711653124440a4586d3695c7f"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

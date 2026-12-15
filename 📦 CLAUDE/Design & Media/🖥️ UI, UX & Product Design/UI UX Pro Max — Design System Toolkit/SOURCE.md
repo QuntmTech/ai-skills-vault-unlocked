@@ -1,12 +1,7 @@
-# Source and adaptation
+# UI UX Pro Max — Design System Toolkit
 
-https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/dcc40ff5133ef78276117db0cc34e7b83cc8aeba/.claude/skills/ui-ux-pro-max
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/425e9b04ff3f37abb03b75401cb1861e521681fa/.claude/skills/ui-ux-pro-max
 
-MIT; original authors retain copyright.
+MIT
 
-- Individual Claude upload package; archive checks are not live-import or behavior verification.
-- Internal name is vault-ui-ux-pro-max to reduce collisions; original entrypoint and MIT license are preserved.
-- Python/code execution is needed for the bundled search tool. Without it, use the included reference-only fallback; no plugin installation required.
-- Namespaced internal skill name; removed Claude Code-only user-invocable metadata where present.
-- Added host capability and design-system adaptation guidance.
-- Replaced plugin-root command paths with a resolved SKILL_DIR and documented reference-only fallback.
+Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original.

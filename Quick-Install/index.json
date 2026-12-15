@@ -1,0 +1,522 @@
+[
+  {
+    "name": "afk",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "5ce392015a099e5fb3def4341f59ecfe1cb6634adcae006f6b6b52b1b3519eab"
+  },
+  {
+    "name": "better-accessibility",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "dde526e167340e838624f6efbd1a0f802b5d9e48148e33260630f5729ab5358a"
+  },
+  {
+    "name": "better-colors",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "a4b960896b482f8f60fdd8a5dd074bf80f3269e17eadfbc171d54dd03d45abbe"
+  },
+  {
+    "name": "better-interface",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "b871ddba6e15704a638b0a8739eeadfef21162e55e35aadb853e2fffc065bd50"
+  },
+  {
+    "name": "better-layout",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "c86aee460d439c7b37f3912c128d0bdefc213d1f52922582b74f177dde69c256"
+  },
+  {
+    "name": "better-motion",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "32e11e1b1c30669fda03f0c229ccfde3749da1c1054ec2739f533d3ee75d1777"
+  },
+  {
+    "name": "better-typography",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "b795144e922b4ffa7f753b1e6d0b7b81dba8edfbacac7f9522fa9768e3035663"
+  },
+  {
+    "name": "better-ui",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "576b20c27161889e044e3fb93e45047283bb90dcd882f3966054a065731dfd71"
+  },
+  {
+    "name": "better-writing",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "3e4f255b4ecc193e3c78b401367813bf1f48c15102e049f0ab3ebfc7db5ce568"
+  },
+  {
+    "name": "break",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "897746baf01c1fbbe8dcdde9036b0463fedd89611992c565dea837c043952cfc"
+  },
+  {
+    "name": "build-design",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "1156c5a42899744ac333a86067026bbcf9cd2d88491fe8cb2f17c25380db4954"
+  },
+  {
+    "name": "explain-interface",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "218761674adf339fe47ec412c361403e2691df5350d57e3ad736564ac6f9d530"
+  },
+  {
+    "name": "interface-review",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "2d00cf1e7f67032c30f64869c97a75ac3f5b30ebf5c37e12001e25e1ac2a4974"
+  },
+  {
+    "name": "state-machine",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "b307a6b6c66abe8ebc9c053e34f07aea95feac9fc9dc8f2679db1e52d21d4459"
+  },
+  {
+    "name": "upskill",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "a8dc1f2d87af038661fbdf92325a3ad37ecbb0a18c300fd3ddc6b4944c74a7d4"
+  },
+  {
+    "name": "variant",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "c4d39934994962fbb4b071b2030af5ca21bd74d403d5254a24509d2cb5c976b4"
+  },
+  {
+    "name": "viewport-audit",
+    "folder": "01 Jakub Krehel - Interface Design",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/jakubkrehel/skills/tree/f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+    "sha256": "1706f2f9bc891de576b140f2f673793e878fa90fc08d59a4f75e03d6925086e7"
+  },
+  {
+    "name": "antialgorithm",
+    "folder": "02 Design and Video",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/mankidev/antialgorithm/tree/8e00a8ef02820454e02553e4af3f2ab597122455",
+    "sha256": "0ba196dced5732e5a1687c0d9f39d2b7fbba20bc66fc62109e1188cd0bbfe458"
+  },
+  {
+    "name": "extract-design-md",
+    "folder": "02 Design and Video",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/google-labs-code/stitch-skills/tree/c2faa51f051dcb233ab1d94a4360db716563b6f3",
+    "sha256": "af61291e213c924989e017941b5e22de6c46d4dbe9712710b7ebbfe41347d531"
+  },
+  {
+    "name": "rea-video",
+    "folder": "02 Design and Video",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/JuneYaooo/rea-video/tree/c0270c4ab1601bf00659d55d184e5086bb0fe62f",
+    "sha256": "00e1367f5280755db3fa43e4450b6b413a5d720ab6f5f340f0bc5fc814f73a66"
+  },
+  {
+    "name": "vault-ui-ux-pro-max",
+    "folder": "02 Design and Video",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/425e9b04ff3f37abb03b75401cb1861e521681fa",
+    "sha256": "8007881dcca789a7edacd2f7a08c56947e60b48a278e2b51039df5f6e7a20b46"
+  },
+  {
+    "name": "defuddle",
+    "folder": "03 Memory and Notes",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "sha256": "6116000141208d4fbcee13357ffbbd5207077afd32713c2908aaa81925c24acd"
+  },
+  {
+    "name": "json-canvas",
+    "folder": "03 Memory and Notes",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "sha256": "1c83b624f414a09920a44d24338b0d42d4f8d37fc1831aa783094ad17c0e7071"
+  },
+  {
+    "name": "knap",
+    "folder": "03 Memory and Notes",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "sha256": "2596d4485ce76e20de897221fd0fbcadbe7958d03021370ac2c0f0cfbe23934d"
+  },
+  {
+    "name": "obsidian-bases",
+    "folder": "03 Memory and Notes",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "sha256": "d7334c390b1efc51d5f01efe93cfe49b6a6dddd2101ea635cbec412b0125be2e"
+  },
+  {
+    "name": "obsidian-cli",
+    "folder": "03 Memory and Notes",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "sha256": "ca190f5f645394f67133e9c86e37c827699340cd683109edc68c76ce74a3435f"
+  },
+  {
+    "name": "obsidian-headless",
+    "folder": "03 Memory and Notes",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "sha256": "21f5bfdfef190edf65db87889ca16aa12bff4f3008f400fee894fb2d114d7bcf"
+  },
+  {
+    "name": "obsidian-markdown",
+    "folder": "03 Memory and Notes",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "sha256": "b450383ed7f2557a6ed147f27e0f43edc9d3df6d3eba591f9f95b4a60d175dbd"
+  },
+  {
+    "name": "qmd",
+    "folder": "03 Memory and Notes",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/tobi/qmd/tree/335195b753096a232a6a0171ec9c1e11f0d51719",
+    "sha256": "a18c0d0a74a404b7ad4c0b39d895f0f619f88c107f819fb3c66595f0ec2ed41e"
+  },
+  {
+    "name": "session-recall",
+    "folder": "03 Memory and Notes",
+    "manual": false,
+    "kind": "Independent guide",
+    "source": "https://github.com/Dicklesworthstone/coding_agent_session_search/tree/c2535201a5ab3a46b4857ad842513dd264c3b66b",
+    "sha256": "dda34af2843a850d9f9a4bfce45e95daaf738e2c31e6d7f53b9a5862de4f203b"
+  },
+  {
+    "name": "agnix",
+    "folder": "04 Tokens and Skill Tools",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/agent-sh/agnix/tree/8baba70573797342196167020692fd512d3533aa",
+    "sha256": "63db83702745c4e0f61f9ebfa21a0e9986bb33f16c40890307cc3cba0b806071"
+  },
+  {
+    "name": "ccusage",
+    "folder": "04 Tokens and Skill Tools",
+    "manual": false,
+    "kind": "Independent guide",
+    "source": "https://github.com/ccusage/ccusage/tree/61271ec678b31137d112d03581962e820a2017fb",
+    "sha256": "e87d557aba05ac6293be38706e9c2950d5a65b9e874d0488432eec60b2d7d267"
+  },
+  {
+    "name": "context-mode",
+    "folder": "04 Tokens and Skill Tools",
+    "manual": false,
+    "kind": "Independent guide",
+    "source": "https://github.com/mksglu/context-mode/tree/62da56b3ffe76cf555e295e2c1f50d8774699c25",
+    "sha256": "935b79ef2aa3b70504227fc79d52a45fa19fe60556e5b2d530e01e374c845b5d"
+  },
+  {
+    "name": "rtk-output",
+    "folder": "04 Tokens and Skill Tools",
+    "manual": false,
+    "kind": "Independent guide",
+    "source": "https://github.com/rtk-ai/rtk/tree/2219b26bff37f728baf724666fd93a9fce0692d8",
+    "sha256": "19cf281461e131fb02c17d706f583f0a7c4b9e69c2b5531853d8ed7204b7be8c"
+  },
+  {
+    "name": "skill-distill",
+    "folder": "04 Tokens and Skill Tools",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/sybil-solutions/skill-distill/tree/4c3b307096aea36ecd6cffddf52d1b415cf63d68",
+    "sha256": "a3ef1b02cbaeef21a9bc070111f01343c4629cb0210e4e650a47b623cd222e74"
+  },
+  {
+    "name": "skill-scan",
+    "folder": "04 Tokens and Skill Tools",
+    "manual": false,
+    "kind": "Independent guide",
+    "source": "https://github.com/cisco-ai-defense/skill-scanner/tree/86d13d3c8d77e8fbf7f1d9890dbc31528ecdb5b7",
+    "sha256": "1e43d79a6476af42f87423d65854d6957379e9dd846b1ac354c864df70dbe260"
+  },
+  {
+    "name": "skillevaluator",
+    "folder": "04 Tokens and Skill Tools",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/NVIDIA/SkillEvaluator/tree/8d6fb5b1b3c996d200384c24c36f3d0945589f8e",
+    "sha256": "eb27892d3c0750c30d1ae470fb38850c67f6d4cf2f38246d69ff55b401eb7330"
+  },
+  {
+    "name": "skillshare",
+    "folder": "04 Tokens and Skill Tools",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/runkids/skillshare/tree/fb8c1095b6191d3d5219347cce8d6ec1ed7856a4",
+    "sha256": "7ff0abf74460521a07eb1dd7db5edd8930f1c88f80e98060bfa65c475c823730"
+  },
+  {
+    "name": "a11y-debugging",
+    "folder": "05 Coding and Testing",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/tree/57eb74e3c917bbd9965a556230a962f35d92e49a",
+    "sha256": "4e9396d43714befa55620ee7980eb98e2fa18c4005ddc33c98e229d383280698"
+  },
+  {
+    "name": "build-mcp-app",
+    "folder": "05 Coding and Testing",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/anthropics/claude-plugins-official/tree/2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5",
+    "sha256": "509445965f370d422c64f151a54b6dd9ca10ec28f7445d41d6ce3e230b0a6428"
+  },
+  {
+    "name": "ce-compound",
+    "folder": "05 Coding and Testing",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/EveryInc/compound-engineering-plugin/tree/6ac8fc35e542f97f803031191513d17d99ba4999",
+    "sha256": "97b3e2b1ee82fd2af67f6c8fa6383520422ab808b1ae9bb0e6835c527f776606"
+  },
+  {
+    "name": "code-review-graph",
+    "folder": "05 Coding and Testing",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/tirth8205/code-review-graph/tree/6298c4e714e767dc737e116f5915678e8e752c71",
+    "sha256": "f9143a9063115338e850f6aa9f1941d51aab43362c9cbda41dd311e108fa95e7"
+  },
+  {
+    "name": "find-docs",
+    "folder": "05 Coding and Testing",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/upstash/context7/tree/703318e2fdcfb5329c0478df587f077a78353841",
+    "sha256": "30d08d754b076a5d072d107948afe18eba20e3143bcee16b7b5a57339e5e1522"
+  },
+  {
+    "name": "promptfoo-evals",
+    "folder": "05 Coding and Testing",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/promptfoo/promptfoo/tree/fe106340735f72245690793f6125a087002f72d2",
+    "sha256": "bff394fa23298c4b8b8671ce75cbe1cd70993696d16d0dfc58ac55e5973b76b9"
+  },
+  {
+    "name": "web-perf",
+    "folder": "05 Coding and Testing",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/cloudflare/skills/tree/8ebf273daf72906e3f9b2cef5ec3c3e3e3fe7d96",
+    "sha256": "0649fb0b64a440a69b76ce9aeb266c90c4cd64ec722f14457b4e495c5edd7e7f"
+  },
+  {
+    "name": "agent-device",
+    "folder": "06 Mobile Apps",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/callstack/agent-device/tree/3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+    "sha256": "3d02ef17d3d50a645e65a8bb12e140abb469c5020669323572f89409d9677354"
+  },
+  {
+    "name": "android-emulator",
+    "folder": "06 Mobile Apps",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/callstack/agent-device/tree/3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+    "sha256": "c1c928870b329bff0de8daaf4ba1f29c025f4773821c4bae146532f225946cd8"
+  },
+  {
+    "name": "asc-crash-triage",
+    "folder": "06 Mobile Apps",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/rorkai/app-store-connect-cli-skills/tree/c4dde4ddd467f5d7361c7d712089905f4b27fac8",
+    "sha256": "727ce89f075b4bd143a1b6abec494210d6223b1c057d33f4e48c6c3165ec1a71"
+  },
+  {
+    "name": "asc-submission-health",
+    "folder": "06 Mobile Apps",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/rorkai/app-store-connect-cli-skills/tree/c4dde4ddd467f5d7361c7d712089905f4b27fac8",
+    "sha256": "07b642cc7c0d79164e5253641835cd1a9ddaffe76ff6bf8c349e4e71746ec739"
+  },
+  {
+    "name": "dogfood",
+    "folder": "06 Mobile Apps",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/callstack/agent-device/tree/3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+    "sha256": "993596f4548e826582c5b2b474213ba348c5e1f98446a12e6ee0fa59ed4e2ae7"
+  },
+  {
+    "name": "eas-update-insights",
+    "folder": "06 Mobile Apps",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/expo/skills/tree/6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+    "sha256": "03f4a952e4b89d01f1551ad475c828ac0771fdd345de500675ba695780d43d77"
+  },
+  {
+    "name": "greenlight",
+    "folder": "06 Mobile Apps",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/RevylAI/greenlight/tree/fcb36e395bd4ae20448f2535382baecba9396fd9",
+    "sha256": "ae8705438071a4b5fbf8fa8ee95c0a8dc073bd0612480760448fbb908e2964cc"
+  },
+  {
+    "name": "ios-app-growth-developer",
+    "folder": "06 Mobile Apps",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/google/skills/tree/a971ccc41adbc0dba995820afeaf496b32fb3087",
+    "sha256": "2e71c90b6277545419ca0ed1e6701264364d660d6dbd03670c02537d9a87f7fa"
+  },
+  {
+    "name": "ios-simulator",
+    "folder": "06 Mobile Apps",
+    "manual": true,
+    "kind": "Adapted skill",
+    "source": "https://github.com/callstack/agent-device/tree/3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+    "sha256": "e26115810b793ab13d048c13adda56fb42c756920e6a7c730db47ea9b405629a"
+  },
+  {
+    "name": "mobilebuildmcp-cli",
+    "folder": "06 Mobile Apps",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/getsentry/MobileBuildMCP/tree/2998ac77ebbca59544e88a27f34bfb830db9d924",
+    "sha256": "ba2e43d8cde22b99904ac5e2799e8ed0f296bd57d978a6f03d4682c0f2949ead"
+  },
+  {
+    "name": "swift-testing-expert",
+    "folder": "06 Mobile Apps",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/AvdLee/Swift-Testing-Agent-Skill/tree/798e9b1a2bcac164d4f0c781908199e754f0bab6",
+    "sha256": "bfa82376efdf3b21b8104deb6af640a44faec3f7b7c295cb24790b2b90ca6d69"
+  },
+  {
+    "name": "brainstorm-experiments-new",
+    "folder": "07 Reports and Experiments",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "sha256": "464223d8703aa31f54a1d429884ad99eea8ee6eeb3aea97b3e3c9215b4d769f1"
+  },
+  {
+    "name": "experiment-analysis",
+    "folder": "07 Reports and Experiments",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/RevenueCat/ai-toolkit/tree/1a5b21fe6831b25cb2cc1545de7abd639f8c6fa3",
+    "sha256": "0f9e67ccb85bc2dd4813829917b1d0cc4fdfc1934e37e5566d562c7308842071"
+  },
+  {
+    "name": "performance-report",
+    "folder": "07 Reports and Experiments",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/tree/f25a35d97b8f776bae5361a19172c4d23b7694d6",
+    "sha256": "d1404383d9848989cb1d6a7630e6def1c43ea33298d762f7e8cc88298c443e20"
+  },
+  {
+    "name": "validate-data",
+    "folder": "07 Reports and Experiments",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/tree/f25a35d97b8f776bae5361a19172c4d23b7694d6",
+    "sha256": "59208d2307ec4dd79d2801152e70a344c2a2b090e7b1f992889c85cfeb266058"
+  },
+  {
+    "name": "churn-prevention",
+    "folder": "08 Marketing and Subscriptions",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c",
+    "sha256": "a5978ae3f35a5c49ec888afcf282a07a6de48ec82fb10d7ef1fa69c77c8c8239"
+  },
+  {
+    "name": "conversion-tracking",
+    "folder": "08 Marketing and Subscriptions",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c",
+    "sha256": "a6dcf481345cdf296b982f28b7ebaf828540e3dd3159f79d587ee3ed59681cd5"
+  },
+  {
+    "name": "google-ads-api-account-diagnostics",
+    "folder": "08 Marketing and Subscriptions",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/google/skills/tree/a971ccc41adbc0dba995820afeaf496b32fb3087",
+    "sha256": "5872780531c9c59f7ff810efd5c4777cdc49e046be9bcae1560f6e51481aa2b9"
+  },
+  {
+    "name": "google-business-profile",
+    "folder": "08 Marketing and Subscriptions",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/boringmarketer/boring-marketing-skills/tree/bd5aaedab44368d76326d98d488697158b886679",
+    "sha256": "06431028e9ed576c0b83b92e27b39482051f09f0f77cfbca7c5d5fd922fd2ad8"
+  },
+  {
+    "name": "paywalls",
+    "folder": "08 Marketing and Subscriptions",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c",
+    "sha256": "b3bfdc4f033164d020cd52085431614838537ce6dd854587c668ae2ac77321bf"
+  }
+]

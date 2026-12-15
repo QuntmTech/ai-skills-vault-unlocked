@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/better-typography",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
+    "agents/openai.yaml": "01d8b8f835112e97ba0e4d97a07775e919407ebb5aab0cce9b4fa280e66b19b8",
+    "choosing-fonts.md": "f5afd27055735fc48d03b2ffb92b26eb561421912fea6f9e47d5bcce1af2afd4",
+    "css-cheat-sheet.md": "c8af752864f740583c183d1793bc6049c5e11475f4ddca16d325429f3578e3f8",
+    "details-and-accessibility.md": "aa4b8740252a90ae0e26b23104c7794a7d4450f0de2679497e19d4e8ce7500cd",
+    "reporting.md": "f644606a4e399860501c2f106987e7d5d34518e59e427402fcaed75b0eba2991",
+    "spacing-and-sizing.md": "d0805a042917001533785350f9ef5b6885cfc45d72f27659673cf0f8beb2f905",
+    "variable-fonts-and-opentype.md": "bd590fbb10001e69771ddfd0eaec656d72de04eaccba45cae769dcc8c7e4963d",
+    "wrapping-and-punctuation.md": "db373af9d72884eb5d84cd7ad89a7e62519fe3e6cb03c7aa15f1bae818072e2c"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

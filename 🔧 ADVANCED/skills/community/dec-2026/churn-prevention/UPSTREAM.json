@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/coreyhaines31/marketingskills",
+  "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+  "source_path": "skills/churn-prevention",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "e25f568aaa0c0b15479326a43f36c6e0de4ddd8780abcd2daef9b676c3117c02",
+    "evals/evals.json": "eb841b9f5f82700dee83a63cb9ba4c5a8c3ec4eeaba87854116b7bb5a364a2ef",
+    "references/cancel-flow-patterns.md": "4a69de9a8b989d830948b09eafdc220da9d7ccc09a869707b2bffb2093dae4d9",
+    "references/dunning-playbook.md": "4738fbc58b81e6e6030e9effd827f13e60af387045d0d02a2a03cedbc54fd2a9"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

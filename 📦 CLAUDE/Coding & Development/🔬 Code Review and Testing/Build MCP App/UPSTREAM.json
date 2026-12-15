@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/anthropics/claude-plugins-official",
+  "commit": "2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5",
+  "source_path": "plugins/mcp-server-dev/skills/build-mcp-app",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "SKILL.md": "d2fd94f0096506469ec855c581e48293d35480e58e6405b2bfcdba0486a0c218",
+    "references/abuse-protection.md": "103711d50f6c0c46fc3c2ecbe684f4397b0e048b7b7289ecd22f562c3214a700",
+    "references/apps-sdk-messages.md": "df8857d98dc9b186a670ebce006ec7ef5a983338808a0dfca8ff1a2f326876dc",
+    "references/directory-checklist.md": "9f6113638f1ba15691462093945d283c86323b0f648f23c6602453c05e2fc3b9",
+    "references/iframe-sandbox.md": "d4c4a303f6e63840b3e4c1b0d943b24555efc88cc944261ec43c94bd9fd018ba",
+    "references/payload-budgeting.md": "0dc6d9bfa24d2ffe314de631d3f552cf3b5c86b2afcf25e902d1898069d58625",
+    "references/widget-templates.md": "d165f546ed7f91ece474d7605abc91e54e410ecebd3b649829687282c4887386"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

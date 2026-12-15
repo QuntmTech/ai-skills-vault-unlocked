@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/better-motion",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "9a8057a10f43feea51acb720122d8c4100c922ede0a65fd8ed966c931a5e4c3c",
+    "agents/openai.yaml": "e1041cbdd5991b9ac21029ea108172876ec7bfff5b00d26bd5a3f3ff38821d09",
+    "drag.md": "d3b21e8bac26452a9a3833f8fef12dfe925b95fbcc0f75944ff193d4e77e143d",
+    "enter-exit.md": "64e3ebb6345d9e4967f2a0938e13142fd550f1541438c44ed12438c84f77c5fe",
+    "icon-transitions.md": "e46ad034b392aad99f46a70a7f5de8caf5fb65f187c834fd15fa82bdf24b90bf",
+    "layout-animation.md": "b56368d8e2e3e8fb3aba5f06700b1ddfb4dcf5d88e68d6aa22770fadab50bf2b",
+    "performance.md": "303e65a5289770cd556c7d156889ca6cf165838a2cebad1b5c1ec8b1259b570b",
+    "reporting.md": "6678abcc298b094410621253d7fb19df6fe1970d4b667ca0b3987ec7cc6b24ea",
+    "slow-motion.md": "23264f6b3ad314d4f5705fcf7d2a19b357720e7efca595e355c9dd8a2be60096",
+    "transitions.md": "4b537ef891ead4a543efb46fe813bdc56bdcd6f7cc08ab402851fdb51fc29cc2"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

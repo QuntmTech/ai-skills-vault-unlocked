@@ -1,0 +1,29 @@
+{
+  "repository": "https://github.com/NVIDIA/SkillEvaluator",
+  "commit": "8d6fb5b1b3c996d200384c24c36f3d0945589f8e",
+  "source_path": "skills/skillevaluator",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "BENCHMARK.md": "bba6cc833e22abc9dd85aa68222d6e0284a8dc16a4cfc4f8bf3334ae31ef9921",
+    "SKILL.md": "ce6556eb9f6e7a8a2ea8fd25e7d9d517fdb5f0b6d514ac78af557f4ffd5c5f5a",
+    "evals/config.yml": "aacbe7d376e67cae7dba124244ea1b1270a11ac652004b98bf7a06db177cd462",
+    "evals/evals.json": "10b534d3007d581bc81da76ba29c8029e1d32460c13f65ad78467a74208de814",
+    "references/commands-tier1.md": "08ebdcdf889f67349f88ecac1ae2fddcfd370ddab0483421828dda3412227ebf",
+    "references/commands-tier2-tier3.md": "4c0d0d87cb406221c024ccd94d773b3b902cb8c4c1edf0b0481f4bf8962e0914",
+    "references/commands-validate.md": "14d5d6895e836d0cd218620128b17468975c6af89ff8f9fff03f6eaa4795d2aa",
+    "references/custom-graders.md": "ea8f2f9b2b0b8cbf852f302b592917d68388850ae953f8894c22aa1904b8c413",
+    "references/providers.md": "54cf5f32e85705d00a29405d26c765d974ca52f5594f43777f5aec10a6476b29",
+    "references/reports-and-ci.md": "5a25c31b4766e762913cdcbaf5ff524f1f4007da04099ac49d8b886f06293aac",
+    "references/tier3-dataset-generation.md": "0d1dc67ba9a10975220b88363e4403687b7265184b4ae2ed451e157f6c53d7d6",
+    "references/tier3-datasets.md": "048ad4dc65095a795bcf2af8afebcc479217f135098bd2d1f1e505b65f8b60eb",
+    "references/tier3-running.md": "dc26a2ebf309ee26105e4ed99f3773b3e65b17453a00f2ee9ded93b517ebc903",
+    "references/troubleshooting.md": "f3ccf0e9ab6323deb81f0cba4266ff5cbea8fe33805cd3433478fb536d10b106",
+    "skill-card.md": "8ec09b24fbe3676e70b4cb6c9ea72ad27e6a95aed7dc376e97203e577b2fdefa"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

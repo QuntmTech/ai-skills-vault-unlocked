@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/callstack/agent-device",
+  "commit": "3cf7a372064cfe7d037749116abf5bc9c06dbaca",
+  "source_path": "skills/android-emulator",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "5edab524aacea70ce59a98cf2a05e63302f8cd93227ce48f2b833d45f9bc3dc0"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

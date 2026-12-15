@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/RevylAI/greenlight",
+  "commit": "fcb36e395bd4ae20448f2535382baecba9396fd9",
+  "source_path": "skills/greenlight",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "dfd1ebb2f4f87f9aa5526755fc44db019ac83b83b9719d63d871b471a522d301"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

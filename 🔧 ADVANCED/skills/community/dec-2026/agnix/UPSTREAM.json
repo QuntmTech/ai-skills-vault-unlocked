@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/agent-sh/agnix",
+  "commit": "8baba70573797342196167020692fd512d3533aa",
+  "source_path": "skills/agnix",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "SKILL.md": "c3568fbb47d737e9ee4dbc1496e975592e31fe9b91c52ca86e9410b4fb93a0e5"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}

@@ -4,23 +4,17 @@
 
 A browsable collection of AI skills, reusable project instructions, and developer commands—organized for people who want to use the material, not spend their afternoon repackaging it.
 
-Explore **497 prebuilt skill ZIPs**, readable references, and general-purpose project guidance in one place. Browse by topic, choose what fits your task, and keep the underlying source available when you need to look deeper.
+Explore **564 prebuilt skill ZIPs**, readable references, and general-purpose project guidance in one place. Browse by topic, choose what fits your task, and keep the underlying source available when you need to look deeper.
 
-## New upload batches — September 25, 2026
+## December 15, 2026 • Start here
 
-Open [📤 UPLOAD BATCHES](📤%20UPLOAD%20BATCHES/) for two flat folders: **8 UX/UI skills** and **11 GitHub & Code Review skills**, each already zipped individually. These are convenient copies, not extra unique skills. Select the individual ZIPs together where Claude supports multiple selection. Do not upload the entire folder as one skill.
+**[Download the 65 individual ZIPs together](https://raw.githubusercontent.com/QuntmTech/ai-skills-vault-unlocked/main/Quick-Install/Skill-Pack.zip)** · [Mac commands and web instructions](Quick-Install/README.md) · [Pick one skill](Quick-Install/CATALOG.md)
 
-The UX/UI batch adds usability, accessibility, motion, wireframes, user flows, information architecture, UI writing, and UI UX Pro Max. Namespaced internal names reduce collisions. Plugin manifests are excluded. UI UX Pro Max bundles its data and Python search scripts; code execution is needed for search, with a reference-only fallback otherwise. GitHub workflows still need their stated tools and permissions. Packaging tests are not live-import or runtime proof.
+Extract the outer file once. In **Upload**, choose a topic and upload one ZIP at a time. **Text** has the matching instruction files for chats without a skill uploader. The new set includes 17 Jakub Krehel skills, the updated UI UX Pro Max, seven Obsidian skills and four Agent Device skills. Each internal name appears once. Five guides cover separately installed tools or a plain-text alternative.
 
-**Download the current branch with Code → Download ZIP for these additions. The v1.1.0 release predates this batch.**
+The complete vault has 495 primary names. Its 69 other packages with matching names stay separate for comparison. Old releases predate this update.
 
-**No Terminal or manual zipping required for the prepared downloads. No separate browsing website or local server required.** Individual skills may still require tools, accounts, or a developer environment; those requirements are flagged separately.
-
-[⬇ Download the ready-packaged vault](https://github.com/QuntmTech/ai-skills-vault-unlocked/releases/latest) · [🔎 Browse all skills](📦%20CLAUDE/BROWSE%20ALL%20SKILLS.md) · [📋 Open project instructions](📋%20COPY%20%26%20PASTE/Project%20Instructions/COPY-PASTE-ALL.md)
-
-The latest release contains the complete organized folder layout, including the [💬 ChatGPT section](💬%20CHATGPT/README.md), all visible Claude skill folders, and the prepared per-skill ZIPs. The ChatGPT section also contains a **ChatGPT-Reference-Pack.zip** document bundle.
-
-> **Private preparation library.** Repository access is required. Packaging checks are not live compatibility tests, and inclusion does not grant redistribution or resale rights. See the [readiness guide](#understand-the-readiness-labels) and [license notice](LICENSE.md).
+> This repository is public. Keep personal notes, credentials and project data out. Read each package’s license and setup notes. ZIP checks do not establish live compatibility or redistribution clearance.
 
 ## Why this vault exists
 
@@ -57,7 +51,7 @@ Not every topic has a packaging-checked download. The [complete browse list](�
 
 ### Recommended: download the ready-packaged vault
 
-1. Use [Download the ready-packaged vault](https://github.com/QuntmTech/ai-skills-vault-unlocked/releases/latest), then choose **AI-SKILLS-VAULT-UNLOCKED.zip** under **Assets**. You can also choose **Code → Download ZIP** on the repository page for a current-branch snapshot.
+1. Use [Download current branch](https://github.com/QuntmTech/ai-skills-vault-unlocked/archive/refs/heads/main.zip) for the full library or the December download above for the update only.
 2. Extract that outer ZIP once.
 3. Open **📦 CLAUDE → topic → exact skill name**. Every distinct skill has its own visible folder, including skills with setup requirements. Its actual **SKILL.md**, supporting files, and upload ZIP are directly inside. Read **VAULT GUIDE.md** for setup notes.
 4. Select the skill's existing **.zip** file in Claude's skill-upload control.
@@ -67,9 +61,9 @@ The outer ZIP is the library download. The smaller ZIPs inside it are the indivi
 
 ### Packaged snapshots
 
-The [release page](https://github.com/QuntmTech/ai-skills-vault-unlocked/releases) preserves packaged snapshots. Under a release's **Assets**, the named vault ZIP contains that release's files and layout. The latest release is the recommended download.
+The [release page](https://github.com/QuntmTech/ai-skills-vault-unlocked/releases) preserves packaged snapshots. Under a release's **Assets**, the named vault ZIP contains that release's files and layout. Use the current branch for the newest packages.
 
-**Which should you choose?** A release is a packaged snapshot. Code → Download ZIP follows the current branch and can include documentation updates made after that release. Both downloads require access while the repository is private.
+**Which should you choose?** A release is a packaged snapshot. Code → Download ZIP follows the current branch and can include documentation updates made after that release.
 
 ### Optional: search instead of browsing folders
 
@@ -81,8 +75,8 @@ Neither is an installation requirement. You can use the folders without opening 
 
 | Folder | What it is for |
 | --- | --- |
-| [📦 CLAUDE](📦%20CLAUDE/) | All 510 distinct skill folders grouped by topic: 497 ZIPs alongside actual source files, 13 clearly labeled repair entries, and a separate category for 86 commands |
-| [💬 CHATGPT](💬%20CHATGPT/README.md) | ChatGPT setup guide, project instructions, 497 topic-organized reference documents, and an optional document-bundle ZIP—not a native installer |
+| [📦 CLAUDE](📦%20CLAUDE/) | All 577 distinct skill folders grouped by topic: 564 ZIPs alongside actual source files, 13 clearly labeled repair entries, and a separate category for 86 commands |
+| [💬 CHATGPT](💬%20CHATGPT/README.md) | ChatGPT setup guide, project instructions, 564 topic-organized reference documents, and an optional document-bundle ZIP—not a native installer |
 | [📋 COPY & PASTE](📋%20COPY%20%26%20PASTE/) | Readable skill references and PROJECT COMPASS instructions you can adapt to your work |
 | [⚠️ NEEDS SETUP](⚠️%20NEEDS%20SETUP/) | A setup/repair report linking to the visible skill folders—not a separate collection of hidden ZIPs |
 | [🔧 ADVANCED](🔧%20ADVANCED/README.md) | Preserved source material, catalogs, provenance reports, tests, and maintenance tools |
@@ -91,16 +85,16 @@ You do not need to understand Advanced to browse the prepared packages. It is th
 
 ## What is inside?
 
-The current catalog contains **950 source entries**: **864 skill copies** and **86 command files**. Exact-package deduplication produces **596 browse entries** rather than presenting every identical copy as a separate download.
+The current catalog contains **1017 source entries**: **931 skill copies** and **86 command files**. Exact-package deduplication produces **663 browse entries** rather than presenting every identical copy as a separate download.
 
 | Browse entry status | Count | What you receive |
 | --- | ---: | --- |
-| Packaging checked | 28 | Individual ZIPs in CLAUDE |
-| Needs tool/setup review | 469 | ZIPs in their own CLAUDE skill folders, with setup warnings beside them |
+| Packaging checked | 30 | Individual ZIPs in CLAUDE |
+| Needs tool/setup review | 534 | ZIPs in their own CLAUDE skill folders, with setup warnings beside them |
 | Needs repair | 13 | Visible CLAUDE skill folders with source files and an explanation of why no ZIP is supplied |
 | Command—not a skill ZIP | 86 | Visible command folders under CLAUDE → Claude Code Commands; not native Claude-app skill downloads |
 
-**28 + 469 = 497 prebuilt skill ZIPs.** These counts describe different views of the same collection; they should not be added together as extra skills. The [generated manifest](🔧%20ADVANCED/metadata/easy-library.json) records the inventory and status breakdown.
+**30 + 534 = 564 prebuilt skill ZIPs.** These counts describe different views of the same collection; they should not be added together as extra skills. The [generated manifest](🔧%20ADVANCED/metadata/easy-library.json) records the inventory and status breakdown.
 
 Identical whole packages share one download. Distinct variants and every source copy remain preserved; deduplicating the download list did not delete the source archive.
 
@@ -148,7 +142,7 @@ The **86 Claude Code Commands** are grouped by purpose under **📦 CLAUDE → C
 | Environment | What is available here today | What is not verified |
 | --- | --- | --- |
 | Claude | Prebuilt Claude-format skill ZIPs, requirement flags, and readable references | Live skill imports and runtime behavior |
-| ChatGPT projects and chats | Dedicated CHATGPT folder with PROJECT COMPASS documents and 497 readable references to select, adapt, and supply as context | End-to-end use of every reference in ChatGPT |
+| ChatGPT projects and chats | Dedicated CHATGPT folder with PROJECT COMPASS documents and 564 readable references to select, adapt, and supply as context | End-to-end use of every reference in ChatGPT |
 | ChatGPT native skills / Codex | Preserved skill source folders for inspection and possible adaptation | A dedicated ChatGPT plugin distribution or verified installation of the whole collection |
 
 ### Use the readable material with ChatGPT
@@ -255,7 +249,7 @@ For a deeper look:
 
 ## Status
 
-**Private, packaged, and organized for evaluation.** Public redistribution and commercial release remain subject to provenance, licensing, and full privacy/security review. Product and ecosystem names belong to their respective owners; inclusion does not imply their endorsement.
+**Packaged for evaluation.** Public redistribution and commercial release remain subject to provenance, licensing, and full privacy/security review. Product and ecosystem names belong to their respective owners; inclusion does not imply their endorsement.
 
 **Find the right guidance. Understand the requirements. Build a workflow you can trust through testing.**
 

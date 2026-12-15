@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/jakubkrehel/skills",
+  "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+  "source_path": "skills/upskill",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "SKILL.md": "1c55175901efdf863d55332aa45c72d93fc47104d09d32e285c5f3df21760b39",
+    "agents/openai.yaml": "b6af6987fb2a274a77f55454f6826a82721244f979be82d360a8a11814352e84",
+    "reader-brief.md": "6e05423dcfa3148c02fe8e8b7bc97cd2fe33d33225b1d69abd4ba8dc9fcdd2a2",
+    "sources.md": "3bd00e47f0e47e01a9b813d7289c185a783d7d41d21f80b4c158edfe753e752e"
+  },
+  "preserved_as": {
+    "SKILL.md": "UPSTREAM-SKILL.md"
+  },
+  "adaptations": [
+    "Adapted SKILL.md for portable discovery and explicit capability checks. See UPSTREAM-SKILL.md for the original."
+  ]
+}
