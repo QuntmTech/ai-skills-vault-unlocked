@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitor Comparisons"
+  short_description: "Writes a fair side-by-side comparison of two choices"
+  default_prompt: "Use $competitors. Compare a ready-to-use skills pack with collecting files on GitHub. Give the free option a fair shot."

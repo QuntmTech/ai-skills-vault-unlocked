@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copychief"
+  short_description: "Finds the lines where a buyer may lose interest or trust"
+  default_prompt: "Use $copychief. Review this sales page. Quote the three weakest lines, show the fixes, and tell me what to leave alone."

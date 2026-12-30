@@ -214,3 +214,50 @@ Download a ZIP and leave it zipped for Claude. The source link identifies the pi
 
 - **[paywalls.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%93%8A%20Ads%20and%20Subscriptions/Paywalls/1000-paywalls-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c)
   Works from supplied material. Account or file access is separate.
+
+## 13 Copywriting and CRO
+
+- **[ab-testing.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/A-B%20Testing%20for%20Sales%20Pages/1035-ab-testing-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234)
+  Text only. Plans a fair test between two versions of a page or message. Provide your own offer details and check all claims.
+
+- **[angle-finder.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Angle%20Finder/1036-angle-finder-claude.zip)** · [Adapted skill](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b)
+  Text only. Finds different reasons someone might buy. Provide your own offer details and check all claims.
+
+- **[competitors.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Competitor%20Comparisons/1037-competitors-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234)
+  Text only. Writes a fair side-by-side comparison of two choices. Provide your own offer details and check all claims.
+
+- **[copy-editing.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Copy%20Editing/1038-copy-editing-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234)
+  Text only. Tightens a draft one sentence at a time. Provide your own offer details and check all claims.
+
+- **[copychief.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Copychief%20-%20Sales%20Copy%20Review/1039-copychief-claude.zip)** · [Adapted skill](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b)
+  Text only. Finds the lines where a buyer may lose interest or trust. Provide your own offer details and check all claims.
+
+- **[customer-research.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Customer%20Research/1040-customer-research-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234)
+  Text only. Finds the words real customers use in reviews and interviews. Provide your own offer details and check all claims.
+
+- **[direct-response-copy.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Direct%20Response%20Copy/1041-direct-response-copy-claude.zip)** · [Adapted skill](https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b)
+  Text only. Writes sales pages, emails and ads that ask for one clear action. Provide your own offer details and check all claims.
+
+- **[emails.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%89%EF%B8%8F%20Email%20%26%20Communications/Email%20Sequences/1042-emails-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234)
+  Text only. Writes a set of follow-up emails with a job for each one. Provide your own offer details and check all claims.
+
+- **[form-cro.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Form%20CRO%20-%20Checkout%20and%20Lead%20Forms/1043-form-cro-claude.zip)** · [Adapted skill](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61)
+  Text only. Finds questions that slow down checkout, quote or demo forms. Provide your own offer details and check all claims.
+
+- **[handle-objection.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Handle%20Buyer%20Objections/1044-handle-objection-claude.zip)** · [Adapted skill](https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859)
+  Text only. Answers hard questions like “Why pay when I can find this free?”. Provide your own offer details and check all claims.
+
+- **[landing-page-copy.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Landing%20Page%20Copy/1045-landing-page-copy-claude.zip)** · [Adapted skill](https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b)
+  Text only. Builds a sales page from the first headline to the last button. Provide your own offer details and check all claims.
+
+- **[lead-magnets.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Lead%20Magnets/1046-lead-magnets-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234)
+  Text only. Builds a free sample or checklist people can actually use. Provide your own offer details and check all claims.
+
+- **[marketing-psychology.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Marketing%20Psychology/1047-marketing-psychology-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234)
+  Text only. Spots reasons someone might hesitate to buy. Provide your own offer details and check all claims.
+
+- **[signup.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Signup%20Flow%20Optimization/1048-signup-claude.zip)** · [Adapted skill](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234)
+  Text only. Makes it easier to start an account or a free trial. Provide your own offer details and check all claims.
+
+- **[value-prop-statements.zip](https://github.com/QuntmTech/ai-skills-vault-unlocked/raw/refs/heads/main/%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Value%20Proposition%20Statements/1049-value-prop-statements-claude.zip)** · [Adapted skill](https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef)
+  Text only. Explains why a product matters in one sentence. Provide your own offer details and check all claims.

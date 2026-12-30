@@ -1,0 +1,4 @@
+interface:
+  display_name: "Landing Page Copy"
+  short_description: "Builds a sales page from the first headline to the last button"
+  default_prompt: "Use $landing-page-copy. Write a mobile-friendly Vault page for a first-time Claude user. Place the answer to “Can I try one first?” where it helps most."

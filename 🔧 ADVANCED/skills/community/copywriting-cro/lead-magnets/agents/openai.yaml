@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lead Magnets"
+  short_description: "Builds a free sample or checklist people can actually use"
+  default_prompt: "Use $lead-magnets. Design one free sample from my Skills Vault. Write the signup message and tell me how to see if the sample leads to sales."

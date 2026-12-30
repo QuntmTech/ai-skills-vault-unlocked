@@ -518,5 +518,125 @@
     "kind": "Adapted skill",
     "source": "https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c",
     "sha256": "b3bfdc4f033164d020cd52085431614838537ce6dd854587c668ae2ac77321bf"
+  },
+  {
+    "name": "ab-testing",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "1261936a899ca9ba6ac81e9845950308dc5cc39f6f0d5e670f64064eff9129bb"
+  },
+  {
+    "name": "angle-finder",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+    "sha256": "d133684860e485327b8b2485bccdccba597bbc2020ff2e8cfcc017d9b020f06d"
+  },
+  {
+    "name": "competitors",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "bbd5e73de1ee5a07d732da63f1da0dd459931eb58970ec90e05c6ca8805c1888"
+  },
+  {
+    "name": "copy-editing",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "5285c9e6b9a33ca3ae54e21bb9212dd07e865265d709937d498912042fca3fd7"
+  },
+  {
+    "name": "copychief",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+    "sha256": "b7b8aa6bae4e10c65334a22564e00d877002f9dfe8c34012b7ab63787da1b4ee"
+  },
+  {
+    "name": "customer-research",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "40f841b43436846a5934ce6199eb13d23841ee7411d386a193633ae4d9b0aba8"
+  },
+  {
+    "name": "direct-response-copy",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/robpalmer99/claude-code-copywriting-skills/tree/0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+    "sha256": "67b69e2d5aae77711f3dc2082c49d64bc477c37dbcf16933e8979591986ab87a"
+  },
+  {
+    "name": "emails",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "6e3c50747b8d92c579a92c29fc89da095f0a8e7e4ceafaa94cc6d70b1d21aa41"
+  },
+  {
+    "name": "form-cro",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "sha256": "0bab56787c82d58802ce8f95ac4847fb21230f50f45396579e5fdacd7c5d9146"
+  },
+  {
+    "name": "handle-objection",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "sha256": "3a78e178d825b5eedeae67cdbca2d4a2b19cf2d5088129b665cb64a2f08e3cde"
+  },
+  {
+    "name": "landing-page-copy",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+    "sha256": "1e6be1b31a0891bd16bc8dced9725436ea0b6e944f578f324a5b2e7487c33031"
+  },
+  {
+    "name": "lead-magnets",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "9c2d3fb6ea909673e48adc14d575cb9e9ea6c3f3641632e5dceba6cd0b939e92"
+  },
+  {
+    "name": "marketing-psychology",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "4d5d9b70cb03028a9c9326881ac252e11fa203da4719ca70d76b6cbdb717545e"
+  },
+  {
+    "name": "signup",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234",
+    "sha256": "4a8e55e14bb01b5fabefe0146898cccd75717f21291d8bf2a2c83ca92d8e474c"
+  },
+  {
+    "name": "value-prop-statements",
+    "folder": "13 Copywriting and CRO",
+    "manual": false,
+    "kind": "Adapted skill",
+    "source": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "sha256": "5114d3ba77cd346c286ec3600d4acbaffb8b9d3df51bee8527667b8140e3fd30"
   }
 ]

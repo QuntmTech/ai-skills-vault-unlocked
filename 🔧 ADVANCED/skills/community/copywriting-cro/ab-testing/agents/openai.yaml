@@ -1,0 +1,4 @@
+interface:
+  display_name: "A/B Testing"
+  short_description: "Plans a fair test between two versions of a page or message"
+  default_prompt: "Use $ab-testing. Compare “Browse the Vault” with “See a sample skill” on the same preview link. Use completed purchases as the main result. Ask for any missing numbers."

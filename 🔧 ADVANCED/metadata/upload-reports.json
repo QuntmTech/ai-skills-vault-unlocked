@@ -24603,5 +24603,425 @@
       "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores."
     },
     "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1035,
+    "path": "skills/community/copywriting-cro/ab-testing/SKILL.md",
+    "type": "skill",
+    "label": "ab-testing",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/ab-testing/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "94678b5abb12edac36561276d9bd0d9919419b9dc1f6f3c4e416603e0c6ec1f5",
+    "file_count": 5,
+    "bytes": 5258,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "ab-testing",
+      "description": "Use when comparing two versions of copy or planning an experiment with a measurable conversion goal."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1036,
+    "path": "skills/community/copywriting-cro/angle-finder/SKILL.md",
+    "type": "skill",
+    "label": "angle-finder",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/angle-finder/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "1fd31ac20cbcf8454fcafe63b4a43f74ebd8511edb07ad48adae79701c8e730f",
+    "file_count": 5,
+    "bytes": 5803,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "angle-finder",
+      "description": "Use when a user wants fresh sales angles or hooks for an offer, especially from reviews, support notes or ads."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1037,
+    "path": "skills/community/copywriting-cro/competitors/SKILL.md",
+    "type": "skill",
+    "label": "competitors",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/competitors/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "18c4d3655313a46f67be73cd6af20d532be770d90c8fd44239023928a7ba9efb",
+    "file_count": 5,
+    "bytes": 4704,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "competitors",
+      "description": "Use to write a versus page or compare a product with a competitor, a free tool or a do-it-yourself option."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1038,
+    "path": "skills/community/copywriting-cro/copy-editing/SKILL.md",
+    "type": "skill",
+    "label": "copy-editing",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/copy-editing/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "2b0d7807bae6eabf0f72a253b26eeadfa22cc8885437d95fa48d28d4cf6b10f3",
+    "file_count": 5,
+    "bytes": 4725,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "copy-editing",
+      "description": "Use for a line edit of finished marketing copy when the offer and basic structure should stay intact."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1039,
+    "path": "skills/community/copywriting-cro/copychief/SKILL.md",
+    "type": "skill",
+    "label": "copychief",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/copychief/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "facc8e9a26346f444169a8cfa17a9bcb789c2ce86f3ba6461d3775df1dbebcf2",
+    "file_count": 5,
+    "bytes": 5709,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "copychief",
+      "description": "Use when critiquing an existing sales draft for weak persuasion, missing proof, poor pacing or an unclear ask."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1040,
+    "path": "skills/community/copywriting-cro/customer-research/SKILL.md",
+    "type": "skill",
+    "label": "customer-research",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/customer-research/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "9cf19d9ac182b4c5adc2a31e247ec50a441e467f77189c759296f581ffee967d",
+    "file_count": 5,
+    "bytes": 5006,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "customer-research",
+      "description": "Use to analyze supplied interviews, reviews, feedback or survey replies for customer language, problems and purchase triggers."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1041,
+    "path": "skills/community/copywriting-cro/direct-response-copy/SKILL.md",
+    "type": "skill",
+    "label": "direct-response-copy",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/direct-response-copy/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "f69c69b5ab8dfead27489b008cae1cb6dc2e4db0833af7756775649c9ae571fb",
+    "file_count": 5,
+    "bytes": 5966,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "direct-response-copy",
+      "description": "Use when drafting persuasive sales copy, email pitches, short ads or calls to action for a specific offer."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1042,
+    "path": "skills/community/copywriting-cro/emails/SKILL.md",
+    "type": "skill",
+    "label": "emails",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/emails/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "addacbfd2da18fcb81d7889ff3f70f32f6ed97ce7414eac918a03949b58dd822",
+    "file_count": 5,
+    "bytes": 4737,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "emails",
+      "description": "Use to draft welcome, follow-up, trial or reactivation email sequences with timing, triggers and stop conditions."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1043,
+    "path": "skills/community/copywriting-cro/form-cro/SKILL.md",
+    "type": "skill",
+    "label": "form-cro",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/form-cro/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "5dc5fd1354d6b262cc5361571ffca74c3a244f92f86a4be2c6768ac3ea2dfe3f",
+    "file_count": 5,
+    "bytes": 4846,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "form-cro",
+      "description": "Use when improving a checkout, contact, lead or demo form, including field order, labels, errors and the submit action."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1044,
+    "path": "skills/community/copywriting-cro/handle-objection/SKILL.md",
+    "type": "skill",
+    "label": "handle-objection",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/handle-objection/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "d80f011e11c940c0a5322d54a953ba3abf3f4ded2593835f17c6b38aee3fd5ad",
+    "file_count": 5,
+    "bytes": 15313,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "handle-objection",
+      "description": "Use when a buyer questions price, value, timing, trust or a competitor and the user needs a reply or FAQ."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1045,
+    "path": "skills/community/copywriting-cro/landing-page-copy/SKILL.md",
+    "type": "skill",
+    "label": "landing-page-copy",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/landing-page-copy/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "b81acf805b4b3374b3081f09fb95f375f496b73215ffb2b2f917d2645ee87bd0",
+    "file_count": 5,
+    "bytes": 4967,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "landing-page-copy",
+      "description": "Use when writing the full structure and copy of a landing page for one audience, offer and goal."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1046,
+    "path": "skills/community/copywriting-cro/lead-magnets/SKILL.md",
+    "type": "skill",
+    "label": "lead-magnets",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/lead-magnets/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "267bc8c494944396d858db3197a5b9fcf7da4e69a36a7f4bd2e0a000943077c3",
+    "file_count": 5,
+    "bytes": 4799,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "lead-magnets",
+      "description": "Use when designing a free sample, download, checklist or template that helps a likely buyer try a product."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1047,
+    "path": "skills/community/copywriting-cro/marketing-psychology/SKILL.md",
+    "type": "skill",
+    "label": "marketing-psychology",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/marketing-psychology/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "1ca84fc09c0ce21c334fc7d02b4db2008181721c377ebadef94cb6a87e14f10a",
+    "file_count": 5,
+    "bytes": 4852,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "marketing-psychology",
+      "description": "Use to diagnose hesitation, confusing choices or uncertainty on a pricing page, offer or sales message."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1048,
+    "path": "skills/community/copywriting-cro/signup/SKILL.md",
+    "type": "skill",
+    "label": "signup",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/signup/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "9dac2bba08e942bc020ad380a32843a4579993bca7a76b7176820c686192c680",
+    "file_count": 5,
+    "bytes": 4765,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "signup",
+      "description": "Use for an account signup, trial start or registration flow, including mobile labels, errors and the first step after signup."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
+  },
+  {
+    "id": 1049,
+    "path": "skills/community/copywriting-cro/value-prop-statements/SKILL.md",
+    "type": "skill",
+    "label": "value-prop-statements",
+    "issues": [],
+    "signals": [
+      "Agent tools mentioned"
+    ],
+    "license_evidence": [
+      {
+        "file": "skills/community/copywriting-cro/value-prop-statements/LICENSE"
+      }
+    ],
+    "publication": "review-required",
+    "package_sha256": "b46f01d3b457c8088b2df1f3f2baa673d6bc4cfbd7a9086501f1622d157b8498",
+    "file_count": 5,
+    "bytes": 4725,
+    "missing_local_links": [],
+    "format": "structurally-valid",
+    "target": "claude",
+    "normalization": [],
+    "original_metadata": {
+      "name": "value-prop-statements",
+      "description": "Use when a user needs a clear value proposition, positioning line or short product promise for a specific audience."
+    },
+    "warning": "Structure only; not an import, runtime, security or redistribution approval"
   }
 ]

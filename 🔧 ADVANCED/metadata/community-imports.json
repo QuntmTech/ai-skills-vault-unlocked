@@ -1280,6 +1280,231 @@
       ],
       "upload_group": "04 Tokens and Skill Tools",
       "manual_only": false
+    },
+    "skills/community/copywriting-cro/direct-response-copy/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Direct Response Copy",
+      "category": "Marketing & Business",
+      "subcategory": "✍️ Copywriting & Persuasion",
+      "setup_notes": [
+        "Text only. Writes sales pages, emails and ads that ask for one clear action. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/robpalmer99/claude-code-copywriting-skills",
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "license": "CC-BY-4.0",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "f69c69b5ab8dfead27489b008cae1cb6dc2e4db0833af7756775649c9ae571fb"
+    },
+    "skills/community/copywriting-cro/angle-finder/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Angle Finder",
+      "category": "Marketing & Business",
+      "subcategory": "✍️ Copywriting & Persuasion",
+      "setup_notes": [
+        "Text only. Finds different reasons someone might buy. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/robpalmer99/claude-code-copywriting-skills",
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "license": "CC-BY-4.0",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "1fd31ac20cbcf8454fcafe63b4a43f74ebd8511edb07ad48adae79701c8e730f"
+    },
+    "skills/community/copywriting-cro/copychief/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Copychief - Sales Copy Review",
+      "category": "Marketing & Business",
+      "subcategory": "✍️ Copywriting & Persuasion",
+      "setup_notes": [
+        "Text only. Finds the lines where a buyer may lose interest or trust. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/robpalmer99/claude-code-copywriting-skills",
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "license": "CC-BY-4.0",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "facc8e9a26346f444169a8cfa17a9bcb789c2ce86f3ba6461d3775df1dbebcf2"
+    },
+    "skills/community/copywriting-cro/landing-page-copy/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Landing Page Copy",
+      "category": "Marketing & Business",
+      "subcategory": "🎨 Ad Creative & Landing Pages",
+      "setup_notes": [
+        "Text only. Builds a sales page from the first headline to the last button. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/rampstackco/claude-skills",
+      "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "b81acf805b4b3374b3081f09fb95f375f496b73215ffb2b2f917d2645ee87bd0"
+    },
+    "skills/community/copywriting-cro/handle-objection/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Handle Buyer Objections",
+      "category": "Marketing & Business",
+      "subcategory": "🤝 Sales, Leads & Outreach",
+      "setup_notes": [
+        "Text only. Answers hard questions like “Why pay when I can find this free?”. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "d80f011e11c940c0a5322d54a953ba3abf3f4ded2593835f17c6b38aee3fd5ad"
+    },
+    "skills/community/copywriting-cro/customer-research/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Customer Research",
+      "category": "Marketing & Business",
+      "subcategory": "🔎 SEO & Market Intelligence",
+      "setup_notes": [
+        "Text only. Finds the words real customers use in reviews and interviews. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "9cf19d9ac182b4c5adc2a31e247ec50a441e467f77189c759296f581ffee967d"
+    },
+    "skills/community/copywriting-cro/marketing-psychology/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Marketing Psychology",
+      "category": "Marketing & Business",
+      "subcategory": "✍️ Copywriting & Persuasion",
+      "setup_notes": [
+        "Text only. Spots reasons someone might hesitate to buy. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "1ca84fc09c0ce21c334fc7d02b4db2008181721c377ebadef94cb6a87e14f10a"
+    },
+    "skills/community/copywriting-cro/ab-testing/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "A-B Testing for Sales Pages",
+      "category": "Marketing & Business",
+      "subcategory": "💰 Conversion, Offers & Pricing",
+      "setup_notes": [
+        "Text only. Plans a fair test between two versions of a page or message. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "94678b5abb12edac36561276d9bd0d9919419b9dc1f6f3c4e416603e0c6ec1f5"
+    },
+    "skills/community/copywriting-cro/value-prop-statements/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Value Proposition Statements",
+      "category": "Marketing & Business",
+      "subcategory": "✍️ Copywriting & Persuasion",
+      "setup_notes": [
+        "Text only. Explains why a product matters in one sentence. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/phuryn/pm-skills",
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "b46f01d3b457c8088b2df1f3f2baa673d6bc4cfbd7a9086501f1622d157b8498"
+    },
+    "skills/community/copywriting-cro/copy-editing/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Copy Editing",
+      "category": "Marketing & Business",
+      "subcategory": "✍️ Copywriting & Persuasion",
+      "setup_notes": [
+        "Text only. Tightens a draft one sentence at a time. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "2b0d7807bae6eabf0f72a253b26eeadfa22cc8885437d95fa48d28d4cf6b10f3"
+    },
+    "skills/community/copywriting-cro/competitors/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Competitor Comparisons",
+      "category": "Marketing & Business",
+      "subcategory": "🔎 SEO & Market Intelligence",
+      "setup_notes": [
+        "Text only. Writes a fair side-by-side comparison of two choices. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "18c4d3655313a46f67be73cd6af20d532be770d90c8fd44239023928a7ba9efb"
+    },
+    "skills/community/copywriting-cro/emails/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Email Sequences",
+      "category": "Marketing & Business",
+      "subcategory": "✉️ Email & Communications",
+      "setup_notes": [
+        "Text only. Writes a set of follow-up emails with a job for each one. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "addacbfd2da18fcb81d7889ff3f70f32f6ed97ce7414eac918a03949b58dd822"
+    },
+    "skills/community/copywriting-cro/signup/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Signup Flow Optimization",
+      "category": "Marketing & Business",
+      "subcategory": "💰 Conversion, Offers & Pricing",
+      "setup_notes": [
+        "Text only. Makes it easier to start an account or a free trial. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "9dac2bba08e942bc020ad380a32843a4579993bca7a76b7176820c686192c680"
+    },
+    "skills/community/copywriting-cro/form-cro/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Form CRO - Checkout and Lead Forms",
+      "category": "Marketing & Business",
+      "subcategory": "💰 Conversion, Offers & Pricing",
+      "setup_notes": [
+        "Text only. Finds questions that slow down checkout, quote or demo forms. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/alirezarezvani/claude-skills",
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "5dc5fd1354d6b262cc5361571ffca74c3a244f92f86a4be2c6768ac3ea2dfe3f"
+    },
+    "skills/community/copywriting-cro/lead-magnets/SKILL.md": {
+      "collection": "Copywriting and CRO",
+      "display_name": "Lead Magnets",
+      "category": "Marketing & Business",
+      "subcategory": "🤝 Sales, Leads & Outreach",
+      "setup_notes": [
+        "Text only. Builds a free sample or checklist people can actually use. Provide your own offer details and check all claims."
+      ],
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "license": "MIT",
+      "manual_only": false,
+      "upload_group": "13 Copywriting and CRO",
+      "text_only_review_sha256": "267bc8c494944396d858db3197a5b9fcf7da4e69a36a7f4bd2e0a000943077c3"
     }
   }
 }

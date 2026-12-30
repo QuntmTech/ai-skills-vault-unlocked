@@ -1,6 +1,6 @@
 # Claude — all skills and source files
 
-All 577 distinct skills are visible here: 564 with a ZIP and 13 with source files and repair warnings. The 86 command entries are grouped by task under Claude Code Commands. Together these represent all 1017 catalog entries, including identical source copies.
+All 592 distinct skills are visible here: 579 with a ZIP and 13 with source files and repair warnings. The 86 command entries are grouped by task under Claude Code Commands. Together these represent all 1032 catalog entries, including identical source copies.
 
 1. Open any topic or the Claude Code Commands collection; every section has smaller task-based subcategories and readable names. Then open the exact skill or command folder. SKILL.md and supporting files are directly inside, beside the upload ZIP.
 Read VAULT GUIDE.md for setup warnings. Same-name distinct variants have a suffix to prevent overwriting.

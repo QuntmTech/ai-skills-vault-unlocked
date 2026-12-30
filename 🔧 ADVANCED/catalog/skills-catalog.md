@@ -1,6 +1,6 @@
 # Skills and commands catalog
 
-**1017 source entries:** 931 skills and 86 commands.
+**1032 source entries:** 946 skills and 86 commands.
 
 Every link is repository-relative and can be opened directly on GitHub.
 Review a skill before installing or executing any included script.
@@ -982,6 +982,24 @@ Review a skill before installing or executing any included script.
 - [`xcode-build-orchestrator`](../skills/community/xcode/xcode-build-orchestrator/SKILL.md) — Orchestrate Xcode build optimization by benchmarking first, running the specialist analysis skills, prioritizing findings, requesting explicit approval, delegating approved fixes to xcode-build-fixer, and re-benchmarking after changes. Use when a developer wants an end-to-end build optimization workflow, asks to speed up Xcode builds, wants a full build audit, or needs a recommend-first optimization pass covering compilation, project settings, and packages.
 - [`xcode-compilation-analyzer`](../skills/community/xcode/xcode-compilation-analyzer/SKILL.md) — Analyze Swift and mixed-language compile hotspots using build timing summaries and Swift frontend diagnostics, then produce a recommend-first source-level optimization plan. Use when a developer reports slow compilation, type-checking warnings, expensive clean-build compile phases, long CompileSwiftSources tasks, warn-long-function-bodies output, or wants to speed up Swift type checking.
 - [`xcode-project-analyzer`](../skills/community/xcode/xcode-project-analyzer/SKILL.md) — Audit Xcode project configuration, build settings, scheme behavior, and script phases to find build-time improvements with explicit approval gates. Use when a developer wants project-level build analysis, slow incremental builds, guidance on target dependencies, build settings review, run script phase analysis, parallelization improvements, or module-map and DEFINES_MODULE configuration.
+
+## Copywriting and CRO (15)
+
+- [`ab-testing`](../skills/community/copywriting-cro/ab-testing/SKILL.md) — Use when comparing two versions of copy or planning an experiment with a measurable conversion goal.
+- [`angle-finder`](../skills/community/copywriting-cro/angle-finder/SKILL.md) — Use when a user wants fresh sales angles or hooks for an offer, especially from reviews, support notes or ads.
+- [`competitors`](../skills/community/copywriting-cro/competitors/SKILL.md) — Use to write a versus page or compare a product with a competitor, a free tool or a do-it-yourself option.
+- [`copy-editing`](../skills/community/copywriting-cro/copy-editing/SKILL.md) — Use for a line edit of finished marketing copy when the offer and basic structure should stay intact.
+- [`copychief`](../skills/community/copywriting-cro/copychief/SKILL.md) — Use when critiquing an existing sales draft for weak persuasion, missing proof, poor pacing or an unclear ask.
+- [`customer-research`](../skills/community/copywriting-cro/customer-research/SKILL.md) — Use to analyze supplied interviews, reviews, feedback or survey replies for customer language, problems and purchase triggers.
+- [`direct-response-copy`](../skills/community/copywriting-cro/direct-response-copy/SKILL.md) — Use when drafting persuasive sales copy, email pitches, short ads or calls to action for a specific offer.
+- [`emails`](../skills/community/copywriting-cro/emails/SKILL.md) — Use to draft welcome, follow-up, trial or reactivation email sequences with timing, triggers and stop conditions.
+- [`form-cro`](../skills/community/copywriting-cro/form-cro/SKILL.md) — Use when improving a checkout, contact, lead or demo form, including field order, labels, errors and the submit action.
+- [`handle-objection`](../skills/community/copywriting-cro/handle-objection/SKILL.md) — Use when a buyer questions price, value, timing, trust or a competitor and the user needs a reply or FAQ.
+- [`landing-page-copy`](../skills/community/copywriting-cro/landing-page-copy/SKILL.md) — Use when writing the full structure and copy of a landing page for one audience, offer and goal.
+- [`lead-magnets`](../skills/community/copywriting-cro/lead-magnets/SKILL.md) — Use when designing a free sample, download, checklist or template that helps a likely buyer try a product.
+- [`marketing-psychology`](../skills/community/copywriting-cro/marketing-psychology/SKILL.md) — Use to diagnose hesitation, confusing choices or uncertainty on a pricing page, offer or sales message.
+- [`signup`](../skills/community/copywriting-cro/signup/SKILL.md) — Use for an account signup, trial start or registration flow, including mobile labels, errors and the first step after signup.
+- [`value-prop-statements`](../skills/community/copywriting-cro/value-prop-statements/SKILL.md) — Use when a user needs a clear value proposition, positioning line or short product promise for a specific audience.
 
 ## December 2026 additions (64)
 

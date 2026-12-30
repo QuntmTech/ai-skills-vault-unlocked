@@ -3,7 +3,7 @@
   "scope": "ZIP integrity, layout, asset preservation and source preservation; not live imports",
   "counts": {
     "blocked": 52,
-    "passed": 1810
+    "passed": 1840
   },
   "entries": [
     {
@@ -9365,6 +9365,156 @@
     },
     {
       "id": 1017,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1035,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1035,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1036,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1036,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1037,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1037,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1038,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1038,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1039,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1039,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1040,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1040,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1041,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1041,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1042,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1042,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1043,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1043,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1044,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1044,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1045,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1045,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1046,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1046,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1047,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1047,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1048,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1048,
+      "target": "portable",
+      "status": "passed"
+    },
+    {
+      "id": 1049,
+      "target": "claude",
+      "status": "passed"
+    },
+    {
+      "id": 1049,
       "target": "portable",
       "status": "passed"
     }

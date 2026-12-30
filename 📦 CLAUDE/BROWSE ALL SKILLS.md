@@ -459,6 +459,15 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 
 - [vercel:email](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%89%EF%B8%8F%20Email%20%26%20Communications/Email/VAULT%20GUIDE.md) — Needs tool/setup review
 - [email-ops](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%89%EF%B8%8F%20Email%20%26%20Communications/Email%20Ops/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
+- [emails](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%89%EF%B8%8F%20Email%20%26%20Communications/Email%20Sequences/VAULT%20GUIDE.md) — Packaging checked
+### ✍️ Copywriting & Persuasion
+
+- [angle-finder](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Angle%20Finder/VAULT%20GUIDE.md) — Packaging checked
+- [copy-editing](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Copy%20Editing/VAULT%20GUIDE.md) — Packaging checked
+- [copychief](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Copychief%20-%20Sales%20Copy%20Review/VAULT%20GUIDE.md) — Packaging checked
+- [direct-response-copy](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Direct%20Response%20Copy/VAULT%20GUIDE.md) — Packaging checked
+- [marketing-psychology](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Marketing%20Psychology/VAULT%20GUIDE.md) — Packaging checked
+- [value-prop-statements](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Value%20Proposition%20Statements/VAULT%20GUIDE.md) — Packaging checked
 ### 🎨 Ad Creative & Landing Pages
 
 - [ads-create](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Ads%20Create/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
@@ -467,6 +476,7 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 - [ads-generate](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Ads%20Generate/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [ads-landing](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Ads%20Landing/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [ads-photoshoot](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Ads%20Photoshoot/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
+- [landing-page-copy](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Landing%20Page%20Copy/VAULT%20GUIDE.md) — Packaging checked
 ### 🎯 Advertising Platforms
 
 - [ads-apple](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%8E%AF%20Advertising%20Platforms/Ads%20Apple/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
@@ -478,11 +488,14 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 - [ads-youtube](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%8E%AF%20Advertising%20Platforms/Ads%20Youtube/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 ### 💰 Conversion, Offers & Pricing
 
+- [ab-testing](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/A-B%20Testing%20for%20Sales%20Pages/VAULT%20GUIDE.md) — Packaging checked
 - [copywriting](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Conversion%20Copywriting/VAULT%20GUIDE.md) — Needs tool/setup review
 - [cro](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Conversion%20Rate%20Optimization/VAULT%20GUIDE.md) — Needs tool/setup review
+- [form-cro](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Form%20CRO%20-%20Checkout%20and%20Lead%20Forms/VAULT%20GUIDE.md) — Packaging checked
 - [offers](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Offer%20Design/VAULT%20GUIDE.md) — Needs tool/setup review
 - [pricing](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Pricing%20%26%20Monetization/VAULT%20GUIDE.md) — Needs tool/setup review
 - [product-marketing](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Product%20Marketing%20Context/VAULT%20GUIDE.md) — Needs tool/setup review
+- [signup](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Signup%20Flow%20Optimization/VAULT%20GUIDE.md) — Packaging checked
 ### 💼 Fundraising & Business Materials
 
 - [openai-templates:artifact-template-business-review](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%92%BC%20Fundraising%20%26%20Business%20Materials/Artifact%20Template%20Business%20Review/VAULT%20GUIDE.md) — Needs tool/setup review
@@ -510,13 +523,17 @@ Identical whole packages share one ZIP; all source copies remain in Advanced.
 ### 🔎 SEO & Market Intelligence
 
 - [openai-templates:artifact-template-market-trends-report](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Artifact%20Template%20Market%20Trends%20Report/VAULT%20GUIDE.md) — Needs tool/setup review
+- [competitors](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Competitor%20Comparisons/VAULT%20GUIDE.md) — Packaging checked
+- [customer-research](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Customer%20Research/VAULT%20GUIDE.md) — Packaging checked
 - [market-research](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Market%20Research/VAULT%20GUIDE.md) — Packaging checked; 2 identical source copies
 - [seo](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/SEO/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 ### 🤝 Sales, Leads & Outreach
 
 - [openai-templates:artifact-template-sales-pipeline](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Artifact%20Template%20Sales%20Pipeline/VAULT%20GUIDE.md) — Needs tool/setup review
+- [handle-objection](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Handle%20Buyer%20Objections/VAULT%20GUIDE.md) — Packaging checked
 - [investor-outreach](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Investor%20Outreach/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
 - [lead-intelligence](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Lead%20Intelligence/VAULT%20GUIDE.md) — Needs tool/setup review; 2 identical source copies
+- [lead-magnets](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Lead%20Magnets/VAULT%20GUIDE.md) — Packaging checked
 - [social-graph-ranker](../%F0%9F%93%A6%20CLAUDE/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Social%20Graph%20Ranker/VAULT%20GUIDE.md) — Packaging checked; 2 identical source copies
 ### 🧩 Marketing Tools & Integrations
 

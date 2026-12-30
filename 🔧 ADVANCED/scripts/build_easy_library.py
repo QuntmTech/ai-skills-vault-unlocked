@@ -303,6 +303,10 @@ def outputs(root=ROOT, vault=VAULT):
         report = inspect(entry, root)
         entry = dict(entry)
         curated = imports.get(entry['path'], {})
+        # A reviewed copywriting prompt can say “write” or “read” in ordinary prose.
+        # Only this exact package is exempt from that keyword match. Keep all other checks.
+        if curated.get('text_only_review_sha256') == report['package_sha256']:
+            report['signals'] = [s for s in report['signals'] if s != 'Agent tools mentioned']
         report['signals'].extend(curated.get('setup_notes', []))
         if entry["type"] == "skill":
             text = (root / entry["path"]).read_text()

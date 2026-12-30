@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/rampstackco/claude-skills",
+  "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+  "source_path": "skills/landing-page-copy",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "LICENSE": "7957f4b291988f21be7cb75637d2efb6edd0369a95d3814cac7ef931f7f10b7c"
+  },
+  "reviewed_entrypoint_sha256": "6c9d954e7194e2c6dfd63783adea1a6aa2d59f0eba8689acba7f7296aeb07fd2",
+  "license_path": "LICENSE",
+  "adaptations": [
+    "Text-only adaptation for supplied facts and draft copy. New examples and prompts. No upstream scripts or calls to external services. Original entrypoint linked in SOURCE.md."
+  ]
+}

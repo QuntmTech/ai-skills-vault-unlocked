@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email Sequences"
+  short_description: "Writes a set of follow-up emails with a job for each one"
+  default_prompt: "Use $emails. Write three emails for people who asked for my free sample. Stop the sales emails if they buy."

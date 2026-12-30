@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "entry_count": 1017,
+  "entry_count": 1032,
   "entries": [
     {
       "id": 1,
@@ -8137,6 +8137,126 @@
       "collection": "December 2026 additions",
       "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
       "path": "skills/community/dec-2026/web-perf/SKILL.md"
+    },
+    {
+      "id": 1035,
+      "label": "ab-testing",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when comparing two versions of copy or planning an experiment with a measurable conversion goal.",
+      "path": "skills/community/copywriting-cro/ab-testing/SKILL.md"
+    },
+    {
+      "id": 1036,
+      "label": "angle-finder",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when a user wants fresh sales angles or hooks for an offer, especially from reviews, support notes or ads.",
+      "path": "skills/community/copywriting-cro/angle-finder/SKILL.md"
+    },
+    {
+      "id": 1037,
+      "label": "competitors",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use to write a versus page or compare a product with a competitor, a free tool or a do-it-yourself option.",
+      "path": "skills/community/copywriting-cro/competitors/SKILL.md"
+    },
+    {
+      "id": 1038,
+      "label": "copy-editing",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use for a line edit of finished marketing copy when the offer and basic structure should stay intact.",
+      "path": "skills/community/copywriting-cro/copy-editing/SKILL.md"
+    },
+    {
+      "id": 1039,
+      "label": "copychief",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when critiquing an existing sales draft for weak persuasion, missing proof, poor pacing or an unclear ask.",
+      "path": "skills/community/copywriting-cro/copychief/SKILL.md"
+    },
+    {
+      "id": 1040,
+      "label": "customer-research",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use to analyze supplied interviews, reviews, feedback or survey replies for customer language, problems and purchase triggers.",
+      "path": "skills/community/copywriting-cro/customer-research/SKILL.md"
+    },
+    {
+      "id": 1041,
+      "label": "direct-response-copy",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when drafting persuasive sales copy, email pitches, short ads or calls to action for a specific offer.",
+      "path": "skills/community/copywriting-cro/direct-response-copy/SKILL.md"
+    },
+    {
+      "id": 1042,
+      "label": "emails",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use to draft welcome, follow-up, trial or reactivation email sequences with timing, triggers and stop conditions.",
+      "path": "skills/community/copywriting-cro/emails/SKILL.md"
+    },
+    {
+      "id": 1043,
+      "label": "form-cro",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when improving a checkout, contact, lead or demo form, including field order, labels, errors and the submit action.",
+      "path": "skills/community/copywriting-cro/form-cro/SKILL.md"
+    },
+    {
+      "id": 1044,
+      "label": "handle-objection",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when a buyer questions price, value, timing, trust or a competitor and the user needs a reply or FAQ.",
+      "path": "skills/community/copywriting-cro/handle-objection/SKILL.md"
+    },
+    {
+      "id": 1045,
+      "label": "landing-page-copy",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when writing the full structure and copy of a landing page for one audience, offer and goal.",
+      "path": "skills/community/copywriting-cro/landing-page-copy/SKILL.md"
+    },
+    {
+      "id": 1046,
+      "label": "lead-magnets",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when designing a free sample, download, checklist or template that helps a likely buyer try a product.",
+      "path": "skills/community/copywriting-cro/lead-magnets/SKILL.md"
+    },
+    {
+      "id": 1047,
+      "label": "marketing-psychology",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use to diagnose hesitation, confusing choices or uncertainty on a pricing page, offer or sales message.",
+      "path": "skills/community/copywriting-cro/marketing-psychology/SKILL.md"
+    },
+    {
+      "id": 1048,
+      "label": "signup",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use for an account signup, trial start or registration flow, including mobile labels, errors and the first step after signup.",
+      "path": "skills/community/copywriting-cro/signup/SKILL.md"
+    },
+    {
+      "id": 1049,
+      "label": "value-prop-statements",
+      "type": "skill",
+      "collection": "Copywriting and CRO",
+      "description": "Use when a user needs a clear value proposition, positioning line or short product promise for a specific audience.",
+      "path": "skills/community/copywriting-cro/value-prop-statements/SKILL.md"
     }
   ]
 }

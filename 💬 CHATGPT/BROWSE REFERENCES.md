@@ -339,6 +339,15 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 
 - [Email](Skill%20References/Marketing%20%26%20Business/%E2%9C%89%EF%B8%8F%20Email%20%26%20Communications/Email%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Email Ops](Skill%20References/Marketing%20%26%20Business/%E2%9C%89%EF%B8%8F%20Email%20%26%20Communications/Email%20Ops%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Email Sequences](Skill%20References/Marketing%20%26%20Business/%E2%9C%89%EF%B8%8F%20Email%20%26%20Communications/Email%20Sequences%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+### ✍️ Copywriting & Persuasion
+
+- [Angle Finder](Skill%20References/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Angle%20Finder%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+- [Copy Editing](Skill%20References/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Copy%20Editing%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+- [Copychief - Sales Copy Review](Skill%20References/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Copychief%20-%20Sales%20Copy%20Review%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+- [Direct Response Copy](Skill%20References/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Direct%20Response%20Copy%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+- [Marketing Psychology](Skill%20References/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Marketing%20Psychology%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+- [Value Proposition Statements](Skill%20References/Marketing%20%26%20Business/%E2%9C%8D%EF%B8%8F%20Copywriting%20%26%20Persuasion/Value%20Proposition%20Statements%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 ### 🎨 Ad Creative & Landing Pages
 
 - [Ads Create](Skill%20References/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Ads%20Create%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
@@ -347,6 +356,7 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 - [Ads Generate](Skill%20References/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Ads%20Generate%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Ads Landing](Skill%20References/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Ads%20Landing%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Ads Photoshoot](Skill%20References/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Ads%20Photoshoot%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Landing Page Copy](Skill%20References/Marketing%20%26%20Business/%F0%9F%8E%A8%20Ad%20Creative%20%26%20Landing%20Pages/Landing%20Page%20Copy%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 ### 🎯 Advertising Platforms
 
 - [Ads Apple](Skill%20References/Marketing%20%26%20Business/%F0%9F%8E%AF%20Advertising%20Platforms/Ads%20Apple%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
@@ -358,11 +368,14 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 - [Ads Youtube](Skill%20References/Marketing%20%26%20Business/%F0%9F%8E%AF%20Advertising%20Platforms/Ads%20Youtube%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 ### 💰 Conversion, Offers & Pricing
 
+- [A-B Testing for Sales Pages](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/A-B%20Testing%20for%20Sales%20Pages%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 - [Conversion Copywriting](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Conversion%20Copywriting%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Conversion Rate Optimization](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Conversion%20Rate%20Optimization%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Form CRO - Checkout and Lead Forms](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Form%20CRO%20-%20Checkout%20and%20Lead%20Forms%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 - [Offer Design](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Offer%20Design%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Pricing & Monetization](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Pricing%20%26%20Monetization%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Product Marketing Context](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Product%20Marketing%20Context%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Signup Flow Optimization](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%B0%20Conversion%2C%20Offers%20%26%20Pricing/Signup%20Flow%20Optimization%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 ### 💼 Fundraising & Business Materials
 
 - [Artifact Template Business Review](Skill%20References/Marketing%20%26%20Business/%F0%9F%92%BC%20Fundraising%20%26%20Business%20Materials/Artifact%20Template%20Business%20Review%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
@@ -389,13 +402,17 @@ Review each document's requirements. No supporting scripts/assets are embedded.
 ### 🔎 SEO & Market Intelligence
 
 - [Artifact Template Market Trends Report](Skill%20References/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Artifact%20Template%20Market%20Trends%20Report%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Competitor Comparisons](Skill%20References/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Competitor%20Comparisons%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
+- [Customer Research](Skill%20References/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Customer%20Research%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 - [Market Research](Skill%20References/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/Market%20Research%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 - [SEO](Skill%20References/Marketing%20%26%20Business/%F0%9F%94%8E%20SEO%20%26%20Market%20Intelligence/SEO%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 ### 🤝 Sales, Leads & Outreach
 
 - [Artifact Template Sales Pipeline](Skill%20References/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Artifact%20Template%20Sales%20Pipeline%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Handle Buyer Objections](Skill%20References/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Handle%20Buyer%20Objections%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 - [Investor Outreach](Skill%20References/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Investor%20Outreach%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
 - [Lead Intelligence](Skill%20References/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Lead%20Intelligence%20%E2%80%94%20ChatGPT%20Reference.md) — requirements flagged
+- [Lead Magnets](Skill%20References/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Lead%20Magnets%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 - [Social Graph Ranker](Skill%20References/Marketing%20%26%20Business/%F0%9F%A4%9D%20Sales%2C%20Leads%20%26%20Outreach/Social%20Graph%20Ranker%20%E2%80%94%20ChatGPT%20Reference.md) — no special setup signals detected
 ### 🧩 Marketing Tools & Integrations
 

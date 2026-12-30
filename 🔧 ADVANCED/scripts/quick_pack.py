@@ -44,14 +44,43 @@ def quick_outputs(root, primary):
     contents["CATALOG.md"] = "\n".join(catalog).encode()
     contents["SHA256SUMS.txt"] = "".join(
         f"{r['sha256']}  Upload/{r['folder']}/{r['name']}.zip\n" for r in records).encode()
+    return {
+        folder / "Skill-Pack.zip": bundle_bytes(contents),
+        folder / "index.json": (json.dumps(records, ensure_ascii=False, indent=2) + "\n").encode(),
+        folder / "CATALOG.md": "\n".join(catalog).encode(),
+        **copywriting_outputs(folder, records, contents),
+    }
+
+
+def copywriting_outputs(folder, records, contents):
+    """A focused download with a ZIP-only selection folder and the same offline installer."""
+    items = [r for r in records if r["folder"] == "13 Copywriting and CRO"]
+    batch = folder.parent / "📤 UPLOAD BATCHES/✍️ Copywriting and CRO — 15 Skills"
+    guide = (folder / "Copywriting-CRO.md").read_bytes()
+    files = {"README.md": guide}
+    for item in items:
+        name = item["name"]
+        files[f"Upload/{name}.zip"] = contents[f"Upload/{item['folder']}/{name}.zip"]
+        files[f"Text/{name}.md"] = contents[f"Text/{item['folder']}/{name}.md"]
+    generated = {batch / path: data for path, data in files.items()}
+    installer = {
+        f"Upload/{item['folder']}/{item['name']}.zip": files[f"Upload/{item['name']}.zip"]
+        for item in items
+    }
+    files["Install/install.py"] = (folder / "install.py").read_bytes()
+    files["Install/index.json"] = (json.dumps(items, ensure_ascii=False, indent=2) + "\n").encode()
+    files["Install/Skill-Pack.zip"] = bundle_bytes(installer)
+    generated[folder / "Copywriting-CRO.zip"] = bundle_bytes(
+        {"Copywriting-CRO/" + path: data for path, data in files.items()}
+    )
+    return generated
+
+
+def bundle_bytes(contents):
     buffer = io.BytesIO()
     with zipfile.ZipFile(buffer, "w") as bundle:
         for filename, data in sorted(contents.items()):
             info = zipfile.ZipInfo(filename, date_time=(2020, 1, 1, 0, 0, 0))
             info.external_attr = 0o100644 << 16
             bundle.writestr(info, data)
-    return {
-        folder / "Skill-Pack.zip": buffer.getvalue(),
-        folder / "index.json": (json.dumps(records, ensure_ascii=False, indent=2) + "\n").encode(),
-        folder / "CATALOG.md": contents["CATALOG.md"],
-    }
+    return buffer.getvalue()

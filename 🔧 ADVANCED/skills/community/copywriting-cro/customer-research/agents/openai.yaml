@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Research"
+  short_description: "Finds the words real customers use in reviews and interviews"
+  default_prompt: "Use $customer-research. Read these anonymized comments. Find the three most common problems and write one headline for each."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct Response Copy"
+  short_description: "Writes sales pages, emails and ads that ask for one clear action"
+  default_prompt: "Use $direct-response-copy. Write three headlines and the first 120 words for the Vault. Ask people to preview a sample skill. Use only the facts below."

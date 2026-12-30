@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "entry_count": 1017,
-  "skill_file_count": 931,
+  "entry_count": 1032,
+  "skill_file_count": 946,
   "command_file_count": 86,
   "entries": [
     {
@@ -6723,6 +6723,126 @@
       "sha256": "3170b16ace00aecb0dd7feb54c0b5aa642e7502acda06ecd24fd89a11c7127e9",
       "license_status": "adjacent-license-found",
       "license_path": "skills/community/adhd/i-have-adhd/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/ab-testing/SKILL.md",
+      "bytes": 2434,
+      "sha256": "2f812a8c547bf225fa8d1343ea7c79b4eb186a529cad43d6e30e3315ce84955f",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/ab-testing/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/angle-finder/SKILL.md",
+      "bytes": 2256,
+      "sha256": "ae97877eb45484bc18c36ad5ff7336e3af9930550705c6e99c2b1a9aeb0d7680",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/angle-finder/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/competitors/SKILL.md",
+      "bytes": 1920,
+      "sha256": "00f7cbf17c7708a4a6510fc4eef8f90e9c625f26d2d1588425883f2c60417dab",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/competitors/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/copy-editing/SKILL.md",
+      "bytes": 1967,
+      "sha256": "a78c2cd94377e1d418cb7b0347b8a960cc7e4f210f92af6e78f5735672aac5f2",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/copy-editing/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/copychief/SKILL.md",
+      "bytes": 2180,
+      "sha256": "98d397b93c503f2a650dec1981f06d2a8c50dc50139d9785e5d5179c1bc95653",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/copychief/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/customer-research/SKILL.md",
+      "bytes": 2207,
+      "sha256": "23fc54b02b959f291ce11d95a3a1c8e91c3065921fecaa5de07e75644bcb6dc7",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/customer-research/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/direct-response-copy/SKILL.md",
+      "bytes": 2353,
+      "sha256": "86da41fcfb32b6d4b4993666c22ea3d2dd69a0965846cc3cfd080eca4bbbc175",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/direct-response-copy/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/emails/SKILL.md",
+      "bytes": 1985,
+      "sha256": "0f539b94b441df969fdf8295cb595f7064c6b576daf787516d3c9c3fadbf376a",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/emails/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/form-cro/SKILL.md",
+      "bytes": 2049,
+      "sha256": "c4ef83262a4c4b752b5d5d8100c37ca77e872671e6c191d7a37f360e1c4cae11",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/form-cro/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/handle-objection/SKILL.md",
+      "bytes": 2129,
+      "sha256": "04ecd20ac7203d6a7beefaae0aa4637b608fb7d10078d62695a685e8a7c4fc90",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/handle-objection/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/landing-page-copy/SKILL.md",
+      "bytes": 2148,
+      "sha256": "884e08fa8536e0ec6729a96b3b1a4724ffc36784fdfa6bc66bc02975a700ebe4",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/landing-page-copy/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/lead-magnets/SKILL.md",
+      "bytes": 2006,
+      "sha256": "4b40d79626daa93a7c9107713bea97b28303ddedd7a9101a27b131c8eb96b64c",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/lead-magnets/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/marketing-psychology/SKILL.md",
+      "bytes": 2044,
+      "sha256": "d41571f27a9b5b5ac016daf90127f02cd00a34871bcec7a65c4d65d8b6a31f24",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/marketing-psychology/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/signup/SKILL.md",
+      "bytes": 2018,
+      "sha256": "c383569052730f4094fe223f06f7b53b0259abe9db98121448a5c2c0812dd1a5",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/signup/LICENSE"
+    },
+    {
+      "type": "skill",
+      "path": "skills/community/copywriting-cro/value-prop-statements/SKILL.md",
+      "bytes": 1921,
+      "sha256": "96e7667200e6de2a519fe8baf62e1fae5940958f278880cf465496d3c5b8d222",
+      "license_status": "adjacent-license-found",
+      "license_path": "skills/community/copywriting-cro/value-prop-statements/LICENSE"
     },
     {
       "type": "skill",

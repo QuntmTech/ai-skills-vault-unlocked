@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copy Editing"
+  short_description: "Tightens a draft one sentence at a time"
+  default_prompt: "Use $copy-editing. Tighten this homepage copy. Keep my casual tone, all prices and all limits. Show the clean version first."

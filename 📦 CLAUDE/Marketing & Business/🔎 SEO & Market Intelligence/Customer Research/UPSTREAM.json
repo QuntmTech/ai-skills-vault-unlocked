@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/coreyhaines31/marketingskills",
+  "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+  "source_path": "skills/customer-research",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+  },
+  "reviewed_entrypoint_sha256": "b9f9c4bd9fe43e500258be5fac79e3b35a242914526e24dec812042267e40a06",
+  "license_path": "LICENSE",
+  "adaptations": [
+    "Text-only adaptation for supplied facts and draft copy. New examples and prompts. No upstream scripts or calls to external services. Original entrypoint linked in SOURCE.md."
+  ]
+}

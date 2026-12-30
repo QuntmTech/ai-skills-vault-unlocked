@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/anthropics/knowledge-work-plugins",
+  "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+  "source_path": "sales/skills/handle-objection",
+  "license": "Apache-2.0",
+  "upstream_files_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "reviewed_entrypoint_sha256": "88d2da6cd89218459271ab6159ef981b88b6f763148b3955b56277d30acc4e19",
+  "license_path": "sales/LICENSE",
+  "adaptations": [
+    "Text-only adaptation for supplied facts and draft copy. New examples and prompts. No upstream scripts or calls to external services. Original entrypoint linked in SOURCE.md."
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Signup Flow"
+  short_description: "Makes it easier to start an account or a free trial"
+  default_prompt: "Use $signup. Review this trial signup on a phone. Tell me which questions can wait and rewrite the confusing parts."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Angle Finder"
+  short_description: "Finds different reasons someone might buy"
+  default_prompt: "Use $angle-finder. Find three ways to sell my AI Skills Vault to people who already find free skills on GitHub. Use the product facts below."

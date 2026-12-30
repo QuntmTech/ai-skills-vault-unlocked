@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Psychology"
+  short_description: "Spots reasons someone might hesitate to buy"
+  default_prompt: "Use $marketing-psychology. Look at these three plans. Where might a new buyer hesitate? Show me a clearer choice without pressure tactics."

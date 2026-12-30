@@ -4,15 +4,19 @@
 
 A browsable collection of AI skills, reusable project instructions, and developer commands—organized for people who want to use the material, not spend their afternoon repackaging it.
 
-Explore **564 prebuilt skill ZIPs**, readable references, and general-purpose project guidance in one place. Browse by topic, choose what fits your task, and keep the underlying source available when you need to look deeper.
+Explore **579 prebuilt skill ZIPs**, readable references, and general-purpose project guidance in one place. Browse by topic, choose what fits your task, and keep the underlying source available when you need to look deeper.
 
-## December 15, 2026 • Start here
+## Start here
 
-**[Download the 65 individual ZIPs together](https://raw.githubusercontent.com/QuntmTech/ai-skills-vault-unlocked/main/Quick-Install/Skill-Pack.zip)** · [Mac commands and web instructions](Quick-Install/README.md) · [Pick one skill](Quick-Install/CATALOG.md)
+**[Get the 15 new copywriting and CRO skills](https://raw.githubusercontent.com/QuntmTech/ai-skills-vault-unlocked/main/Quick-Install/Copywriting-CRO.zip)** · [Choose by task](Quick-Install/Copywriting-CRO.md) · [All 15 ZIPs together](📤%20UPLOAD%20BATCHES/✍️%20Copywriting%20and%20CRO%20—%2015%20Skills/Upload/)
 
-Extract the outer file once. In **Upload**, choose a topic and upload one ZIP at a time. **Text** has the matching instruction files for chats without a skill uploader. The new set includes 17 Jakub Krehel skills, the updated UI UX Pro Max, seven Obsidian skills and four Agent Device skills. Each internal name appears once. Five guides cover separately installed tools or a plain-text alternative.
+Find a sales angle, write the page, answer buyer questions and plan a fair test. Browse **Marketing & Business** for individual folders. In a current clone, run `python3 Quick-Install/install.py both --group 13` to install only this set for Claude Code and Codex.
 
-The complete vault has 495 primary names. Its 69 other packages with matching names stay separate for comparison. Old releases predate this update.
+**[Download the 80 Quick Install skills](https://raw.githubusercontent.com/QuntmTech/ai-skills-vault-unlocked/main/Quick-Install/Skill-Pack.zip)** · [Mac commands and web instructions](Quick-Install/README.md) · [Pick one skill](Quick-Install/CATALOG.md)
+
+Extract the outer file once. **Upload** holds individual ZIPs by topic and **Text** has instructions for chats without a skill uploader. Each internal name appears once. Five guides cover separately installed tools or a plain-text alternative.
+
+The complete vault has 510 primary names. Its 69 other packages with matching names stay separate for comparison. Old releases predate this update.
 
 > This repository is public. Keep personal notes, credentials and project data out. Read each package’s license and setup notes. ZIP checks do not establish live compatibility or redistribution clearance.
 
@@ -75,8 +79,8 @@ Neither is an installation requirement. You can use the folders without opening 
 
 | Folder | What it is for |
 | --- | --- |
-| [📦 CLAUDE](📦%20CLAUDE/) | All 577 distinct skill folders grouped by topic: 564 ZIPs alongside actual source files, 13 clearly labeled repair entries, and a separate category for 86 commands |
-| [💬 CHATGPT](💬%20CHATGPT/README.md) | ChatGPT setup guide, project instructions, 564 topic-organized reference documents, and an optional document-bundle ZIP—not a native installer |
+| [📦 CLAUDE](📦%20CLAUDE/) | All 592 distinct skill folders grouped by topic: 579 ZIPs alongside actual source files, 13 clearly labeled repair entries, and a separate category for 86 commands |
+| [💬 CHATGPT](💬%20CHATGPT/README.md) | ChatGPT setup guide, project instructions, 579 topic-organized reference documents, and an optional document-bundle ZIP—not a native installer |
 | [📋 COPY & PASTE](📋%20COPY%20%26%20PASTE/) | Readable skill references and PROJECT COMPASS instructions you can adapt to your work |
 | [⚠️ NEEDS SETUP](⚠️%20NEEDS%20SETUP/) | A setup/repair report linking to the visible skill folders—not a separate collection of hidden ZIPs |
 | [🔧 ADVANCED](🔧%20ADVANCED/README.md) | Preserved source material, catalogs, provenance reports, tests, and maintenance tools |
@@ -85,16 +89,16 @@ You do not need to understand Advanced to browse the prepared packages. It is th
 
 ## What is inside?
 
-The current catalog contains **1017 source entries**: **931 skill copies** and **86 command files**. Exact-package deduplication produces **663 browse entries** rather than presenting every identical copy as a separate download.
+The current catalog contains **1032 source entries**: **946 skill copies** and **86 command files**. Exact-package deduplication produces **678 browse entries** rather than presenting every identical copy as a separate download.
 
 | Browse entry status | Count | What you receive |
 | --- | ---: | --- |
-| Packaging checked | 30 | Individual ZIPs in CLAUDE |
+| Packaging checked | 45 | Individual ZIPs in CLAUDE |
 | Needs tool/setup review | 534 | ZIPs in their own CLAUDE skill folders, with setup warnings beside them |
 | Needs repair | 13 | Visible CLAUDE skill folders with source files and an explanation of why no ZIP is supplied |
 | Command—not a skill ZIP | 86 | Visible command folders under CLAUDE → Claude Code Commands; not native Claude-app skill downloads |
 
-**30 + 534 = 564 prebuilt skill ZIPs.** These counts describe different views of the same collection; they should not be added together as extra skills. The [generated manifest](🔧%20ADVANCED/metadata/easy-library.json) records the inventory and status breakdown.
+**45 + 534 = 579 prebuilt skill ZIPs.** These counts describe different views of the same collection; they should not be added together as extra skills. The [generated manifest](🔧%20ADVANCED/metadata/easy-library.json) records the inventory and status breakdown.
 
 Identical whole packages share one download. Distinct variants and every source copy remain preserved; deduplicating the download list did not delete the source archive.
 
@@ -142,7 +146,7 @@ The **86 Claude Code Commands** are grouped by purpose under **📦 CLAUDE → C
 | Environment | What is available here today | What is not verified |
 | --- | --- | --- |
 | Claude | Prebuilt Claude-format skill ZIPs, requirement flags, and readable references | Live skill imports and runtime behavior |
-| ChatGPT projects and chats | Dedicated CHATGPT folder with PROJECT COMPASS documents and 564 readable references to select, adapt, and supply as context | End-to-end use of every reference in ChatGPT |
+| ChatGPT projects and chats | Dedicated CHATGPT folder with PROJECT COMPASS documents and 579 readable references to select, adapt, and supply as context | End-to-end use of every reference in ChatGPT |
 | ChatGPT native skills / Codex | Preserved skill source folders for inspection and possible adaptation | A dedicated ChatGPT plugin distribution or verified installation of the whole collection |
 
 ### Use the readable material with ChatGPT

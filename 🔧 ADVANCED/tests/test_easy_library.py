@@ -44,7 +44,7 @@ class EasyLibraryTests(unittest.TestCase):
                 self.assertEqual((easy.VAULT / row['zip']).parent, folder)
             else:
                 self.assertFalse(list(folder.glob('*.zip')))
-        self.assertEqual(sum(bool(row['zip']) for row in rows), 564)
+        self.assertEqual(sum(bool(row['zip']) for row in rows), 579)
 
     def test_zip_links_integrity_and_entrypoint(self):
         for row in json.loads(easy.MANIFEST.read_text())["entries"]:
@@ -176,7 +176,7 @@ class EasyLibraryTests(unittest.TestCase):
 
     def test_phase_two_topics_mirror_readable_subcategories(self):
         rows = json.loads(easy.MANIFEST.read_text())['entries']
-        expected = {'Marketing & Business': 46, 'Research & Data': 29}
+        expected = {'Marketing & Business': 61, 'Research & Data': 29}
         for topic, count in expected.items():
             selected = [row for row in rows if row['category'] == topic]
             self.assertEqual(len(selected), count)
@@ -239,8 +239,8 @@ class EasyLibraryTests(unittest.TestCase):
 
     def test_phase_five_all_front_sections_are_organized(self):
         rows = json.loads(easy.MANIFEST.read_text())['entries']
-        self.assertEqual(len(rows), 663)
-        self.assertEqual(sum(row['zip'] is not None for row in rows), 564)
+        self.assertEqual(len(rows), 678)
+        self.assertEqual(sum(row['zip'] is not None for row in rows), 579)
         self.assertFalse([row for row in rows if not row.get('subcategory')])
         readme = (easy.VAULT / 'README.md').read_text()
         self.assertIn('Every Claude section is now organized', readme)

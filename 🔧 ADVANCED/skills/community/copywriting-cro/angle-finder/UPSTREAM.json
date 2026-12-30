@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/robpalmer99/claude-code-copywriting-skills",
+  "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+  "source_path": "angle-finder",
+  "license": "CC-BY-4.0",
+  "upstream_files_sha256": {
+    "LICENSE": "cfd5cb097c7ee8ffe505aa260fb32a37c67a32ae05f1197663483cc1824adc3a"
+  },
+  "reviewed_entrypoint_sha256": "3f7373e512c681bd5ec75f364309c65c59ccd1d1ef2d55227ddae100f281d617",
+  "license_path": "LICENSE",
+  "adaptations": [
+    "Text-only adaptation for supplied facts and draft copy. New examples and prompts. No upstream scripts or calls to external services. Original entrypoint linked in SOURCE.md."
+  ]
+}

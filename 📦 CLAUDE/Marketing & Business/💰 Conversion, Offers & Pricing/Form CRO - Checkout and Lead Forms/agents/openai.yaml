@@ -1,0 +1,4 @@
+interface:
+  display_name: "Form CRO"
+  short_description: "Finds questions that slow down checkout, quote or demo forms"
+  default_prompt: "Use $form-cro. Review the checkout fields below. Which can wait, which are required, and what should the payment button say?"

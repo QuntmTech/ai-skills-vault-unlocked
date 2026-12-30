@@ -1,6 +1,12 @@
 # Install and update the December skill pack
 
-**[Download all 65 ZIPs](https://raw.githubusercontent.com/QuntmTech/ai-skills-vault-unlocked/main/Quick-Install/Skill-Pack.zip)** · **[Choose individual ZIPs and see requirements](https://github.com/QuntmTech/ai-skills-vault-unlocked/blob/main/Quick-Install/CATALOG.md)**
+**[Download all 80 ZIPs](https://raw.githubusercontent.com/QuntmTech/ai-skills-vault-unlocked/main/Quick-Install/Skill-Pack.zip)** · **[Choose individual ZIPs and see requirements](https://github.com/QuntmTech/ai-skills-vault-unlocked/blob/main/Quick-Install/CATALOG.md)**
+
+## Copywriting and CRO
+
+[Download only these 15 skills](https://raw.githubusercontent.com/QuntmTech/ai-skills-vault-unlocked/main/Quick-Install/Copywriting-CRO.zip) · [See the guide](Copywriting-CRO.md)
+
+From the updated repository root, run `python3 Quick-Install/install.py both --group 13`. This selects only the new marketing skills.
 
 ## Web apps
 
@@ -71,8 +77,9 @@ The installer checks ZIP hashes before copying. It skips matching files, existin
 - **06** Apple, Expo and device testing. Keep account changes, simulator launches and release actions separate from status checks.
 - **07** Reports and experiments.
 - **08** Google Ads, local profiles, sales tracking, paywalls and cancellations.
+- **13** Copywriting and CRO. Write sales pages, improve emails and forms, research buyers and plan tests.
 
-**65 unique names.** The two lists share QMD, ccusage, Cisco scanning, Promptfoo, submission health and churn prevention. The pack includes each once. It expands the Obsidian and Agent Device collections into separate skills. UI UX Pro Max keeps its existing vault ID. Original source links, commit hashes and notices are included. No live account imports or app tests have been performed.
+**80 unique names.** The two lists share QMD, ccusage, Cisco scanning, Promptfoo, submission health and churn prevention. The pack includes each once. It expands the Obsidian and Agent Device collections into separate skills. UI UX Pro Max keeps its existing vault ID. Original source links, commit hashes and notices are included. No live account imports or app tests have been performed.
 
 ## Optional helper software
 

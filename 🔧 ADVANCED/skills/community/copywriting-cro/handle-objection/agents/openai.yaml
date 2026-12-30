@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handle Objection"
+  short_description: "Answers hard questions like “Why pay when I can find this free?”"
+  default_prompt: "Use $handle-objection. Answer “Why buy this if the original skills are free?” Give me a two-sentence reply and a short FAQ entry. Use only these verified extras."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Value Proposition Statements"
+  short_description: "Explains why a product matters in one sentence"
+  default_prompt: "Use $value-prop-statements. Explain the same Vault to a busy founder and a first-time Claude user. Write one sentence for each."

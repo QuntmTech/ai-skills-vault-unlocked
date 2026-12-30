@@ -35,3 +35,14 @@ SOURCE.md. These additions do not change the licensing of the rest of the vault.
 - RevenueCat Sandbox Purchase Testing. MIT license included. [Pinned source](https://github.com/RevenueCat/ai-toolkit/tree/ae47c8cde37b43c4e721ef68d29bd4ba2cf34c91/revenuecat/skills/revenuecat-testing-setup)
 
 [Download and use the three release skills](docs/MOBILE-RELEASE-PICKS.md).
+
+## Copywriting and CRO
+
+The 15 text-only adaptations in `skills/community/copywriting-cro` include
+per-skill license files, pinned source links and adaptation notes.
+Angle Finder, Direct Response Copy and Copychief are adapted from
+[Rob Palmer](https://robpalmer.com/blog/claude-code-copywriting-skills) under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the credit, license
+and change notices with any shared copy. The other entries carry their original
+MIT or Apache-2.0 license. The workflows were shortened for chat and given new
+examples. Upstream scripts and external integrations are omitted.

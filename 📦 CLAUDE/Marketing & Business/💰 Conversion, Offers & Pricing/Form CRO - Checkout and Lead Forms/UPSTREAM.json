@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+  "source_path": "marketing-skill/skills/form-cro",
+  "license": "MIT",
+  "upstream_files_sha256": {
+    "LICENSE": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151"
+  },
+  "reviewed_entrypoint_sha256": "5f06b36f40976f3c4aeb36e1a65a02f0e88beb948aea73f9ad368b1f0de3dcb0",
+  "license_path": "LICENSE",
+  "adaptations": [
+    "Text-only adaptation for supplied facts and draft copy. New examples and prompts. No upstream scripts or calls to external services. Original entrypoint linked in SOURCE.md."
+  ]
+}
